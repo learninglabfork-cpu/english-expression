@@ -1,8 +1,9 @@
 """Build a bilingual (English + Chinese) reading page from the transcript JSON files.
 
-Usage: python scripts/build_page.py [data_dir] [site_dir]
-Reads data/transcript_en.json + data/transcript_zh.json, writes site/index.html.
-Images (from make_images.py) are placed after the paragraph they illustrate.
+Usage: python build_page.py [data_dir] [site_dir]
+Reads <data>/transcript_en.json, <data>/transcript_zh.json and optional <data>/layout.json,
+writes <site>/index.html. Each figure is placed after the paragraph it illustrates;
+audience reactions such as (Laughter) are left out.
 """
 import html
 import json
@@ -13,35 +14,17 @@ from pathlib import Path
 DATA = Path(sys.argv[1] if len(sys.argv) > 1 else "data")
 SITE = Path(sys.argv[2] if len(sys.argv) > 2 else "site")
 
-# paragraph index -> (image file, English caption, Chinese caption)
-FIGURES = {
-    0: ("01_mind_readers.jpg", "Sounds are just vibrations in the air, yet listeners recover the speaker's idea.",
-        "声音只是空气中的振动，听众却能还原说话者的想法。"),
-    5: ("02_in_vivo_in_silico.jpg", "Three ways to experiment on language — and why AI offers a new one.",
-        "研究语言的三种实验途径，以及 AI 为何提供了新选择。"),
-    10: ("03_structure.jpg", "The same ten words: with structure they mean something; reversed, they mean nothing.",
-         "同样十个词：有结构就有意义，倒过来就毫无意义。"),
-    11: ("04_finite_infinite.jpg", "A finite set of words and rules yields an infinite number of sentences.",
-         "有限的单词和规则，能生成无限多的句子。"),
-    17: ("05_recipe.jpg", "The research recipe: train, predict, then test what structures were learned.",
-         "研究配方：训练、预测，再测试模型学到了哪些结构。"),
-    20: ("06_walrus_association.jpg", "Strong associations (walrus → brown) can override the structure “green walrus”.",
-         "强烈的联想（海象 → 棕色）会压倒“绿色的海象”这一结构。"),
-    21: ("07_data_gap.jpg", "≈100 million words for a 10-year-old vs. ≈200 billion tokens for GPT-3.",
-         "10 岁儿童约 1 亿个单词，GPT-3 约 2000 亿个词元。"),
-    22: ("08_questions.jpg", "Three questions to ask the next time you use an AI.",
-         "下次使用 AI 时可以问自己的三个问题。"),
-}
 
-SECTIONS = {  # paragraph index -> section heading (en, zh)
-    0: ("Language is our superpower", "语言是我们的超能力"),
-    3: ("Why language is hard to study", "为什么语言难以研究"),
-    6: ("What it means to know a language", "懂一门语言意味着什么"),
-    12: ("How we learn language", "我们如何学习语言"),
-    17: ("Experiments in silico", "在计算机里做实验"),
-    21: ("Humans get more from less", "人类以少获多"),
-    22: ("Ask better questions about AI", "向 AI 提出更好的问题"),
-}
+
+def load_layout():
+    """layout.json: {"sections": {"<para index>": [en, zh]},
+                     "figures":  {"<para index>": [image file, en caption, zh caption]}}
+    Indices count every paragraph in transcript_en.json, (Laughter) lines included."""
+    p = DATA / "layout.json"
+    lay = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return ({int(k): v for k, v in lay.get("sections", {}).items()},
+            {int(k): v for k, v in lay.get("figures", {}).items()})
+
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
@@ -49,7 +32,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title_en} · {title_zh}</title>
-<meta name="claude:search" content="A bilingual English and Chinese reading page for a TED talk about what AI can reveal about how human language works. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
+<meta name="claude:search" content="A bilingual English and Chinese reading page for the TED talk {title_en}. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
 <style>
 :root {{
   --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
@@ -146,6 +129,7 @@ def esc(s: str) -> str:
 
 
 def build():
+    SECTIONS, FIGURES = load_layout()
     en = json.loads((DATA / "transcript_en.json").read_text(encoding="utf-8"))
     zh = json.loads((DATA / "transcript_zh.json").read_text(encoding="utf-8"))
     assert len(en["paragraphs"]) == len(zh["paragraphs"]), "EN/ZH paragraph counts differ"
