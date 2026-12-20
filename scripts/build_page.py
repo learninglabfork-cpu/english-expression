@@ -89,14 +89,10 @@ h2 .zh {{ display: block; font-size: 18px; color: var(--muted); font-weight: 500
 .num {{ font: 600 12px/2.4 system-ui, sans-serif; color: var(--muted); text-align: right; }}
 .para p {{ margin: 0; }}
 .para .zh {{ margin-top: 10px; font-size: 17px; line-height: 1.9; color: var(--zh); }}
-.para.reaction {{ grid-template-columns: 44px 1fr; padding: 8px 0; }}
-.para.reaction p {{ font: italic 15px/1.6 system-ui, sans-serif; color: var(--muted); display: inline; }}
-.para.reaction .zh {{ display: inline; margin: 0 0 0 10px; font-size: 15px; }}
 body.only-en .zh:not(h1 + .zh):not(h2 .zh) {{ display: none; }}
 body.only-zh .en {{ display: none; }}
 body.only-zh .para .zh {{ margin-top: 0; font-size: 18px; }}
 body.only-zh h2 .zh {{ font-size: 26px; color: var(--ink); font-weight: 700; }}
-body.only-zh .para.reaction .zh {{ margin-left: 0; }}
 figure {{ margin: 32px -24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }}
 figure img {{ display: block; width: 100%; height: auto; }}
 figcaption {{ padding: 12px 18px 14px; font: 14px/1.55 system-ui, sans-serif; color: var(--muted); }}
@@ -159,13 +155,11 @@ def build():
         if i in SECTIONS:
             se, sz = SECTIONS[i]
             parts.append(f'<h2><span class="en">{esc(se)}</span><span class="zh">{esc(sz)}</span></h2>')
-        if re.fullmatch(r"\(.*\)", e):  # audience reactions such as (Laughter)
-            parts.append(f'<div class="para reaction"><span class="num"></span>'
-                         f'<div><p class="en">{esc(e)}</p><p class="zh">{esc(z)}</p></div></div>')
-        else:
-            num += 1
-            parts.append(f'<div class="para" id="p{num}"><span class="num">{num:02d}</span>'
-                         f'<div><p class="en">{esc(e)}</p><p class="zh">{esc(z)}</p></div></div>')
+        if re.fullmatch(r"\(.*\)", e):  # skip audience reactions such as (Laughter)
+            continue
+        num += 1
+        parts.append(f'<div class="para" id="p{num}"><span class="num">{num:02d}</span>'
+                     f'<div><p class="en">{esc(e)}</p><p class="zh">{esc(z)}</p></div></div>')
         if i in FIGURES:
             img, ce, cz = FIGURES[i]
             assert (SITE / "images" / img).exists(), f"missing image {img}; run make_images.py first"
