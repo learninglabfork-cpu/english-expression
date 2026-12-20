@@ -20,4 +20,5 @@ python scripts/build_page.py data site
 | `scripts/fetch_transcript.py` | Downloads the English transcript from ted.com (Next.js page data, GraphQL fallback) |
 | `data/transcript_zh.json` | Paragraph-aligned Chinese translation (written by Claude; not an official TED translation) |
 | `scripts/make_images.py` | Draws 8 illustrations of the talk's ideas with matplotlib |
+| `scripts/riso.py` | Prints each illustration in Risograph style: spot-colour inks, halftone dots, grain, misregistration, overprint |
 | `scripts/build_page.py` | Merges EN + ZH + images into `site/index.html` |

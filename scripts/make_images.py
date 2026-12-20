@@ -21,16 +21,25 @@ for f in font_manager.findSystemFonts():
         font_manager.fontManager.addfont(f)
 plt.rcParams["font.family"] = ["WenQuanYi Zen Hei", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
+# flat, aliased render: every pixel is one ink, so riso.py separates cleanly
+for k in ("patch.antialiased", "lines.antialiased", "text.antialiased"):
+    plt.rcParams[k] = False
 
-INK = "#1f2330"
-MUTED = "#6b7080"
-BG = "#fbf8f3"
-BLUE = "#257de0"     # categorical slot 1
-ORANGE = "#f47230"   # categorical slot 2
-GREEN = "#3f9b4f"
-MATCHA = "#8fbf5a"
-BROWN = "#8a5a3c"
-RED = "#d64545"
+# Risograph spot-colour inks (see scripts/riso.py); tints become halftone dots.
+from riso import INKS, PAPER, risograph
+
+INK = INKS["black"]
+MUTED = INKS["blue"]        # secondary text printed in blue ink
+BG = PAPER
+BLUE = INKS["blue"]
+ORANGE = INKS["orange"]
+GREEN = INKS["green"]
+MATCHA = "#86cfa3"          # ~50% green tint
+BROWN = INKS["brown"]
+RED = INKS["fluo_pink"]
+YELLOW = INKS["yellow"]
+SKIN_1 = "#f9b9d9"          # ~35% fluorescent pink tint
+SKIN_2 = "#fbb998"          # ~45% orange tint
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "site/images")
 OUT.mkdir(parents=True, exist_ok=True)
@@ -62,12 +71,17 @@ def arrow(ax, p, q, color=INK, lw=2.5, style="-|>", rad=0.0):
 
 
 def save(fig, name):
-    fig.savefig(OUT / name, dpi=130, facecolor=BG)
+    """Render flat colours, then print it Riso-style to a .jpg."""
+    flat = OUT / name
+    fig.savefig(flat, dpi=260, facecolor=BG)  # 2x, halved after printing
     plt.close(fig)
-    print("wrote", OUT / name)
+    dst = flat.with_suffix(".jpg")
+    risograph(flat, dst)
+    flat.unlink()
+    print("wrote", dst)
 
 
-def head(ax, cx, cy, s=1.0, facing=1, color="#e9c9a8"):
+def head(ax, cx, cy, s=1.0, facing=1, color=SKIN_1):
     """Simple side-profile head; facing=1 looks right, -1 looks left."""
     ax.add_patch(Circle((cx, cy), 9 * s, fc=color, ec=INK, lw=2))
     ax.add_patch(Polygon([(cx + facing * 8.3 * s, cy + 1 * s), (cx + facing * 11 * s, cy - 2 * s),
@@ -77,10 +91,10 @@ def head(ax, cx, cy, s=1.0, facing=1, color="#e9c9a8"):
 
 
 def bulb(ax, cx, cy, s=1.0):
-    ax.add_patch(Circle((cx, cy), 4 * s, fc="#ffd84d", ec=INK, lw=2))
+    ax.add_patch(Circle((cx, cy), 4 * s, fc=YELLOW, ec=INK, lw=2))
     ax.add_patch(Rectangle((cx - 1.8 * s, cy - 6.5 * s), 3.6 * s, 3 * s, fc="#b8b8b8", ec=INK, lw=2))
     for dx, dy in [(-7, 0), (7, 0), (0, 7), (-5, 5), (5, 5)]:
-        ax.plot([cx + dx * 0.75 * s, cx + dx * s], [cy + dy * 0.75 * s, cy + dy * s], color="#f2a600", lw=2.5)
+        ax.plot([cx + dx * 0.75 * s, cx + dx * s], [cy + dy * 0.75 * s, cy + dy * s], color=ORANGE, lw=2.5)
 
 
 # 1 ─ "You are all mind readers"
@@ -88,7 +102,7 @@ def img_mind_readers():
     fig, ax = canvas()
     title(ax, "You are all mind readers", "你们每个人都是读心者")
     head(ax, 30, 38, 1.4, 1)
-    head(ax, 130, 38, 1.4, -1, color="#c99b78")
+    head(ax, 130, 38, 1.4, -1, color=SKIN_2)
     bulb(ax, 24, 62, 1.2)
     bulb(ax, 136, 62, 1.2)
     for i, r in enumerate([6, 11, 16, 21, 26]):
@@ -145,7 +159,7 @@ def img_structure():
         for k in range(a, b + 1):
             ax.plot([xs[k], xm], [y_w + 3.5, y - 3], color=BLUE, lw=1.5)
         hw = (xs[b] - xs[a]) / 2 + 7.5
-        box(ax, xm - hw, y - 3, 2 * hw, 9, "#e6f0fc", BLUE, lw=1.5, r=1.5)
+        box(ax, xm - hw, y - 3, 2 * hw, 9, "#f6ef9a", BLUE, lw=1.5, r=1.5)
         ax.text(xm, y + 1.5, lab, ha="center", va="center", fontsize=10.5, color=INK, linespacing=1.1)
     for xm in mids:
         ax.plot([xm, 80], [72, 79], color=BLUE, lw=1.5)
@@ -171,16 +185,16 @@ def img_structure():
 def img_infinite():
     fig, ax = canvas()
     title(ax, "Finite resources, infinite sentences", "有限的资源，无限的句子")
-    ax.add_patch(Ellipse((40, 40), 44, 34, fc="#f4c6cf", ec=INK, lw=2.5))
+    ax.add_patch(Ellipse((40, 40), 44, 34, fc=SKIN_1, ec=INK, lw=2.5))
     for dx in (-12, 0, 12):
-        ax.plot([40 + dx - 4, 40 + dx + 2, 40 + dx - 2], [52, 42, 30], color="#c47a8a", lw=2)
+        ax.plot([40 + dx - 4, 40 + dx + 2, 40 + dx - 2], [52, 42, 30], color=RED, lw=2)
     ax.text(40, 15, "finite words + rules\n有限的单词 + 规则", ha="center", fontsize=13, color=INK)
     arrow(ax, (66, 40), (86, 40), BLUE, lw=3)
     sents = ["The green walrus sneezed…", "A purple cat sang…", "My latte dreamed of…", "Seven owls debated…",
              "绿色的海象打了个喷嚏…", "Il pleut des chats…", "Tomorrow, the moon…"]
     for i, s in enumerate(sents):
         y = 66 - i * 7.5
-        ax.text(92 + (i % 2) * 6, y, s, fontsize=12.5, color=INK, alpha=1 - i * 0.1, va="center")
+        ax.text(92 + (i % 2) * 6, y, s, fontsize=12.5, color=[INK, BLUE, RED, GREEN, ORANGE, BLUE, RED][i], va="center")
     ax.text(140, 12, "∞", fontsize=48, color=BLUE, ha="center", va="center")
     save(fig, "04_finite_infinite.png")
 
@@ -213,7 +227,7 @@ def img_recipe():
 def walrus(ax, cx, cy, s, body):
     ax.add_patch(Ellipse((cx, cy), 30 * s, 22 * s, fc=body, ec=INK, lw=2))
     ax.add_patch(Circle((cx + 10 * s, cy + 9 * s), 8 * s, fc=body, ec=INK, lw=2))
-    ax.add_patch(Ellipse((cx + 14 * s, cy + 6 * s), 9 * s, 6 * s, fc="#e8d3b5", ec=INK, lw=1.5))
+    ax.add_patch(Ellipse((cx + 14 * s, cy + 6 * s), 9 * s, 6 * s, fc="#fde9a0", ec=INK, lw=1.5))
     for dx in (12, 16):
         ax.add_patch(Polygon([(cx + dx * s, cy + 4 * s), (cx + (dx + 1.5) * s, cy + 4 * s),
                               (cx + (dx + 0.8) * s, cy - 4 * s)], fc="white", ec=INK, lw=1.2))

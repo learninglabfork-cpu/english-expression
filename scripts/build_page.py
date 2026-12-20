@@ -15,21 +15,21 @@ SITE = Path(sys.argv[2] if len(sys.argv) > 2 else "site")
 
 # paragraph index -> (image file, English caption, Chinese caption)
 FIGURES = {
-    0: ("01_mind_readers.png", "Sounds are just vibrations in the air, yet listeners recover the speaker's idea.",
+    0: ("01_mind_readers.jpg", "Sounds are just vibrations in the air, yet listeners recover the speaker's idea.",
         "声音只是空气中的振动，听众却能还原说话者的想法。"),
-    5: ("02_in_vivo_in_silico.png", "Three ways to experiment on language — and why AI offers a new one.",
+    5: ("02_in_vivo_in_silico.jpg", "Three ways to experiment on language — and why AI offers a new one.",
         "研究语言的三种实验途径，以及 AI 为何提供了新选择。"),
-    10: ("03_structure.png", "The same ten words: with structure they mean something; reversed, they mean nothing.",
+    10: ("03_structure.jpg", "The same ten words: with structure they mean something; reversed, they mean nothing.",
          "同样十个词：有结构就有意义，倒过来就毫无意义。"),
-    11: ("04_finite_infinite.png", "A finite set of words and rules yields an infinite number of sentences.",
+    11: ("04_finite_infinite.jpg", "A finite set of words and rules yields an infinite number of sentences.",
          "有限的单词和规则，能生成无限多的句子。"),
-    17: ("05_recipe.png", "The research recipe: train, predict, then test what structures were learned.",
+    17: ("05_recipe.jpg", "The research recipe: train, predict, then test what structures were learned.",
          "研究配方：训练、预测，再测试模型学到了哪些结构。"),
-    20: ("06_walrus_association.png", "Strong associations (walrus → brown) can override the structure “green walrus”.",
+    20: ("06_walrus_association.jpg", "Strong associations (walrus → brown) can override the structure “green walrus”.",
          "强烈的联想（海象 → 棕色）会压倒“绿色的海象”这一结构。"),
-    21: ("07_data_gap.png", "≈100 million words for a 10-year-old vs. ≈200 billion tokens for GPT-3.",
+    21: ("07_data_gap.jpg", "≈100 million words for a 10-year-old vs. ≈200 billion tokens for GPT-3.",
          "10 岁儿童约 1 亿个单词，GPT-3 约 2000 亿个词元。"),
-    22: ("08_questions.png", "Three questions to ask the next time you use an AI.",
+    22: ("08_questions.jpg", "Three questions to ask the next time you use an AI.",
          "下次使用 AI 时可以问自己的三个问题。"),
 }
 
