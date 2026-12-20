@@ -49,16 +49,19 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title_en} · {title_zh}</title>
+<meta name="claude:search" content="A bilingual English and Chinese reading page for a TED talk about what AI can reveal about how human language works. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
 <style>
 :root {{
   --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
   --accent: #257de0; --accent-2: #f47230; --zh: #3b3f4d;
 }}
 @media (prefers-color-scheme: dark) {{
-  :root {{ --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  :root:not([data-theme=light]) {{ --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
           --accent: #4b97ef; --zh: #c9cbd2; }}
-  figure img {{ filter: brightness(.92); }}
+  :root:not([data-theme=light]) figure img {{ filter: brightness(.92); }}
 }}
+:root[data-theme=dark] {{ --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  --accent: #4b97ef; --zh: #c9cbd2; }}
 * {{ box-sizing: border-box; }}
 html {{ scroll-behavior: smooth; }}
 body {{ margin: 0; background: var(--bg); color: var(--ink);
