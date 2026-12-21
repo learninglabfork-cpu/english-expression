@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "0": ["Ranking the risks of AI", "AI 风险的轻重排序"],
+    "6": ["Right and wrong predictions", "说中与说错的预测"],
+    "14": ["Inside the black box", "黑箱之内"],
+    "24": ["Do they understand? Can they feel?", "它们理解吗？能感受吗？"],
+    "31": ["Pink elephants: what subjective experience really is", "粉色小象：主观体验到底是什么"],
+    "49": ["Humanity, chatbots or chimpanzees?", "人类、聊天机器人还是黑猩猩？"],
+    "65": ["One rule for a superintelligence", "给超级智能的一条规则"],
+    "71": ["The decentering of humanity", "人类失去中心地位"],
+    "89": ["Training agents and paying for data", "训练智能体与为数据付费"],
+    "97": ["Advice for the next ten years", "给未来十年的建议"]
+  },
+  "figures": {
+    "3": ["01_risk_hierarchy.jpg", "Hinton's map of AI risks: bad actors and side effects now, an existential threat later.", "辛顿眼中的 AI 风险：眼下的恶意滥用与副作用，以及长远的生存威胁。"],
+    "7": ["02_predictions.jpg", "Two predictions that came true — and the radiologist prediction he owns as wrong.", "两次说中的预测，以及他承认说错的放射科医生预测。"],
+    "18": ["03_falling_leaf.jpg", "We can read the first and last layers, and explain why a leaf flutters — but not predict where it lands.", "我们能看懂首尾两层，也能解释树叶为何飘动，却无法预测它落在哪里。"],
+    "46": ["04_pink_elephants.jpg", "Not pink qualia in an inner theater, but a hypothetical state of the real world.", "不是心中剧场里的“粉色感受质”，而是真实世界的一种假设状态。"],
+    "48": ["05_prism_chatbot.jpg", "A chatbot fooled by a prism uses “subjective experience” exactly as we do.", "被棱镜误导的聊天机器人，使用“主观体验”一词的方式和我们完全一样。"],
+    "70": ["06_smarter_kinder.jpg", "Making AI smarter and making it kinder may be orthogonal — so rivals can cooperate on kindness.", "让 AI 更聪明与让它更善良可能互不相关，因此对手也能在“善良”上合作。"],
+    "76": ["07_decentering.jpg", "Copernicus, Darwin, and now AI: each time, humans learn they are less central.", "哥白尼、达尔文，再到 AI：人类一次次认识到自己并非中心。"],
+    "92": ["08_battery_hens.jpg", "Breeding the best single hen fails; breeding the best cage works. Reward agents as a group.", "只选最能下蛋的单只母鸡会失败，选最能下蛋的一笼才行。智能体也应按群体奖励。"]
+  }
+}

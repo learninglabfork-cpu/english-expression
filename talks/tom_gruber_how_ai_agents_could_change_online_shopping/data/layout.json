@@ -1,0 +1,19 @@
+{"sections": {
+  "0": ["From Siri to a new wave of AI agents", "从 Siri 到新一波 AI 智能体"],
+  "2": ["Incentives drive the AI", "激励机制决定 AI 的目标"],
+  "6": ["Another way: an agent-based marketplace", "另一条路：基于智能体的市场"],
+  "11": ["Trust, privacy and negotiation", "信任、隐私与谈判"],
+  "15": ["Why it beats today's platforms", "为什么它胜过今天的平台"],
+  "17": ["How a system like this takes hold", "这样的系统如何扎根"],
+  "19": ["Beyond shopping", "不只是购物"]
+ },
+ "figures": {
+  "1": ["01_agents_for_you.jpg", "The big idea: your own buyer agent meets sellers' agents directly — no ad platform in the middle.", "核心理念：你的买方智能体直接对接卖方智能体——中间没有广告平台。"],
+  "3": ["02_incentives.jpg", "The business model sets the AI's objective; online ads are a ~$670 billion-a-year business.", "商业模式决定 AI 的目标；网络广告每年约 6700 亿美元。"],
+  "4": ["03_sponsored_search.jpg", "Today's search for “the best e-bike”: results ranked by paid sponsorship, the best fit missing.", "今天搜索“最好的电动自行车”：结果按付费推广排序，最合适的那款却不在其中。"],
+  "7": ["04_buyer_agent.jpg", "A buyer agent works like a personal shopper: ask, research, then ask better questions.", "买方智能体就像私人导购：先提问，再调研，然后提出更好的问题。"],
+  "9": ["05_bulletin_board.jpg", "Buyers post “wanted” notes, sellers post “for sale” — on many synced bulletin boards.", "买家贴“求购”，卖家贴“出售”——发布在多个相互同步的公告板上。"],
+  "11": ["06_speed_date.jpg", "A quick “speed date”, then an encrypted channel: the buyer stays anonymous, the seller shows its reputation.", "先“快速约会”，再进入加密通道：买家保持匿名，卖家出示信誉。"],
+  "13": ["07_win_win.jpg", "Each agent optimizes for its owner, which can produce win-win deals.", "每个智能体都为主人谋求最优，结果可以是双赢。"],
+  "16": ["08_ranked_by_fit.jpg", "Ranked by who paid vs. ranked by how well it fits your needs.", "按谁付了钱排序，对比按是否符合你的需求排序。"]
+ }}

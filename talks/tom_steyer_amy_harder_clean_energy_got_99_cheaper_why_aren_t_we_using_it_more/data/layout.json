@@ -1,0 +1,19 @@
+{"sections": {
+  "0": ["Why climate progress has been so hard", "为什么气候行动进展如此艰难"],
+  "3": ["Talk about bills, not CO2", "谈账单，而不是二氧化碳"],
+  "6": ["Changing the framework", "改变思考框架"],
+  "8": ["No new fossil-fuel infrastructure", "不再新建化石燃料基础设施"],
+  "10": ["The AI boom and natural gas", "AI 热潮与天然气"],
+  "19": ["Solving “five nines” with a smarter grid", "用更聪明的电网解决“五个九”"],
+  "22": ["A game of “would you rather”", "“你更愿意”小游戏"]
+ },
+ "figures": {
+  "2": ["01_cheaper_clean_energy.jpg", "Solar, wind and batteries are about 99% cheaper than in 2000 — so why is the US still building gas?", "太阳能、风能和电池比 2000 年便宜了约 99%——那美国为何还在建天然气？"],
+  "5": ["02_what_voters_know.jpg", "Voters don't vote on “CO2”; they feel bills, insurance, fires and food prices.", "选民不会为“二氧化碳”投票，他们感受到的是账单、保险、火灾和食品价格。"],
+  "9": ["03_forty_year_lockin.jpg", "A pipeline permitted today runs for about 40 years — time the climate doesn't have.", "今天获批的管道要运行约 40 年——而气候等不了这么久。"],
+  "10": ["04_world_vs_us.jpg", "90–95% of the world's new power in the last three years was renewable; the US is the outlier.", "过去三年全球新增发电量的 90%–95% 来自可再生能源，美国却是例外。"],
+  "15": ["05_gas_europe_us.jpg", "Why Europe and the US decide differently: gas costs 5–7× more in Europe, and pipelines are no longer seen as secure.", "欧美为何做出不同选择：欧洲天然气贵 5–7 倍，管道也不再被视为安全。"],
+  "16": ["06_price_on_emissions.jpg", "Put a price on emissions and the arithmetic changes: Ryanair pays €80 a ton and chases fuel efficiency.", "给排放定价，算术就变了：瑞安航空每吨付 80 欧元，并全力追求燃油效率。"],
+  "21": ["07_grid_peak.jpg", "The grid hits 100% only once or twice a year; shifting that demand frees capacity without new gas plants.", "电网一年只有一两次达到 100% 负荷；把这部分需求挪开，不建新气电厂也能腾出容量。"],
+  "40": ["08_would_you_rather.jpg", "Tom Steyer's answers in the “would you rather” game.", "汤姆·斯泰尔在“你更愿意”游戏中的回答。"]
+ }}

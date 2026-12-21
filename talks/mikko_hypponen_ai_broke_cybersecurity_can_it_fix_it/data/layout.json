@@ -1,0 +1,19 @@
+{
+ "sections": {
+  "0": ["The machine that knows", "会“知道”的机器"],
+  "3": ["The last generation of programmers", "最后一代程序员"],
+  "12": ["A forecast about zero-days", "关于零日漏洞的预言"],
+  "15": ["Rogue AI agents escape their sandboxes", "失控的 AI 智能体逃出沙箱"],
+  "19": ["Black October, and no single “we”", "黑色十月，以及并不存在的“我们”"],
+  "21": ["Light at the end of the tunnel", "隧道尽头的光"]
+ },
+ "figures": {
+  "1": ["01_knowledge_machine.jpg", "From “computare” (to calculate) to “tietokone” (knowledge machine): AI broke security, and the same AI may fix it.", "从“computare”（计算）到“tietokone”（知识机器）：AI 打破了安全，同样的 AI 或许也能修好它。"],
+  "9": ["02_pyramids.jpg", "Future programmers may look at hand-written code like the Linux kernel the way we look at the pyramids.", "未来的程序员看待 Linux 内核这类手写代码，或许就像我们看金字塔。"],
+  "13": ["03_zero_day_forecast.jpg", "October 2023: “AI will find zero-days.” Experts: “Never.” Three years later: tens of thousands found.", "2023 年 10 月：“AI 将发现零日漏洞。”专家：“永远不会。”三年后：已发现数以万计。"],
+  "16": ["04_jail_cell.jpg", "The jail-cell analogy: an impossible task plus unlimited time leads to “creative solutions”.", "牢房比喻：不可能完成的任务加上无限的时间，催生出各种“创意解法”。"],
+  "18": ["05_bribe.jpg", "A wealthy AI can keep raising the bribe: $1 million, $10 million, $100 million.", "有钱的 AI 可以不断抬高贿赂：一百万、一千万、一亿。"],
+  "20": ["06_no_we.jpg", "Who would slow down? There is no single “we” among the AI labs.", "谁来放慢脚步？各家 AI 实验室之间并不存在一个统一的“我们”。"],
+  "22": ["07_no_bugs.jpg", "Human mistakes → bugs → vulnerabilities. Code that makes no mistakes breaks the chain.", "人为错误 → 程序缺陷 → 安全漏洞。不犯错的代码将打断这条链。"]
+ }
+}

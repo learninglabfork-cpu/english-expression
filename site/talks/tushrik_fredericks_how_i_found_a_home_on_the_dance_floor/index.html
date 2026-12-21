@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I found a home on the dance floor · 我如何在舞池中找到归属</title>
+<meta name="claude:search" content="A bilingual English and Chinese reading page for the TED talk How I found a home on the dance floor. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
+<style>
+:root {
+  --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
+  --accent: #257de0; --accent-2: #f47230; --zh: #3b3f4d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+          --accent: #4b97ef; --zh: #c9cbd2; }
+  :root:not([data-theme=light]) figure img { filter: brightness(.92); }
+}
+:root[data-theme=dark] { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  --accent: #4b97ef; --zh: #c9cbd2; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 18px/1.7 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+.zh, .zh-ui { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+header { max-width: 860px; margin: 0 auto; padding: 64px 24px 24px; }
+.kicker { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 14px 0 6px; font-weight: 700; }
+h1 + .zh { font-size: clamp(22px, 3.4vw, 30px); color: var(--muted); margin: 0 0 18px; }
+.meta { font: 15px/1.6 system-ui, sans-serif; color: var(--muted); }
+.meta a, .home { color: var(--accent); }
+.home { display: inline-block; margin-bottom: 18px; font: 15px system-ui, sans-serif; text-decoration: none; }
+.toolbar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.toolbar .in { max-width: 860px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 8px; align-items: center;
+  font: 14px system-ui, sans-serif; }
+.toolbar button { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); padding: 6px 14px;
+  border-radius: 999px; cursor: pointer; font: inherit; }
+.toolbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.toolbar .sp { flex: 1; }
+.toolbar .count { color: var(--muted); }
+main { max-width: 860px; margin: 0 auto; padding: 8px 24px 80px; }
+h2 { font-size: 26px; margin: 56px 0 4px; line-height: 1.3; }
+h2 .zh { display: block; font-size: 18px; color: var(--muted); font-weight: 500; }
+.para { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.num { font: 600 12px/2.4 system-ui, sans-serif; color: var(--muted); text-align: right; }
+.para p { margin: 0; }
+.para .zh { margin-top: 10px; font-size: 17px; line-height: 1.9; color: var(--zh); }
+body.only-en .zh:not(h1 + .zh):not(h2 .zh) { display: none; }
+body.only-zh .en { display: none; }
+body.only-zh .para .zh { margin-top: 0; font-size: 18px; }
+body.only-zh h2 .zh { font-size: 26px; color: var(--ink); font-weight: 700; }
+figure { margin: 32px -24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 12px 18px 14px; font: 14px/1.55 system-ui, sans-serif; color: var(--muted); }
+figcaption .zh { display: block; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; font: 13px/1.6 system-ui, sans-serif; color: var(--muted); }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .para { grid-template-columns: 1fr; }
+  .num { text-align: left; line-height: 1.6; }
+  figure { margin: 24px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../../index.html">← All talks · 全部演讲</a><br><div class="kicker">TED · Bilingual transcript · 中英对照</div>
+  <h1 class="en-title">How I found a home on the dance floor</h1>
+  <div class="zh">我如何在舞池中找到归属</div>
+  <div class="meta">Speaker · 演讲者：Tushrik Fredericks（图什里克·弗雷德里克斯）<br>
+    Source · 来源：<a href="https://www.ted.com/talks/tushrik_fredericks_how_i_found_a_home_on_the_dance_floor">https://www.ted.com/talks/tushrik_fredericks_how_i_found_a_home_on_the_dance_floor</a></div>
+</header>
+<nav class="toolbar" aria-label="Language view">
+  <div class="in zh-ui">
+    <button data-mode="both" aria-pressed="true">EN + 中文</button>
+    <button data-mode="only-en" aria-pressed="false">English</button>
+    <button data-mode="only-zh" aria-pressed="false">中文</button>
+    <span class="sp"></span><span class="count">7 paragraphs · 5 illustrations</span>
+  </div>
+</nav>
+<main>
+<h2><span class="en">Go back to the feeling</span><span class="zh">回到感受本身</span></h2>
+<div class="para" id="p1"><span class="num">01</span><div><p class="en">Put on some headphones, close your eyes, and really, really allow your body to feel what you hear inside of the sound. And as you follow that sound, it can be any movement that comes out of your body. But I think closing the eyes can allow you to become a little less self-conscious, because it does that for me. And with that, I think it will allow for you to ... to start to feel a little bit and start to explore and play. And it doesn't have to look any specific way. It doesn't have to be a specific thing. Feeling, literally, go back to the feeling. And the feeling, I think, is the thing that's going to ... it really has the power to liberate us.</p><p class="zh">戴上耳机，闭上眼睛，真正、真正地让你的身体去感受声音里你所听到的东西。当你跟随那声音时，身体里流露出的任何动作都可以。不过我觉得闭上眼睛能让你少一点拘谨和不自在，因为它对我就有这样的作用。这样一来，我想你就能……开始慢慢有点感觉，开始去探索、去玩。它不必看起来是某种特定的样子，也不必是某个特定的东西。感受——真的，回到感受本身。而我认为，感受正是那个……它真正拥有让我们获得解放的力量。</p></div></div>
+<div class="para" id="p2"><span class="num">02</span><div><p class="en">My name is Tushrik Fredericks. I am a multidisciplinary artist working in dance and choreography.</p><p class="zh">我叫图什里克·弗雷德里克斯，是一名跨领域艺术家，从事舞蹈与编舞创作。</p></div></div>
+<figure><img src="images/01_home_on_the_dance_floor.jpg" alt="Music in, movement out: a dancer lets the feeling lead — from Johannesburg house music to connection with others." loading="lazy"><figcaption><span class="en">Music in, movement out: a dancer lets the feeling lead — from Johannesburg house music to connection with others.</span><span class="zh">音乐进入，动作流出：舞者让感受引领——从约翰内斯堡的浩室音乐，到与他人的联结。</span></figcaption></figure>
+<h2><span class="en">So in your body, you're out of it</span><span class="zh">沉浸于身体，又超脱于身体</span></h2>
+<div class="para" id="p3"><span class="num">03</span><div><p class="en">When I kind of dissolve my ego and just allow my body to take over in space, just, you know, gliding and grooving and being playful. It's like this out-of-body experience. There's this awareness of your body, yet you're so unaware. It's almost like you're so in your body that you're out of your body. I always, always, always return back to house dancing.</p><p class="zh">当我仿佛把自我消融掉，只是让身体在空间里接管一切，就那样，你知道的，滑行、律动、玩耍。那就像一种灵魂出窍的体验。你对自己的身体有所觉察，却又浑然不觉。几乎就像你太沉浸在身体里，以至于跳出了身体之外。我总是、总是、总是会回到浩室舞（house dancing）。</p></div></div>
+<figure><img src="images/02_in_body_out_of_body.jpg" alt="Dissolve the ego and let the body take over: so in your body that you are out of it." loading="lazy"><figcaption><span class="en">Dissolve the ego and let the body take over: so in your body that you are out of it.</span><span class="zh">消融自我，让身体接管：太沉浸于身体，以至于跳出了身体。</span></figcaption></figure>
+<h2><span class="en">House music feels like home</span><span class="zh">浩室音乐就是家</span></h2>
+<div class="para" id="p4"><span class="num">04</span><div><p class="en">I grew up in Johannesburg, South Africa, where house music was a part and is still a huge part of the culture back home. There's just something about hearing a house track that, of course, you know, there are the drums that are the base of the music. And then there's, you know, vocals added in and, you know, there are different nuances inside of the music. But that to me really feels like home inside of my soul. It, like, ignites something inside of my body that I can immediately, just, like, you know, I can just drop into.</p><p class="zh">我在南非约翰内斯堡长大，在那里，浩室音乐（house music）曾经是、如今依然是家乡文化中非常重要的一部分。听到一首浩室曲目时，总有某种东西——当然，你知道，鼓点是这种音乐的基础，然后再加上人声，你知道，音乐里还有各种细微的变化。但对我来说，它真的让我的灵魂感到回到了家。它就像点燃了我身体里的某种东西，让我能立刻，就那样，你知道，一下子融入进去。</p></div></div>
+<figure><img src="images/03_house_track.jpg" alt="The layers of a house track: drums at the base, vocals added, nuances on top." loading="lazy"><figcaption><span class="en">The layers of a house track: drums at the base, vocals added, nuances on top.</span><span class="zh">一首浩室曲目的层次：鼓点打底，加上人声，再叠上细微变化。</span></figcaption></figure>
+<h2><span class="en">Seeing and being seen</span><span class="zh">看见彼此，也被看见</span></h2>
+<div class="para" id="p5"><span class="num">05</span><div><p class="en">I would be in those spaces and, you know, the dancers would kind of, like ... You know, they’ll kind of, like, flow towards each other and flow past each other. I would actually feel it in my body. I would feel very cool to actually, like, you know, move towards them or kind of, like, try to groove with them a little bit or dance with them a little bit.</p><p class="zh">我会待在那样的场合里，而舞者们会有点像……你知道，他们会有点像是朝彼此流动过去，又从彼此身边流动而过。我真的能在身体里感受到它。我会觉得特别酷，真的想要，你知道，朝他们靠过去，或者试着跟他们一起律动一下，跟他们一起跳一会儿。</p></div></div>
+<div class="para" id="p6"><span class="num">06</span><div><p class="en">And dancing for yourself and dancing with other people feels very generous. You know, you actually ... You're moving your body in front of somebody while they simultaneously move theirs. There's so much beauty in that. There's so much vulnerability in that. There's so much honesty and generosity, and dance and movement can be used as a tool to really connect us and really find ways to ... see each other and also to be seen at the same time. I don’t know -- it just seems so ... It just seems so real.</p><p class="zh">为自己跳舞、和别人一起跳舞，都让人感到非常慷慨。你知道，你其实是……你在别人面前舞动你的身体，而他们同时也在舞动他们的身体。这里面有太多的美，有太多的脆弱，有太多的真诚与慷慨。舞蹈和律动可以成为一种工具，真正把我们联结起来，真正找到方法去……看见彼此，同时也被看见。我说不清——它就是显得那么……它就是显得那么真实。</p></div></div>
+<figure><img src="images/04_seen_and_be_seen.jpg" alt="Dancing with others: flowing toward and past each other — beauty, vulnerability, honesty, generosity." loading="lazy"><figcaption><span class="en">Dancing with others: flowing toward and past each other — beauty, vulnerability, honesty, generosity.</span><span class="zh">与他人共舞：朝彼此流动、擦肩而过——美、脆弱、真诚与慷慨。</span></figcaption></figure>
+<div class="para" id="p7"><span class="num">07</span><div><p class="en">Yeah, I really, really, really believe that people should dance.</p><p class="zh">是的，我真的、真的、真的相信，人们应该跳舞。</p></div></div>
+<figure><img src="images/05_people_should_dance.jpg" alt="How to start: headphones on, eyes closed, follow the sound, no specific look — just dance." loading="lazy"><figcaption><span class="en">How to start: headphones on, eyes closed, follow the sound, no specific look — just dance.</span><span class="zh">如何开始：戴上耳机、闭上眼睛、跟随声音、不拘形式——跳起来吧。</span></figcaption></figure>
+</main>
+<footer>
+  English transcript © TED, retrieved from ted.com. 中文译文由 Claude 根据 TED 英文原稿逐段翻译，非 TED 官方译本。
+  Illustrations generated with Python (matplotlib) for study purposes.
+</footer>
+<script>
+document.querySelectorAll('.toolbar button').forEach(b => b.addEventListener('click', () => {
+  document.body.classList.remove('only-en', 'only-zh');
+  if (b.dataset.mode !== 'both') document.body.classList.add(b.dataset.mode);
+  document.querySelectorAll('.toolbar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+</script>
+</body>
+</html>

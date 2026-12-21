@@ -1,0 +1,16 @@
+{"sections": {
+ "0": ["We barely know the human body", "我们对人体知之甚少"],
+ "2": ["Medicine can't afford to fail fast", "医学承受不起“快速失败”"],
+ "5": ["Donated organs as a new test bed", "捐献器官：新的试验平台"],
+ "7": ["A louder signal, less noise", "信号更强，噪声更少"],
+ "9": ["From organs to models", "从器官到模型"],
+ "10": ["Grief, meaning and stewardship", "悲伤、意义与守护"]},
+ "figures": {
+ "1": ["01_organ_lab.jpg", "A donated human organ, kept working outside the body, becomes a place to test medicines safely.", "一个在体外保持运作的捐献人体器官，成为安全测试药物的场所。"],
+ "3": ["02_fast_vs_slow.jpg", "Technology learns by failing fast; medicine moves at a glacial pace because a mistake can cost a life.", "科技靠快速失败来学习；医学则慢如冰川，因为一次失误就可能让人丧命。"],
+ "4": ["03_drug_odds.jpg", "10–15 years, $2 billion+, and about 90% of drugs that start clinical trials never make it through.", "10–15 年、20 多亿美元，而进入临床试验的药物约有 90% 无法通过。"],
+ "6": ["04_organs_at_work.jpg", "Give an organ the right environment and it keeps doing its job: kidneys filter, livers make proteins and bile.", "给器官合适的环境，它就会继续工作：肾脏过滤，肝脏合成蛋白质、分泌胆汁。"],
+ "7": ["05_signal_noise.jpg", "In a patient, a blood sample mixes signals from the whole body; an isolated organ turns the volume up.", "在病人身上，血样混杂着全身的信号；离体器官则把信号“调大音量”。"],
+ "8": ["06_targeted_delivery.jpg", "Delivering a drug straight into the tumor instead of chemo circulating through the whole body.", "把药物直接送进肿瘤，而不是让化疗药物在全身循环。"],
+ "9": ["07_digital_first.jpg", "Simulate in a digital model, confirm in a physical organ, then go to the patient.", "先在数字模型中模拟，再在实体器官上验证，最后才用到病人身上。"],
+ "11": ["08_universe_of_data.jpg", "Each donated organ becomes a universe of data, and a chance to ask questions never asked before.", "每一个捐献的器官都化作一整个数据宇宙，让我们能提出从未提出过的问题。"]}}

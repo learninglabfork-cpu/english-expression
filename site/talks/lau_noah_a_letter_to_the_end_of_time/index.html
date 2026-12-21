@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A letter to the end of time · 写给时间尽头的一封信</title>
+<meta name="claude:search" content="A bilingual English and Chinese reading page for the TED talk A letter to the end of time. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
+<style>
+:root {
+  --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
+  --accent: #257de0; --accent-2: #f47230; --zh: #3b3f4d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+          --accent: #4b97ef; --zh: #c9cbd2; }
+  :root:not([data-theme=light]) figure img { filter: brightness(.92); }
+}
+:root[data-theme=dark] { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  --accent: #4b97ef; --zh: #c9cbd2; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 18px/1.7 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+.zh, .zh-ui { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+header { max-width: 860px; margin: 0 auto; padding: 64px 24px 24px; }
+.kicker { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 14px 0 6px; font-weight: 700; }
+h1 + .zh { font-size: clamp(22px, 3.4vw, 30px); color: var(--muted); margin: 0 0 18px; }
+.meta { font: 15px/1.6 system-ui, sans-serif; color: var(--muted); }
+.meta a, .home { color: var(--accent); }
+.home { display: inline-block; margin-bottom: 18px; font: 15px system-ui, sans-serif; text-decoration: none; }
+.toolbar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.toolbar .in { max-width: 860px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 8px; align-items: center;
+  font: 14px system-ui, sans-serif; }
+.toolbar button { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); padding: 6px 14px;
+  border-radius: 999px; cursor: pointer; font: inherit; }
+.toolbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.toolbar .sp { flex: 1; }
+.toolbar .count { color: var(--muted); }
+main { max-width: 860px; margin: 0 auto; padding: 8px 24px 80px; }
+h2 { font-size: 26px; margin: 56px 0 4px; line-height: 1.3; }
+h2 .zh { display: block; font-size: 18px; color: var(--muted); font-weight: 500; }
+.para { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.num { font: 600 12px/2.4 system-ui, sans-serif; color: var(--muted); text-align: right; }
+.para p { margin: 0; }
+.para .zh { margin-top: 10px; font-size: 17px; line-height: 1.9; color: var(--zh); }
+body.only-en .zh:not(h1 + .zh):not(h2 .zh) { display: none; }
+body.only-zh .en { display: none; }
+body.only-zh .para .zh { margin-top: 0; font-size: 18px; }
+body.only-zh h2 .zh { font-size: 26px; color: var(--ink); font-weight: 700; }
+figure { margin: 32px -24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 12px 18px 14px; font: 14px/1.55 system-ui, sans-serif; color: var(--muted); }
+figcaption .zh { display: block; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; font: 13px/1.6 system-ui, sans-serif; color: var(--muted); }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .para { grid-template-columns: 1fr; }
+  .num { text-align: left; line-height: 1.6; }
+  figure { margin: 24px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../../index.html">← All talks · 全部演讲</a><br><div class="kicker">TED · Bilingual transcript · 中英对照</div>
+  <h1 class="en-title">A letter to the end of time</h1>
+  <div class="zh">写给时间尽头的一封信</div>
+  <div class="meta">Speaker · 演讲者：Lau Noah（劳·诺亚）<br>
+    Source · 来源：<a href="https://www.ted.com/talks/lau_noah_a_letter_to_the_end_of_time">https://www.ted.com/talks/lau_noah_a_letter_to_the_end_of_time</a></div>
+</header>
+<nav class="toolbar" aria-label="Language view">
+  <div class="in zh-ui">
+    <button data-mode="both" aria-pressed="true">EN + 中文</button>
+    <button data-mode="only-en" aria-pressed="false">English</button>
+    <button data-mode="only-zh" aria-pressed="false">中文</button>
+    <span class="sp"></span><span class="count">33 paragraphs · 7 illustrations</span>
+  </div>
+</nav>
+<main>
+<h2><span class="en">One day, it all ends</span><span class="zh">总有一天，一切都会结束</span></h2>
+<div class="para" id="p1"><span class="num">01</span><div><p class="en">Hello. We don't know each other, really. But I know something about you that you know about me. And that is that one day, for now, this, all of this, this doom-doom, doom-doom, doom-doom, it ends. And my wish for you is that when it does, you get to feel like this.</p><p class="zh">你好。其实我们并不相识。但我知道你的一件事，你也知道我的这件事：总有一天——就目前而言——这一切，所有这一切，这咚咚、咚咚、咚咚的心跳，都会停止。而我对你的祝愿是：当那一天来临时，你能有这样的感受。</p></div></div>
+<figure><img src="images/01_letter_end_of_time.jpg" alt="A heartbeat that will one day stop, and a cherry pit in the heart that grows into a tree." loading="lazy"><figcaption><span class="en">A heartbeat that will one day stop, and a cherry pit in the heart that grows into a tree.</span><span class="zh">终有一天会停止的心跳，以及心中那颗长成大树的樱桃核。</span></figcaption></figure>
+<h2><span class="en">Song: “I can go easy”</span><span class="zh">歌：《我可以安然离去》</span></h2>
+<div class="para" id="p2"><span class="num">02</span><div><p class="en">Take my breath away in the evening when my hard days are done.</p><p class="zh">在傍晚夺走我的呼吸吧，在我艰难的日子结束之时。</p></div></div>
+<div class="para" id="p3"><span class="num">03</span><div><p class="en">Take it fast at night while I’m sleeping until you know for sure I’m gone.</p><p class="zh">在夜里我熟睡时迅速带走它吧，直到你确知我已离去。</p></div></div>
+<div class="para" id="p4"><span class="num">04</span><div><p class="en">'Cause I have loved so many lovers, and I have sang so many songs.</p><p class="zh">因为我爱过那么多爱人，我唱过那么多歌。</p></div></div>
+<div class="para" id="p5"><span class="num">05</span><div><p class="en">So when it's time to go I'll hear this voice and know that I can go, I can go easy.</p><p class="zh">所以当离开的时刻到来，我会听见这个声音，知道我可以走了，我可以安然离去。</p></div></div>
+<div class="para" id="p6"><span class="num">06</span><div><p class="en">Take my tired hands both together for they know what a prayer’s worth.</p><p class="zh">握住我疲惫的双手，把它们合在一起，因为它们懂得一次祈祷的分量。</p></div></div>
+<div class="para" id="p7"><span class="num">07</span><div><p class="en">Watch them lose their strength, turn into feathers and still maintain their warmth.</p><p class="zh">看着它们失去力气，化作羽毛，却依然保有温暖。</p></div></div>
+<div class="para" id="p8"><span class="num">08</span><div><p class="en">'Cause they have held so many lovers and they have played so many songs.</p><p class="zh">因为它们拥抱过那么多爱人，它们弹奏过那么多歌。</p></div></div>
+<div class="para" id="p9"><span class="num">09</span><div><p class="en">So when it’s time to go I'll hold these hands and know that I can go, I can go easy.</p><p class="zh">所以当离开的时刻到来，我会握住这双手，知道我可以走了，我可以安然离去。</p></div></div>
+<div class="para" id="p10"><span class="num">10</span><div><p class="en">Take my sins, my friends. Now that you know me I might as well confess all the times I felt terribly lonely and drowned it with dreams of success.</p><p class="zh">带走我的罪吧，朋友们。既然你们已经认识了我，我不妨坦白：多少次我感到无比孤独，便用成功的梦想把它淹没。</p></div></div>
+<div class="para" id="p11"><span class="num">11</span><div><p class="en">But I have learned so many lessons. Hoped to right so many wrongs.</p><p class="zh">但我学到了那么多教训，曾希望弥补那么多过错。</p></div></div>
+<div class="para" id="p12"><span class="num">12</span><div><p class="en">So when it's time to go this humble one will know that she can go, she can go easy. That I can go I can go easy</p><p class="zh">所以当离开的时刻到来，这个卑微的人会知道，她可以走了，她可以安然离去。我可以走了，我可以安然离去。</p></div></div>
+<figure><img src="images/02_go_easy.jpg" alt="The song hands over three things: breath, tired hands, and sins, so that she can go easy." loading="lazy"><figcaption><span class="en">The song hands over three things: breath, tired hands, and sins, so that she can go easy.</span><span class="zh">这首歌交出了三样东西：呼吸、疲惫的双手和罪，好让她安然离去。</span></figcaption></figure>
+<h2><span class="en">The cherry tree and little Stella</span><span class="zh">樱桃树与小斯黛拉</span></h2>
+<div class="para" id="p13"><span class="num">13</span><div><p class="en">Once upon a time there was a cherry tree that lived on top of a mountain. He loved watching the ritualistic lives of the people from a small town below by the sea. The fishermen working on the boats, the children playing on the dock. But his favorite thing of all was to receive the visit of little Stella, a young girl who, every afternoon, would climb up on his branches and tell him all the dreams that she wanted to come true when she grew up. He would offer her some cherries and listen to her stories. And while he did so, he would look upon the ocean and shiver, for he had a feeling that something frightening was hiding underwater.</p><p class="zh">从前，有一棵樱桃树，生长在一座山的山顶上。他喜欢俯瞰山下海边小镇里人们周而复始的生活：在船上劳作的渔夫，在码头上嬉戏的孩子。但他最喜欢的，是小斯黛拉的来访。这个小女孩每天下午都会爬上他的枝头，把长大后想要实现的所有梦想讲给他听。他会送她一些樱桃，听她讲故事。而在倾听的时候，他会眺望大海，不禁打个寒颤，因为他隐隐觉得，有什么可怕的东西藏在水下。</p></div></div>
+<figure><img src="images/03_tree_on_the_mountain.jpg" alt="The cherry tree on the mountain, little Stella in its branches, and something hiding under the sea." loading="lazy"><figcaption><span class="en">The cherry tree on the mountain, little Stella in its branches, and something hiding under the sea.</span><span class="zh">山顶的樱桃树、枝头的小斯黛拉，以及藏在海底的东西。</span></figcaption></figure>
+<h2><span class="en">A Spanish song of brave souls</span><span class="zh">西班牙语之歌：勇敢的灵魂</span></h2>
+<div class="para" id="p14"><span class="num">14</span><div><p class="en">(Spanish) According to the fairy tale under a cherry tree in bloom was born a beautiful song which sings in the souls of the brave ones living under the sun, and in their freedom exists great suffering.</p><p class="zh">（西班牙语）童话里说，在一棵盛开的樱桃树下，诞生了一首美丽的歌。它在阳光下勇敢者的灵魂中歌唱，而在他们的自由之中，存在着巨大的苦难。</p></div></div>
+<div class="para" id="p15"><span class="num">15</span><div><p class="en">It is the price one pays to live drinking from truth the tireless love within the mournful beauty of being happy.</p><p class="zh">这是一个人为了活着所付出的代价：从真理中啜饮那不知疲倦的爱，啜饮幸福那哀伤的美。</p></div></div>
+<div class="para" id="p16"><span class="num">16</span><div><p class="en">And you, my old friend you laugh with me, how sweet, it feels so good to suffer by your side.</p><p class="zh">而你，我的老朋友，你和我一起笑，多么甜蜜，在你身边受苦，感觉竟如此美好。</p></div></div>
+<div class="para" id="p17"><span class="num">17</span><div><p class="en">Wandering pirates of courage, wild ones addicted to love, warriors armed with skin of poets and the bones of loyal dreamers.</p><p class="zh">流浪的勇气海盗，沉迷于爱的狂野之人，以诗人的皮肤和忠诚梦想家的骨骼武装起来的战士。</p></div></div>
+<div class="para" id="p18"><span class="num">18</span><div><p class="en">How hard to describe what seeing you makes me feel. Two naked souls dancing over the raw mountains of existence. We must deserve a party, it’s on me.</p><p class="zh">多么难以描述，见到你让我有怎样的感受。两个赤裸的灵魂，在存在的荒凉山脉上起舞。我们理应好好庆祝一番，这次我请客。</p></div></div>
+<div class="para" id="p19"><span class="num">19</span><div><p class="en">Give me your hand and cry freely. Your mind isn’t made to make you suffer endlessly, for one must live in peace.</p><p class="zh">把手给我，尽情地哭吧。你的心不是生来让你无休止地受苦的，因为人必须活得平静。</p></div></div>
+<div class="para" id="p20"><span class="num">20</span><div><p class="en">Do you remember that cherry tree? that kiss? Take, with all your might the memory of paper planes of bread and honey and of me, watching you smile.</p><p class="zh">你还记得那棵樱桃树吗？那个吻呢？用尽你全部的力气，带走这份记忆吧：纸飞机，面包和蜂蜜，还有我，看着你微笑。</p></div></div>
+<h2><span class="en">Sadness steals the children's dreams</span><span class="zh">“悲伤”偷走孩子们的梦想</span></h2>
+<div class="para" id="p21"><span class="num">21</span><div><p class="en">Oh, the tree was right because at the bottom of the ocean lived a beautiful goddess named Sadness. And her one desire was to keep the mystery of the ocean alive. For that, she needed the dreams inside of the hearts of children who are not yet afraid of failing. So, on the eve of every child's seventh birthday, Sadness would make her way into town to steal the dreams from the hearts of the sleeping children. And then she'd sprinkle them all over the waves. But when the dreams are taken from your heart, a void so big remains that she carried a basket full of little stones that she would exchange for each one of the dreams that she took. That way, in the morning, the children would wake up unaware that anything had changed.</p><p class="zh">噢，樱桃树的感觉没错，因为在海底住着一位美丽的女神，名叫“悲伤”。她唯一的愿望，就是让大海的神秘永存。为此，她需要孩子们心中的梦想——那些还不害怕失败的孩子。于是，在每个孩子七岁生日的前夜，悲伤都会潜入小镇，从熟睡的孩子心中偷走梦想，然后把它们撒满海浪。可是当梦想从你心里被拿走，就会留下一个巨大的空洞，所以她提着一篮小石子，每拿走一个梦想，就放进一颗石子来交换。这样一来，到了早晨，孩子们醒来，并不知道有什么已经改变。</p></div></div>
+<figure><img src="images/04_sadness_swaps_dreams.jpg" alt="On the night before a child&#x27;s 7th birthday, Sadness takes the dreams and leaves a stone." loading="lazy"><figcaption><span class="en">On the night before a child's 7th birthday, Sadness takes the dreams and leaves a stone.</span><span class="zh">在孩子七岁生日前夜，“悲伤”拿走梦想，留下一颗石子。</span></figcaption></figure>
+<div class="para" id="p22"><span class="num">22</span><div><p class="en">The tree soon realized Sadness' plans. But he was just the tree. So when Stella's seventh birthday arrived, he could do nothing but watch in despair, roots anchored in the ground. Stella slept peacefully as Sadness climbed up on her window, leaned over the sleeping girl, shook her head and walked away.</p><p class="zh">樱桃树很快就看穿了悲伤的计划。可他只是一棵树。所以当斯黛拉的七岁生日到来时，他什么也做不了，只能绝望地看着，根牢牢扎在土里。斯黛拉安详地睡着，悲伤爬上她的窗台，俯身看着熟睡的女孩，摇了摇头，然后走开了。</p></div></div>
+<div class="para" id="p23"><span class="num">23</span><div><p class="en">Why did she leave Stella's dreams alone? I don't know. Do you know?</p><p class="zh">她为什么放过了斯黛拉的梦想？我不知道。你知道吗？</p></div></div>
+<h2><span class="en">Song: “Sing me to sleep”</span><span class="zh">歌：《为我唱歌，哄我入睡》</span></h2>
+<div class="para" id="p24"><span class="num">24</span><div><p class="en">I can carry mountains their weight I have known to sink on my shoulders. Sharp and burning stones, I have walked unbothered grief binding my feet, crowning just another wound that never bleeds. But in the deep falling of this lone calling I would bet all in for someone to sing me to sleep. I have held my sorrow, a million days on end, and time steals and borrows but my knees won’t bend.</p><p class="zh">我能扛起群山，我知道它们的重量压在我的肩上。锋利而灼热的石头，我曾若无其事地走过，悲痛缚住我的双脚，为又一道永不流血的伤口加冕。可是在这孤独呼唤的深深坠落里，我愿押上一切，只求有人为我唱一首歌，哄我入睡。我抱着我的悲伤，日复一日，过了一百万天，时间偷走又借去，但我的膝盖不会弯曲。</p></div></div>
+<div class="para" id="p25"><span class="num">25</span><div><p class="en">I've carved out the raindrops from under the ground and have fed the rivers till my fears could drown.</p><p class="zh">我从地下凿出雨滴，喂养河流，直到我的恐惧被淹没。</p></div></div>
+<div class="para" id="p26"><span class="num">26</span><div><p class="en">But in the deep falling of this lone calling I would bet all in for someone to sing me to sleep.</p><p class="zh">可是在这孤独呼唤的深深坠落里，我愿押上一切，只求有人为我唱一首歌，哄我入睡。</p></div></div>
+<div class="para" id="p27"><span class="num">27</span><div><p class="en">And in this deep falling of this lone calling I would bet all in for someone to sing me to sleep.</p><p class="zh">而在这孤独呼唤的深深坠落里，我愿押上一切，只求有人为我唱一首歌，哄我入睡。</p></div></div>
+<h2><span class="en">The cherry pit in Stella's heart</span><span class="zh">斯黛拉心中的樱桃核</span></h2>
+<div class="para" id="p28"><span class="num">28</span><div><p class="en">Do you want to know why Sadness didn't take the dreams from Stella's heart? Yeah? Well, because that same afternoon Stella had gone up to see the cherry tree, as she always did. But this time, she had come up with the greatest dream her mind could imagine. She was so excited telling the tree all about it and eating cherries, that she swallowed a cherry pit, which fell inside her heart. So when Sadness leaned over her, she mistook that cherry pit for one of her stones, and she left, thinking that she had already stolen the dreams from that little girl's heart before.</p><p class="zh">你们想知道为什么悲伤没有拿走斯黛拉心中的梦想吗？想吗？好，那是因为就在那天下午，斯黛拉像往常一样上山去看樱桃树。但这一次，她想出了她的头脑所能想象的最伟大的梦想。她一边兴奋地把这个梦想讲给樱桃树听，一边吃着樱桃，结果吞下了一颗樱桃核，那颗核落进了她的心里。所以当悲伤俯身看她时，把那颗樱桃核错当成了自己的石子，于是就离开了，以为自己早就偷走了这个小女孩心中的梦想。</p></div></div>
+<figure><img src="images/05_stone_or_cherry_pit.jpg" alt="To Sadness, a cherry pit looks just like one of her stones, so Stella keeps her dreams." loading="lazy"><figcaption><span class="en">To Sadness, a cherry pit looks just like one of her stones, so Stella keeps her dreams.</span><span class="zh">在“悲伤”眼里，樱桃核和她的石子一模一样，于是斯黛拉保住了梦想。</span></figcaption></figure>
+<div class="para" id="p29"><span class="num">29</span><div><p class="en">Stella continued to dream until the rest of her life. Most times in solitude, for many people carry stones in their hearts instead of cherry pits. And cherry trees need hours in the dead of winter to blossom. But when they do, isn't it a miracle?</p><p class="zh">斯黛拉一辈子都在继续做梦。大多数时候是孤独的，因为很多人心里装的是石子，而不是樱桃核。而且樱桃树需要在严冬里熬过许多时辰才能开花。但当它们终于开花时，那难道不是一个奇迹吗？</p></div></div>
+<figure><img src="images/06_winter_to_blossom.jpg" alt="Cherry trees need hours in the dead of winter before they blossom." loading="lazy"><figcaption><span class="en">Cherry trees need hours in the dead of winter before they blossom.</span><span class="zh">樱桃树要在严冬里熬过许多时辰，才会开花。</span></figcaption></figure>
+<div class="para" id="p30"><span class="num">30</span><div><p class="en">On the last one of Stella's days, she was buried right next to her cherry tree. And that little cherry pit inside her heart sprouted, and she herself became a tree. Imagine her joy the day a little boy climbed up on her branches and started telling her all the dreams that he wanted to come true. So while offering him some cherries, she whispered to his ear, "Make sure, as you dream about your life, to keep a sweet tooth, a listening friend and a tender heart."</p><p class="zh">在斯黛拉生命的最后一天，她被安葬在她的樱桃树旁边。她心中那颗小小的樱桃核发了芽，她自己也变成了一棵树。想象一下她有多么欢喜：那一天，一个小男孩爬上她的枝头，开始把他想要实现的所有梦想讲给她听。于是她一边送他樱桃，一边在他耳边低语：“在你梦想人生的时候，一定要留住一颗爱甜的心、一位愿意倾听的朋友，和一颗温柔的心。”</p></div></div>
+<figure><img src="images/07_three_gifts.jpg" alt="Stella, now a tree, gives a little boy three things to keep." loading="lazy"><figcaption><span class="en">Stella, now a tree, gives a little boy three things to keep.</span><span class="zh">已化作树的斯黛拉，送给小男孩三样要珍藏的东西。</span></figcaption></figure>
+<div class="para" id="p31"><span class="num">31</span><div><p class="en">Thank you.</p><p class="zh">谢谢。</p></div></div>
+<h2><span class="en">About the performer</span><span class="zh">关于这位表演者</span></h2>
+<div class="para" id="p32"><span class="num">32</span><div><p class="en">Jacob Collier: Hi, everybody, my name is Jacob Collier, and I'm your music curator for this year's TED. And the performance that you just witnessed, I'm sure, I'm certain, moved you. And there aren't that many musicians I can say that about, but Lau was one of those extraordinary people who has the ability to touch a spirit and to tell a story that I think reaches everyone in a different way. And I think the greatest musicians to me are those whose hearts you can hear through the way that they sing, the way that they play and the way they tell stories. Lau also illustrated everything that you just saw in that talk. All those beautiful illustrations that came up there, that's Lau. She's one of these multidisciplinary polymaths in a sense, and I'm thrilled to have had a chance to share her with you.</p><p class="zh">雅各布·科利尔（Jacob Collier）：大家好，我叫雅各布·科利尔，是今年 TED 的音乐策展人。我敢肯定，我确信，你们刚才看到的表演打动了你们。能让我这么说的音乐人并不多，但劳正是这样一位非凡的人：她能触动人的灵魂，讲出一个故事，我想这个故事会以不同的方式抵达每一个人。在我看来，最伟大的音乐人，是那些你能从他们的歌声、演奏和讲故事的方式中听见他们内心的人。刚才演讲中你们看到的一切，也都是劳亲手绘制的。屏幕上出现的那些美丽插画，全都出自劳之手。从某种意义上说，她是一位跨学科的多面手，我非常激动能有机会把她介绍给你们。</p></div></div>
+<div class="para" id="p33"><span class="num">33</span><div><p class="en">Thank you for listening and see you soon.</p><p class="zh">感谢聆听，我们很快再见。</p></div></div>
+</main>
+<footer>
+  English transcript © TED, retrieved from ted.com. 中文译文由 Claude 根据 TED 英文原稿逐段翻译，非 TED 官方译本。
+  Illustrations generated with Python (matplotlib) for study purposes.
+</footer>
+<script>
+document.querySelectorAll('.toolbar button').forEach(b => b.addEventListener('click', () => {
+  document.body.classList.remove('only-en', 'only-zh');
+  if (b.dataset.mode !== 'both') document.body.classList.add(b.dataset.mode);
+  document.querySelectorAll('.toolbar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+</script>
+</body>
+</html>

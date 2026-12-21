@@ -1,0 +1,15 @@
+{"sections": {
+  "0": ["Cooperation without domination", "没有支配的合作"],
+  "5": ["Hard rock and living organism", "坚硬的磐石与鲜活的有机体"],
+  "7": ["Can AI help us govern?", "AI 能帮助我们治理吗？"],
+  "11": ["Empower people, don't replace them", "赋能于人，而非取代人"],
+  "13": ["The lesson from chess", "国际象棋的启示"],
+  "18": ["Collective intelligence", "集体智慧"]},
+ "figures": {
+  "0": ["01_cooperation_without_domination.jpg", "The talk in one picture: a central choke point versus a network where people, helped by AI, cooperate with no one in charge.", "一图看懂本次对谈：中心化的卡点，对比一个在 AI 协助下、无人独揽大权的人际协作网络。"],
+  "2": ["02_scaling_trust.jpg", "Trust works in small groups; at scale we use money, governments and companies — which also concentrate power.", "小团体靠信任协作；规模变大后，我们依靠货币、政府和公司——它们也会让权力集中。"],
+  "4": ["03_no_single_point.jpg", "Remove any one node — even the Ethereum Foundation — and the network keeps running.", "去掉任何一个节点——哪怕是以太坊基金会——网络依然运转。"],
+  "6": ["04_rock_and_organism.jpg", "Two layers: a hard, stable protocol (anyone can join) and a living community that welcomes people in.", "两个层面：坚硬稳定的协议（人人可参与），以及欢迎人们加入的鲜活社区。"],
+  "10": ["05_ai_shadow.jpg", "An “AI shadow” sees secret information inside a cryptographic box; voters only get the outputs.", "“AI 影子”在密码学黑箱中查看机密信息，选民只得到输出结果。"],
+  "12": ["06_two_extremes.jpg", "Good automation saves hours of searching; bad automation turns each person into a 10,000-token summary.", "好的自动化省下数小时的搜索；坏的自动化把每个人压缩成一万个词元的摘要。"],
+  "14": ["07_chess_timeline.jpg", "For about 20 years in chess, AI plus a human beat AI alone.", "在国际象棋中，曾有约 20 年，“AI 加人”胜过单独的 AI。"]}}

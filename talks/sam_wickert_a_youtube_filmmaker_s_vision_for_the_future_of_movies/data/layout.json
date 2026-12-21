@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "0": ["Why text-to-video prompting falls short", "为什么文生视频提示词不够用"],
+    "6": ["A YouTube jack-of-all-trades", "YouTube 上的多面手"],
+    "13": ["400 shots in two weeks", "两周 400 个特效镜头"],
+    "18": ["Game engines and “The Last of Us”", "游戏引擎与《最后生还者》"],
+    "24": ["Using 3D to guide AI: a live demo", "用 3D 引导 AI：现场演示"],
+    "31": ["The best of both worlds", "两全其美"],
+    "38": ["The curator's reflection", "策展人的感想"]
+  },
+  "figures": {
+    "0": ["01_best_of_both_worlds.jpg", "Sam's vision: instead of pulling a prompt slot machine, combine 3D control with AI's efficiency.", "萨姆的愿景：不去拉“提示词老虎机”，而是把 3D 的掌控力与 AI 的效率结合起来。"],
+    "3": ["02_slot_machine_vs_curated.jpg", "A prompt gives a “mid” result; the curated “Chalk Warfare” style comes from real control.", "提示词只能得到平庸的结果；《粉笔大战》精心打磨的风格来自真正的掌控。"],
+    "5": ["03_thousands_of_decisions.jpg", "A filmmaker turns a script into video by making thousands of decisions in the middle.", "电影人在中间做出成千上万个决定，才把剧本变成视频。"],
+    "15": ["04_400_shots.jpg", "400 visual effects shots every two weeks for MrBeast — about as many as the whole of “The Matrix”.", "每两周为野兽先生完成 400 个特效镜头——大约相当于整部《黑客帝国》的数量。"],
+    "18": ["05_last_of_us_pipeline.jpg", "Capture data fed a real-time game engine so HBO's team could collaborate on previs over Zoom.", "捕捉数据输入实时游戏引擎，让 HBO 团队能通过 Zoom 协作完成预演。"],
+    "24": ["06_closing_the_divide.jpg", "Between the 3D reference and the final pixels lies a divide; the reference can now guide AI across it.", "3D 参考和最终画面之间隔着一道鸿沟；现在可以用参考来引导 AI 跨越它。"],
+    "30": ["07_one_photo_new_take.jpg", "One photo plus body-capture data was enough for AI to make a new, realistic take.", "一张照片加上身体捕捉数据，就足以让 AI 生成一条逼真的新镜头。"],
+    "38": ["08_last_20_percent.jpg", "In computer graphics the first 80% is easy; AI can help with the slow last 20%.", "在计算机图形中，前 80% 很容易；AI 可以帮忙完成耗时的最后 20%。"]
+  }
+}

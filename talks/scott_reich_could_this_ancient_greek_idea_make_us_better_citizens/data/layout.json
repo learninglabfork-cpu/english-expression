@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "0": ["A missing founding", "缺失的一次建国"],
+    "2": ["Athens trained its citizens", "雅典人培养公民"],
+    "5": ["What caring for Eli taught us", "照顾伊莱教会我们的事"],
+    "6": ["Service in return for service", "以服务换服务"],
+    "8": ["The fourth founding: a year of service", "第四次建国：一年的服务"],
+    "9": ["Emmy's year", "艾米的一年"],
+    "12": ["Leave it greater than we received it", "留下比接手时更伟大的国家"]
+  },
+  "figures": {
+    "1": ["01_fourth_founding.jpg",
+          "Three American foundings — and a missing fourth that shapes citizens themselves, borrowed from ancient Athens.",
+          "美国的三次建国，以及缺失的第四次：借鉴古雅典、重塑公民本身的建国。"],
+    "4": ["02_ephebeia.jpg",
+          "The Athenian Ephebeia: two years of training and an oath before full civic rights. Citizens are made, not born.",
+          "雅典的青年训练团：两年训练加一次宣誓，之后才获得完整公民权。公民是培养出来的，不是生出来的。"],
+    "5": ["03_circle_of_care.jpg",
+          "The community around Eli: therapists, teachers, neighbors and families who take responsibility for one another.",
+          "伊莱身边的社区：治疗师、老师、邻居和家庭，彼此承担责任。"],
+    "6": ["04_gi_bill_deal.jpg",
+          "The GI Bill's two-way promise, and what it built: homes, education and the modern middle class.",
+          "《退伍军人权利法案》的双向承诺，以及它带来的成果：住房、教育和现代中产阶级。"],
+    "7": ["05_rights_without_routines.jpg",
+          "A crisis of connection: we guarantee rights but lack the civic routines that hold them up.",
+          "连接的危机：我们保障了权利，却缺少支撑它的公民日常实践。"],
+    "8": ["06_year_of_service.jpg",
+          "The proposal: ages 18–24 give a year of service; the nation gives back education, job training and housing.",
+          "提议：18 至 24 岁的年轻人服务一年，国家回报以教育、职业培训和住房。"],
+    "9": ["07_emmys_cohort.jpg",
+          "Emmy's cohort: strangers from very different places who meet by working side by side.",
+          "艾米的同期伙伴：来自天南地北的陌生人，在并肩工作中相识。"],
+    "12": ["08_greater_than_received.jpg",
+           "The Athenian oath as the goal: leave the country not less, but greater than we received it.",
+           "以雅典誓言为目标：留下的国家不是更弱，而是比我们接手时更伟大。"]
+  }
+}

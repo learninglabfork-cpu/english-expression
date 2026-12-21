@@ -1,0 +1,18 @@
+{"sections": {
+  "0": ["The myth of the green premium", "“绿色溢价”的迷思"],
+  "5": ["Electric buses: value creation in practice", "电动公交车：价值创造的实践"],
+  "9": ["Where did we lose the plot?", "我们在哪里迷失了方向？"],
+  "11": ["Software recipes don't fit climate", "软件配方不适用于气候领域"],
+  "14": ["Heat pumps in Germany", "德国的热泵"],
+  "16": ["Green premium is not a fate", "绿色溢价并非宿命"]
+ },
+ "figures": {
+  "4": ["01_premium_vs_value.jpg", "Two mindsets: pay a green premium, or make things better, cheaper, faster and greener from the start.", "两种思维：支付绿色溢价，或者从一开始就让事物更好、更便宜、更快、更环保。"],
+  "6": ["02_bus_costs.jpg", "An electric bus costs 50–80% more to buy but is three times cheaper to run, paying back in 6–7 years.", "电动公交车购置价贵 50–80%，运营成本却只有三分之一，6–7 年即可收回差价。"],
+  "7": ["03_bus_recipe.jpg", "The recipe: finance the battery, run the depot chargers, sign a 12-year contract.", "配方：为电池融资、运营车场充电设施、签订 12 年合同。"],
+  "10": ["04_value_local.jpg", "Imported parts are a minority of the cost: panels ≈25% of a solar farm, batteries ≤35% of an EV.", "进口部件只占成本的少数：电池板约占太阳能电站的 25%，电池最多占电动汽车的 35%。"],
+  "12": ["05_software_vs_climate.jpg", "Software scales with a few more coders; climate tech must build physical infrastructure for years.", "软件多几个程序员就能扩张；气候科技必须花多年建设实体基础设施。"],
+  "13": ["06_missing_middle.jpg", "Patient infrastructure capital can fill the “missing middle” between venture money and maturity.", "有耐心的基础设施资本可以填补风险投资与成熟期之间“缺失的中间阶段”。"],
+  "15": ["07_heat_as_service.jpg", "Two paths to heat pumps: rebuild the whole system, or swap boilers inside an existing heat-as-a-service model.", "通往热泵的两条路：重建整个体系，或在现有的“供暖即服务”模式里更换锅炉。"],
+  "16": ["08_not_a_fate.jpg", "The same value-creation approach can reach many more sectors.", "同样的价值创造方法可以推广到更多领域。"]
+ }}

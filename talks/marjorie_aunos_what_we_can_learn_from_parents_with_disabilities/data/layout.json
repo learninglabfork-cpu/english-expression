@@ -1,0 +1,21 @@
+{
+ "sections": {
+  "0": ["Why we doubt disabled parents", "我们为何怀疑残障父母"],
+  "2": ["From researcher to subject", "从研究者到研究对象"],
+  "8": ["New rules to the game", "游戏有了新规则"],
+  "10": ["Right answers, wrong question", "正确的答案，错误的问题"],
+  "14": ["Solutions, not problems", "关注解决，而非问题"],
+  "22": ["Creative solutions from disabled parents", "残障父母的创意解决办法"],
+  "26": ["What every parent can learn", "每位父母都能学到的"]
+ },
+ "figures": {
+  "1": ["01_solutions_not_problems.jpg", "The talk in one picture: disabled parents spend less time on problems and more time finding solutions.", "一图看懂本演讲：残障父母少花时间盯着问题，多花时间寻找解决办法。"],
+  "9": ["02_new_rules.jpg", "A block thrown from the high chair — and a shrug that starts a new game with new rules.", "一块从高脚餐椅上扔下的积木，加上一次耸肩，开启了有新规则的游戏。"],
+  "13": ["03_stroller_timeline.jpg", "Months spent solving the stroller problem — by then, the baby had outgrown the solution.", "花了几个月解决婴儿车问题——等解决时，孩子已经长大，办法用不上了。"],
+  "15": ["04_two_approaches.jpg", "Problem-focused vs. solution-focused: the same goal, two very different paths.", "以问题为中心 vs 以解决为中心：同一个目标，两条截然不同的路。"],
+  "18": ["05_solution_steps.jpg", "How a solution-focused approach works, and what studies say it brings.", "以解决为中心的方法如何运作，以及研究表明它带来的好处。"],
+  "19": ["06_hockey_cleopatra.jpg", "Stairs or an icy ramp? A group of dads carried her in, like Cleopatra.", "楼梯还是结冰的坡道？一群爸爸把她抬了进去，就像抬埃及艳后。"],
+  "24": ["07_creative_solutions.jpg", "Three creative solutions: bells on sneakers, a church tutor, and bubbles at bath time.", "三个创意办法：运动鞋上的铃铛、教会里的家教、洗澡时的泡泡。"],
+  "26": ["08_sleep_solutions.jpg", "One problem, many family solutions: focus on what your family needs — rest.", "一个问题，多种家庭方案：关注你的家庭需要什么——休息。"]
+ }
+}
