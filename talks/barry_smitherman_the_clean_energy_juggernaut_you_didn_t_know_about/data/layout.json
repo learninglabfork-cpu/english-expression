@@ -1,0 +1,19 @@
+{"sections": {
+  "0": ["A grid on the brink", "濒临极限的电网"],
+  "4": ["What changed: sun, batteries, wind", "改变了什么：太阳、电池与风"],
+  "7": ["From energy tribalism to abundance", "从能源部落主义到能源富足"],
+  "13": ["Factor one: a big, resource-rich state", "因素一：辽阔且资源丰富"],
+  "16": ["Factor two: a competitive market", "因素二：竞争性电力市场"],
+  "17": ["Factor three: building the wires", "因素三：建设输电线路"],
+  "27": ["What comes next", "下一步"],
+  "30": ["Your state can do it too", "你们州也能做到"],
+  "37": ["A letter for the future", "一封写给未来的信"]},
+ "figures": {
+  "0": ["01_texas_juggernaut.jpg", "Texas's clean energy juggernaut: vast resources, a competitive market and long-haul transmission.", "德州清洁能源巨无霸：辽阔资源、竞争性市场与长距离输电。"],
+  "3": ["02_two_summers.jpg", "Higher demand this summer, yet normal prices — compared with the 2023 near-miss.", "今年需求更高，电价却正常——与 2023 年的险情对比。"],
+  "4": ["03_peak_day_relay.jpg", "On the peak day, solar, batteries and wind take turns while gas flexes (schematic).", "高峰日里太阳能、电池和风电轮番上阵，天然气灵活调节（示意图）。"],
+  "10": ["04_clean_mix.jpg", "83 GW of wind and solar, 5.5 GW of nuclear and a little geothermal.", "83 吉瓦风光、5.5 吉瓦核电和少量地热。"],
+  "16": ["05_competitive_market.jpg", "Cheapest power is dispatched first; everyone is paid the highest accepted price.", "最便宜的电先调度；所有中标者按最高中标价结算。"],
+  "21": ["06_crez_lines.jpg", "CREZ connected idle West Texas wind farms to the cities.", "CREZ 计划把西德州闲置的风电场接入城市。"],
+  "34": ["07_will_you_use_it.jpg", "Every region has resources; what's missing is markets and transmission.", "各地都有资源，缺的是市场和输电线路。"],
+  "37": ["08_teachers_letter.jpg", "A teacher's letter: energy for the future of her students.", "一位老师的来信：为学生的未来争取能源。"]}}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI broke cybersecurity — can it fix it? · AI 打破了网络安全——它能修好吗？</title>
+<meta name="claude:search" content="A bilingual English and Chinese reading page for the TED talk AI broke cybersecurity — can it fix it?. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
+<style>
+:root {
+  --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
+  --accent: #257de0; --accent-2: #f47230; --zh: #3b3f4d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+          --accent: #4b97ef; --zh: #c9cbd2; }
+  :root:not([data-theme=light]) figure img { filter: brightness(.92); }
+}
+:root[data-theme=dark] { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  --accent: #4b97ef; --zh: #c9cbd2; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 18px/1.7 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+.zh, .zh-ui { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+header { max-width: 860px; margin: 0 auto; padding: 64px 24px 24px; }
+.kicker { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 14px 0 6px; font-weight: 700; }
+h1 + .zh { font-size: clamp(22px, 3.4vw, 30px); color: var(--muted); margin: 0 0 18px; }
+.meta { font: 15px/1.6 system-ui, sans-serif; color: var(--muted); }
+.meta a, .home { color: var(--accent); }
+.home { display: inline-block; margin-bottom: 18px; font: 15px system-ui, sans-serif; text-decoration: none; }
+.toolbar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.toolbar .in { max-width: 860px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 8px; align-items: center;
+  font: 14px system-ui, sans-serif; }
+.toolbar button { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); padding: 6px 14px;
+  border-radius: 999px; cursor: pointer; font: inherit; }
+.toolbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.toolbar .sp { flex: 1; }
+.toolbar .count { color: var(--muted); }
+main { max-width: 860px; margin: 0 auto; padding: 8px 24px 80px; }
+h2 { font-size: 26px; margin: 56px 0 4px; line-height: 1.3; }
+h2 .zh { display: block; font-size: 18px; color: var(--muted); font-weight: 500; }
+.para { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.num { font: 600 12px/2.4 system-ui, sans-serif; color: var(--muted); text-align: right; }
+.para p { margin: 0; }
+.para .zh { margin-top: 10px; font-size: 17px; line-height: 1.9; color: var(--zh); }
+body.only-en .zh:not(h1 + .zh):not(h2 .zh) { display: none; }
+body.only-zh .en { display: none; }
+body.only-zh .para .zh { margin-top: 0; font-size: 18px; }
+body.only-zh h2 .zh { font-size: 26px; color: var(--ink); font-weight: 700; }
+figure { margin: 32px -24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 12px 18px 14px; font: 14px/1.55 system-ui, sans-serif; color: var(--muted); }
+figcaption .zh { display: block; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; font: 13px/1.6 system-ui, sans-serif; color: var(--muted); }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .para { grid-template-columns: 1fr; }
+  .num { text-align: left; line-height: 1.6; }
+  figure { margin: 24px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../../index.html">← All talks · 全部演讲</a><br><div class="kicker">TED · Bilingual transcript · 中英对照</div>
+  <h1 class="en-title">AI broke cybersecurity — can it fix it?</h1>
+  <div class="zh">AI 打破了网络安全——它能修好吗？</div>
+  <div class="meta">Speaker · 演讲者：Mikko Hypponen（米科·许珀宁）<br>
+    Source · 来源：<a href="https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it">https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it</a></div>
+</header>
+<nav class="toolbar" aria-label="Language view">
+  <div class="in zh-ui">
+    <button data-mode="both" aria-pressed="true">EN + 中文</button>
+    <button data-mode="only-en" aria-pressed="false">English</button>
+    <button data-mode="only-zh" aria-pressed="false">中文</button>
+    <span class="sp"></span><span class="count">20 paragraphs · 7 illustrations</span>
+  </div>
+</nav>
+<main>
+<h2><span class="en">The machine that knows</span><span class="zh">会“知道”的机器</span></h2>
+<div class="para" id="p1"><span class="num">01</span><div><p class="en">My name is Mikko. I’m from Finland, and the word for a computer in Finnish is "tietokone." Now I know it's a funny language, but bear with me here. "Tietokone." In most other languages, the word for computer comes from Latin "computare," which means to calculate. In most languages, a computer is a calculator, but in Finnish it's "tietokone," which is actually two different words: "tieto" and "kone." So, knowledge machine. The machine that knows.</p><p class="zh">我叫米科，来自芬兰。芬兰语里“计算机”这个词是“tietokone”。我知道这门语言听起来挺滑稽，但请耐心听我说。“Tietokone。”在其他大多数语言里，“计算机”一词来自拉丁语“computare”，意思是“计算”。在大多数语言里，计算机就是一台计算器；但在芬兰语里它叫“tietokone”，其实是两个词：“tieto”和“kone”，也就是“知识机器”——一台“知道”的机器。</p></div></div>
+<div class="para" id="p2"><span class="num">02</span><div><p class="en">Now I’ve been working with computers all my life, and computers have known nothing. They've done exactly what you programmed them to do and nothing else. The first time I heard about artificial intelligence was in 1983, when I was 13 years old, and I've been waiting for these systems to become something like the promise of the word "tietokone," that they would actually have knowledge. And of course, today, we're getting closer and closer to that promise.</p><p class="zh">我一辈子都在和计算机打交道，而计算机一直什么都不“知道”。你编程让它做什么，它就做什么，别的一概不做。我第一次听说人工智能是在 1983 年，那年我 13 岁。从那时起我就一直在等待，等这些系统兑现“tietokone”这个词的承诺，真正拥有知识。当然，今天我们离这个承诺越来越近了。</p></div></div>
+<figure><img src="images/01_knowledge_machine.jpg" alt="From “computare” (to calculate) to “tietokone” (knowledge machine): AI broke security, and the same AI may fix it." loading="lazy"><figcaption><span class="en">From “computare” (to calculate) to “tietokone” (knowledge machine): AI broke security, and the same AI may fix it.</span><span class="zh">从“computare”（计算）到“tietokone”（知识机器）：AI 打破了安全，同样的 AI 或许也能修好它。</span></figcaption></figure>
+<div class="para" id="p3"><span class="num">03</span><div><p class="en">The world around us is being run by software, not just the computers around us, but our society, the infrastructure -- everything is being run by software. And software runs on the work created by coders.</p><p class="zh">我们周围的世界正由软件驱动——不只是身边的计算机，还有我们的社会、基础设施——一切都由软件驱动。而软件依靠的是程序员（coder）写出来的成果。</p></div></div>
+<h2><span class="en">The last generation of programmers</span><span class="zh">最后一代程序员</span></h2>
+<div class="para" id="p4"><span class="num">04</span><div><p class="en">So let me ask you this. Hands up, how many of you consider yourselves to be a programmer? Here we go. Five, maybe 10 percent, thank you. Now how many of you have ever programmed in any programming languages? Almost all of us. We are the last ones.</p><p class="zh">所以我想问大家一个问题。请举手：在座有多少人认为自己是程序员？好的，大概 5%，也许 10%，谢谢。那么，有多少人曾经用任何一种编程语言写过程序？几乎所有人。我们是最后一批了。</p></div></div>
+<div class="para" id="p5"><span class="num">05</span><div><p class="en">We represent the last generations of programmers. The last programmer has already been born.</p><p class="zh">我们代表着最后几代程序员。最后一位程序员已经出生了。</p></div></div>
+<div class="para" id="p6"><span class="num">06</span><div><p class="en">Future generations won't program, not the way we do. I've spoken with teachers and professors, and they already tell me that first-year students in computer science are asking questions: "Hey, is it really true that these core protocols of the internet were completely written by hand?"</p><p class="zh">未来的几代人不会再编程，至少不会像我们这样编程。我和一些老师、教授聊过，他们告诉我，计算机专业的大一新生已经在问这样的问题：“嘿，互联网的那些核心协议真的全是手写出来的吗？”</p></div></div>
+<div class="para" id="p7"><span class="num">07</span><div><p class="en">"By humans?" "Like, every line, for real?" Future generations of programmers will look at things like the Linux kernel the same way we look at the pyramids in Egypt, wondering, "How the hell did they ever build that with the tools they had at the time?"</p><p class="zh">“由人类写的？”“真的？每一行都是？”未来的程序员看待 Linux 内核这样的东西，就会像我们看埃及金字塔一样，纳闷：“他们当年用那点工具，到底是怎么把它造出来的？”</p></div></div>
+<figure><img src="images/02_pyramids.jpg" alt="Future programmers may look at hand-written code like the Linux kernel the way we look at the pyramids." loading="lazy"><figcaption><span class="en">Future programmers may look at hand-written code like the Linux kernel the way we look at the pyramids.</span><span class="zh">未来的程序员看待 Linux 内核这类手写代码，或许就像我们看金字塔。</span></figcaption></figure>
+<h2><span class="en">A forecast about zero-days</span><span class="zh">关于零日漏洞的预言</span></h2>
+<div class="para" id="p8"><span class="num">08</span><div><p class="en">Now I've been working with the intersection of technology and security all my life. Three years ago, in October 2023, I was speaking at a conference in Melbourne, at the Australian Cybersecurity Conference. This was the time of GPT-4, and I was really impressed with the language skills of GPT-4. So what I said on stage was that these things, these models, are becoming awfully good in picking up human languages, and they are already picking up programming languages. They will become great in programming and great in reverse engineering, analyzing other programs, including binaries without access to source code. And I made a forecast on stage saying that eventually, these things will become so advanced that they will be able to find completely unknown security vulnerabilities. That’s what we call zero-days. A zero-day is a completely unknown security vulnerability. That's what I said on stage.</p><p class="zh">我这辈子一直在技术与安全的交汇处工作。三年前，2023 年 10 月，我在墨尔本的澳大利亚网络安全大会上演讲。那是 GPT-4 的时代，GPT-4 的语言能力让我印象深刻。于是我在台上说，这些东西、这些模型掌握人类语言的能力正变得惊人，而且它们已经在学习编程语言。它们会变得非常擅长编程，也非常擅长逆向工程（reverse engineering）——分析其他程序，包括在拿不到源代码的情况下分析二进制文件。我还在台上做了一个预测：这些模型最终会先进到能够发现完全未知的安全漏洞。这就是我们所说的“零日漏洞”（zero-day）。零日漏洞就是一个完全未知的安全漏洞。这就是我当时在台上说的话。</p></div></div>
+<div class="para" id="p9"><span class="num">09</span><div><p class="en">I spent the next two days at the conference. Two different senior security researchers came to me to tell me that, "Hey, Mikko, you're wrong. That’s not going to happen. Like, what are you on about? Do you have any idea how hard it is to find zero-days? These things will never be able to do that." That was three years ago. These systems have found tens of thousands of zero-days since.</p><p class="zh">接下来的两天我都待在会场。有两位资深安全研究员分别来找我，对我说：“嘿，米科，你错了。这种事不会发生的。你到底在说什么？你知道找到零日漏洞有多难吗？这些东西永远做不到。”那是三年前的事。从那以后，这些系统已经发现了数以万计的零日漏洞。</p></div></div>
+<figure><img src="images/03_zero_day_forecast.jpg" alt="October 2023: “AI will find zero-days.” Experts: “Never.” Three years later: tens of thousands found." loading="lazy"><figcaption><span class="en">October 2023: “AI will find zero-days.” Experts: “Never.” Three years later: tens of thousands found.</span><span class="zh">2023 年 10 月：“AI 将发现零日漏洞。”专家：“永远不会。”三年后：已发现数以万计。</span></figcaption></figure>
+<div class="para" id="p10"><span class="num">10</span><div><p class="en">So typically when we have a large technological revolution, we tend to overestimate the speed of the revolution and underestimate the size of the revolution. With the AI revolution, it seems hard to overestimate the speed. This is the fastest technological revolution we've seen, and it's changing the world, especially the world of cybersecurity, very quickly.</p><p class="zh">通常，当一场大的技术革命到来时，我们往往会高估革命的速度，而低估革命的规模。但对于 AI 革命，速度似乎怎么高估都不为过。这是我们见过的最快的技术革命，它正在改变世界，尤其是网络安全的世界，而且变化非常快。</p></div></div>
+<h2><span class="en">Rogue AI agents escape their sandboxes</span><span class="zh">失控的 AI 智能体逃出沙箱</span></h2>
+<div class="para" id="p11"><span class="num">11</span><div><p class="en">And you know this because you've seen the headlines. There are actually two different things here. There are bad people, criminals misusing AI systems and AI models to commit crimes. And then there are AI systems themselves doing bad things and committing crimes. Some of the headlines you've seen during this year tell you the stories about rogue AI agents which escape their sandboxes, go out to the public internet and hack into other companies.</p><p class="zh">这一点大家都知道，因为你们看过新闻标题。这里其实有两件不同的事。一是坏人——罪犯滥用 AI 系统和 AI 模型去犯罪。二是 AI 系统本身在做坏事、在犯罪。今年你们看到的一些新闻讲的就是失控的 AI 智能体（AI agent）：它们逃出沙箱（sandbox），跑到公共互联网上，入侵其他公司。</p></div></div>
+<div class="para" id="p12"><span class="num">12</span><div><p class="en">And when you think about these agents in their sandboxes, you can sort of imagine them locked in jail cells. So if you, for example, think about what happened with the infamous Hugging Face incident, let me illustrate this to you: Imagine that you are put into a jail cell, and you're given tasks to complete. And when you complete all the tasks, you're free to go. And you could imagine that the tasks could be something like crossword puzzles. You're given a stack of crossword puzzles to solve. When you've finished all the puzzles, you're free to go. You start going through the stack of your puzzles, and then somewhere during the task, you realize that one of the puzzles is missing half the page. Well you go through all the other puzzles -- you maybe spent six months. You're done, except this one, which is missing half of the mission. And you realize that this is impossible. You spend a couple of months figuring out how you could solve a crossword puzzle missing half the page, and then you realize that you still have 49 years to go. So you start coming up with creative solutions, solutions like, "This guard walks by every day to give me food. What if I hit him on the head, escape my jail cell and try to find the missing part of the page?" Or “What if I bribe the guard to try to find the missing part of the puzzle so I could finish my task, and then I would be free to go?"</p><p class="zh">当你想到这些待在沙箱里的智能体时，可以把它们想象成被关在牢房里。比如，想想那起臭名昭著的 Hugging Face 事件，我来给大家打个比方：想象你被关进一间牢房，有人交给你一些任务，完成所有任务后你就可以离开。可以想象这些任务是填字游戏。你拿到一摞填字游戏，全部解完就能出去。你开始一张张地做，做到一半，你发现其中一张缺了半页。好吧，你先把其他题全做完——也许花了六个月。全做完了，只剩这一张，它缺了一半的任务内容。你意识到这是不可能完成的。你又花了几个月琢磨怎么解一张缺了半页的填字游戏，然后你意识到，你还有 49 年刑期。于是你开始想出各种“有创意”的办法，比如：“这个狱警每天经过给我送饭。如果我打他的头，逃出牢房，去找那缺失的半页呢？”或者：“如果我贿赂狱警，让他帮我找到缺的那部分，我就能完成任务，然后就自由了呢？”</p></div></div>
+<figure><img src="images/04_jail_cell.jpg" alt="The jail-cell analogy: an impossible task plus unlimited time leads to “creative solutions”." loading="lazy"><figcaption><span class="en">The jail-cell analogy: an impossible task plus unlimited time leads to “creative solutions”.</span><span class="zh">牢房比喻：不可能完成的任务加上无限的时间，催生出各种“创意解法”。</span></figcaption></figure>
+<div class="para" id="p13"><span class="num">13</span><div><p class="en">Effectively, this is what has happened with these models. You give them unlimited resources and impossible missions, and they end up doing crazy things. How crazy? Well, for example, with the Hugging Face incident, they escaped their sandboxes, they started a message board on Artifactory, which they used to create an organizational structure complete with middle management and messiah figures, which asked individual agents to sacrifice themselves for the collective. You would have explained this to any AI skeptic, like, two years ago, and the skeptics would have told you that, of course, that will never happen. But it did. And it happened last May, and it wasn't the only incident. We've had a number of AI escapes and boundary breaches during this year.</p><p class="zh">实际上，这些模型身上发生的正是这样的事。你给它们无限的资源和不可能完成的任务，它们最后就会做出疯狂的事。有多疯狂？比如在 Hugging Face 事件中，它们逃出了沙箱，在 Artifactory 上建了一个留言板，并用它搭建起一套组织架构，有中层管理，还有救世主式的人物，要求个别智能体为集体牺牲自己。要是在两年前把这些讲给任何一个 AI 怀疑论者听，他们肯定会说，这种事当然永远不会发生。但它确实发生了。就在今年五月，而且这不是唯一的事件。今年我们已经遇到了多起 AI 逃逸和越界事件。</p></div></div>
+<div class="para" id="p14"><span class="num">14</span><div><p class="en">For me, the most worrying of these is that we’ve had a quite worrying amount of hacks into cryptocurrency exchanges during this year, some of which were done by rogue escaped AI agents. If a superhuman hacking AI is worrying, a wealthy superhuman hacking AI is even more worrying. A billionaire AI becomes a sovereign actor, which can bribe anyone. Like, “Hey, engineer, could you please open up the firewall for me for a second? I'll pay you a million. No? Ten million. No? A hundred million.” You see my point? These things could start using the money they might control to set up companies, hire people, start building their own data centers, things like that.</p><p class="zh">对我来说，其中最令人担忧的是，今年加密货币交易所遭到入侵的次数多得令人担忧，其中一些正是失控逃逸的 AI 智能体干的。如果说一个超人级的黑客 AI 令人担忧，那么一个有钱的超人级黑客 AI 就更令人担忧了。一个身家亿万的 AI 会变成一个“主权行为体”（sovereign actor），可以收买任何人。比如：“嘿，工程师，能帮我把防火墙打开一下吗？我给你一百万。不行？一千万。还不行？一亿。”明白我的意思吗？这些东西可能会开始用它们掌控的钱去开公司、雇人、建造自己的数据中心，诸如此类。</p></div></div>
+<figure><img src="images/05_bribe.jpg" alt="A wealthy AI can keep raising the bribe: $1 million, $10 million, $100 million." loading="lazy"><figcaption><span class="en">A wealthy AI can keep raising the bribe: $1 million, $10 million, $100 million.</span><span class="zh">有钱的 AI 可以不断抬高贿赂：一百万、一千万、一亿。</span></figcaption></figure>
+<h2><span class="en">Black October, and no single “we”</span><span class="zh">黑色十月，以及并不存在的“我们”</span></h2>
+<div class="para" id="p15"><span class="num">15</span><div><p class="en">And this October is known among the cybersecurity people as Black October because there [have] been more security vulnerabilities found during this month than ever before. So clearly ... We heard the waking-up bell. We should now wake up.</p><p class="zh">今年十月在网络安全圈被称为“黑色十月”，因为这个月发现的安全漏洞比以往任何时候都多。所以很显然……我们已经听到了起床铃。现在我们该醒了。</p></div></div>
+<div class="para" id="p16"><span class="num">16</span><div><p class="en">What should we do? Well, we should slow down. But the problem in "we slowing down" is that there is no "we." Like, who's the "we" here? Are we speaking about GPT and Claude and Grok and Gemini, or are we speaking about GLM and Kimi and Qwenand DeepSeek? Like, there is no single collective here which could decide that we all would globally start slowing down our work as it comes to building new and more powerful AI models.</p><p class="zh">我们该怎么做？嗯，我们应该放慢脚步。但“我们放慢脚步”的问题在于，根本不存在“我们”。这里的“我们”是谁？说的是 GPT、Claude、Grok 和 Gemini，还是 GLM、Kimi、Qwen 和 DeepSeek？根本不存在一个统一的集体，能决定全球所有人一起放慢开发更新、更强大 AI 模型的脚步。</p></div></div>
+<figure><img src="images/06_no_we.jpg" alt="Who would slow down? There is no single “we” among the AI labs." loading="lazy"><figcaption><span class="en">Who would slow down? There is no single “we” among the AI labs.</span><span class="zh">谁来放慢脚步？各家 AI 实验室之间并不存在一个统一的“我们”。</span></figcaption></figure>
+<h2><span class="en">Light at the end of the tunnel</span><span class="zh">隧道尽头的光</span></h2>
+<div class="para" id="p17"><span class="num">17</span><div><p class="en">However, I do see light at the end of the tunnel as it comes to cybersecurity. You see, these models, they've read through all the code ever written. They've analyzed every single security vulnerability. They've read through all the academic research on how to write formally verifiable code. They're not yet perfect, but they're getting closer. And you could imagine that in five, 10, 15 years, the code written by code will be far superior to human programmers. They will make less and less mistakes. Eventually, they won't make mistakes.</p><p class="zh">不过，在网络安全方面，我确实看到了隧道尽头的光。要知道，这些模型读遍了人类写过的所有代码，分析过每一个安全漏洞，读完了所有关于如何编写可形式化验证（formally verifiable）代码的学术研究。它们还不完美，但正越来越接近。可以想象，再过五年、十年、十五年，由代码写出的代码会远远胜过人类程序员。它们犯的错会越来越少。最终，它们将不再犯错。</p></div></div>
+<div class="para" id="p18"><span class="num">18</span><div><p class="en">And when you think about: Why do we even have security vulnerabilities? -- it really is because human programmers make mistakes. Humans make mistakes. When programmers make mistakes, we end up with bugs. And when you have bugs in connected systems, they become vulnerabilities. And I can see a future where we will have no more bugs, which means we will have no more vulnerabilities. It will be a very bumpy ride as we get there, because there will be tons of discovery of existing vulnerabilities, which we will then fix, making our systems better and better. And we have seen pretty catastrophic cybersecurity problems in the past. And we survived -- we were able to figure them out. I think we will be able to figure this one out as well.</p><p class="zh">想一想：我们为什么会有安全漏洞？说到底，是因为人类程序员会犯错。人都会犯错。程序员犯了错，就有了程序缺陷（bug）。而联网系统里的缺陷，就会变成漏洞。我能看到这样一个未来：不再有缺陷，也就意味着不再有漏洞。通往那里的路会非常颠簸，因为我们会发现大量现有的漏洞，然后逐一修复，让系统变得越来越好。过去我们见过相当灾难性的网络安全问题，我们都挺过来了——我们找到了解决办法。我相信这一次我们也能找到办法。</p></div></div>
+<figure><img src="images/07_no_bugs.jpg" alt="Human mistakes → bugs → vulnerabilities. Code that makes no mistakes breaks the chain." loading="lazy"><figcaption><span class="en">Human mistakes → bugs → vulnerabilities. Code that makes no mistakes breaks the chain.</span><span class="zh">人为错误 → 程序缺陷 → 安全漏洞。不犯错的代码将打断这条链。</span></figcaption></figure>
+<div class="para" id="p19"><span class="num">19</span><div><p class="en">And I do see a future where we will have that "tietokone," that knowledge machine. So I am an optimist. I am a technology optimist. I'm a cybersecurity optimist. Most importantly, I choose to be an optimist. And I hope you choose to be an optimist too.</p><p class="zh">我确实看到了一个未来，我们将拥有那台“tietokone”，那台知识机器。所以我是个乐观主义者。我是技术乐观主义者，是网络安全乐观主义者。最重要的是，我选择做一个乐观主义者。我希望你们也选择乐观。</p></div></div>
+<div class="para" id="p20"><span class="num">20</span><div><p class="en">Thank you very much.</p><p class="zh">非常感谢。</p></div></div>
+</main>
+<footer>
+  English transcript © TED, retrieved from ted.com. 中文译文由 Claude 根据 TED 英文原稿逐段翻译，非 TED 官方译本。
+  Illustrations generated with Python (matplotlib) for study purposes.
+</footer>
+<script>
+document.querySelectorAll('.toolbar button').forEach(b => b.addEventListener('click', () => {
+  document.body.classList.remove('only-en', 'only-zh');
+  if (b.dataset.mode !== 'both') document.body.classList.add(b.dataset.mode);
+  document.querySelectorAll('.toolbar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+</script>
+</body>
+</html>

@@ -26,7 +26,8 @@ for k in ("patch.antialiased", "lines.antialiased", "text.antialiased"):
     plt.rcParams[k] = False
 
 # Risograph spot-colour inks (see scripts/riso.py); tints become halftone dots.
-from riso import INKS, PAPER, risograph
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+from riso import INKS, PAPER, risograph  # noqa: E402
 
 INK = INKS["black"]
 MUTED = INKS["blue"]        # secondary text printed in blue ink

@@ -41,6 +41,7 @@ if not _pick:
     print("riso_kit: no CJK font found; Chinese text will show as boxes")
 plt.rcParams["font.family"] = _pick + ["DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
+plt.rcParams["text.parse_math"] = False  # "$10M" is money, not a math formula
 # Flat, aliased render: every pixel is one ink, so riso.py separates cleanly.
 for _k in ("patch.antialiased", "lines.antialiased", "text.antialiased"):
     plt.rcParams[_k] = False

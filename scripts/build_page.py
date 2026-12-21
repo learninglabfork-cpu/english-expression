@@ -1,6 +1,6 @@
 """Build a bilingual (English + Chinese) reading page from the transcript JSON files.
 
-Usage: python build_page.py [data_dir] [site_dir]
+Usage: python build_page.py [data_dir] [site_dir] [home_href]
 Reads <data>/transcript_en.json, <data>/transcript_zh.json and optional <data>/layout.json,
 writes <site>/index.html. Each figure is placed after the paragraph it illustrates;
 audience reactions such as (Laughter) are left out.
@@ -13,6 +13,7 @@ from pathlib import Path
 
 DATA = Path(sys.argv[1] if len(sys.argv) > 1 else "data")
 SITE = Path(sys.argv[2] if len(sys.argv) > 2 else "site")
+HOME = sys.argv[3] if len(sys.argv) > 3 else ""  # optional link back to an index page
 
 
 
@@ -55,7 +56,8 @@ header {{ max-width: 860px; margin: 0 auto; padding: 64px 24px 24px; }}
 h1 {{ font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 14px 0 6px; font-weight: 700; }}
 h1 + .zh {{ font-size: clamp(22px, 3.4vw, 30px); color: var(--muted); margin: 0 0 18px; }}
 .meta {{ font: 15px/1.6 system-ui, sans-serif; color: var(--muted); }}
-.meta a {{ color: var(--accent); }}
+.meta a, .home {{ color: var(--accent); }}
+.home {{ display: inline-block; margin-bottom: 18px; font: 15px system-ui, sans-serif; text-decoration: none; }}
 .toolbar {{ position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }}
 .toolbar .in {{ max-width: 860px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 8px; align-items: center;
@@ -91,7 +93,7 @@ footer {{ max-width: 860px; margin: 0 auto; padding: 0 24px 64px; font: 13px/1.6
 </head>
 <body>
 <header>
-  <div class="kicker">TED · Bilingual transcript · 中英对照</div>
+  {home_link}<div class="kicker">TED · Bilingual transcript · 中英对照</div>
   <h1 class="en-title">{title_en}</h1>
   <div class="zh">{title_zh}</div>
   <div class="meta">Speaker · 演讲者：{speaker_en}（{speaker_zh}）<br>
@@ -139,11 +141,10 @@ def build():
         if i in SECTIONS:
             se, sz = SECTIONS[i]
             parts.append(f'<h2><span class="en">{esc(se)}</span><span class="zh">{esc(sz)}</span></h2>')
-        if re.fullmatch(r"\(.*\)", e):  # skip audience reactions such as (Laughter)
-            continue
-        num += 1
-        parts.append(f'<div class="para" id="p{num}"><span class="num">{num:02d}</span>'
-                     f'<div><p class="en">{esc(e)}</p><p class="zh">{esc(z)}</p></div></div>')
+        if not re.fullmatch(r"\(.*\)", e):  # audience reactions such as (Laughter) are left out
+            num += 1
+            parts.append(f'<div class="para" id="p{num}"><span class="num">{num:02d}</span>'
+                         f'<div><p class="en">{esc(e)}</p><p class="zh">{esc(z)}</p></div></div>')
         if i in FIGURES:
             img, ce, cz = FIGURES[i]
             assert (SITE / "images" / img).exists(), f"missing image {img}; run make_images.py first"
@@ -155,7 +156,8 @@ def build():
         title_en=esc(en["title"]), title_zh=esc(zh["title"]),
         speaker_en=esc(en["speaker"]), speaker_zh=esc(zh["speaker"].split("（")[0]),
         url=html.escape(en["url"]), n=num, nfig=len(FIGURES),
-        translator_note=esc(zh.get("translator_note", "")), body="\n".join(parts))
+        translator_note=esc(zh.get("translator_note", "")), body="\n".join(parts),
+        home_link=(f'<a class="home" href="{html.escape(HOME)}">← All talks · 全部演讲</a><br>' if HOME else ""))
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "index.html").write_text(page, encoding="utf-8")
     print(f"wrote {SITE / 'index.html'} ({num} paragraphs, {len(FIGURES)} figures)")

@@ -1,0 +1,20 @@
+{"sections": {
+  "0": ["Why government frustrates us", "政府为何让人沮丧"],
+  "1": ["An experiment inside government", "政府内部的一场实验"],
+  "2": ["The intellectual traffic jam", "智力交通堵塞"],
+  "6": ["Designing government from the bottom up", "自下而上地设计政府"],
+  "7": ["Small teams, real results", "小团队，真成果"],
+  "10": ["Fix how government works", "修好政府的运作方式"],
+  "11": ["Opening it up to citizens", "向公众开放"],
+  "15": ["Driven by the imagination of its people", "由人民的想象力推动"]
+ },
+ "figures": {
+  "0": ["01_top_down_bottom_up.jpg", "From command and control to empowering many small teams.", "从“指挥与控制”，到赋能众多小团队。"],
+  "1": ["02_yearly_cycle.jpg", "Each January the team explores problems in the field; the rest of the year it builds and launches.", "每年一月实地寻找问题，其余时间把最有前景的项目做出来并上线。"],
+  "2": ["03_traffic_jam.jpg", "Central decision-making: ideas queue up for a few overloaded decision-makers.", "集中决策：想法排队等候少数不堪重负的决策者。"],
+  "6": ["04_surface_area.jpg", "More small teams close to the ground mean more “intellectual surface area”.", "更多贴近一线的小团队，意味着更大的“智力表面积”。"],
+  "8": ["05_three_projects.jpg", "Three projects: fire-truck checks, social workers’ case notes, ER queues.", "三个项目：消防车清点、社工个案记录、急诊排队。"],
+  "9": ["06_six_months.jpg", "Typical projects take years and tens of millions; these launch in six months with five people.", "同类项目通常耗时数年、花费数千万美元；这些项目五个人六个月就能上线。"],
+  "13": ["07_public_ideas.jpg", "Hundreds of ideas from citizens, for a fraction of one project’s cost.", "公众提出数百个点子，花费只是一个政府项目的一小部分。"]
+ }
+}

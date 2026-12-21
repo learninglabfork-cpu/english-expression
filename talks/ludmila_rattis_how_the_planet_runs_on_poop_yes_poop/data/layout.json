@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "0": ["Meet the poop scientist", "认识这位便便科学家"],
+    "10": ["Oxygen began as a bacteria fart", "氧气最初是细菌的屁"],
+    "12": ["Beaches made of fish poop", "鱼便便堆成的海滩"],
+    "44": ["Whales feed the ocean surface", "鲸鱼为海洋表层送去养分"],
+    "45": ["Tapirs plant the forest", "貘在森林里播种"],
+    "94": ["Counting seeds in poop", "数一数便便里的种子"],
+    "111": ["Is there waste in nature?", "大自然里有废物吗？"]
+  },
+  "figures": {
+    "2": ["01_planet_runs_on_poop.jpg", "Four poop stories, one cycle: what we call waste keeps life going.", "四个便便故事，一个循环：我们所说的废物，正是让生命延续的东西。"],
+    "10": ["02_bacteria_oxygen.jpg", "About 2.5 billion years ago, bacteria released oxygen as a byproduct; it built up for hundreds of millions of years.", "约 25 亿年前，细菌把氧气作为副产品释放出来，它在大气中积累了数亿年。"],
+    "42": ["03_parrotfish_sand.jpg", "Parrotfish bite coral and poop out sand — about 1,000 pounds a year for one big fish.", "鹦嘴鱼啃食珊瑚、拉出沙子——一条大鹦嘴鱼一年约产 1000 磅。"],
+    "44": ["04_whale_pump.jpg", "Whales feed in the deep and poop at the surface, bringing nutrients up to creatures that need sunlight.", "鲸鱼在深海觅食、在海面排便，把养分带给依赖阳光的生物。"],
+    "89": ["05_tapir_seed_dispersal.jpg", "Tapirs eat fruit in healthy forests and poop the seeds in degraded ones.", "貘在健康森林里吃果子，再把种子拉在退化的森林里。"],
+    "105": ["06_seed_count.jpg", "The kids' guesses vs. the real average: 736 seeds in one tapir poop.", "孩子们的猜测与真实平均数对比：一坨貘便便里有 736 颗种子。"],
+    "115": ["07_stop_wasting_waste.jpg", "Piling waste up gets us stuck; nature keeps material flowing in a cycle.", "把废物堆起来会让我们陷入停滞；大自然让物质在循环中流动。"]
+  }
+}

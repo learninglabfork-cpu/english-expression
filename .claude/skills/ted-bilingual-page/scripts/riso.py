@@ -90,6 +90,11 @@ def risograph(src, dst=None, inks=INKS, paper=PAPER, period=12.0, shift=7, seed=
         if name != "black":
             dy, dx = rng.integers(-shift, shift + 1, size=2)
             layer = np.roll(layer, (int(dy), int(dx)), axis=(0, 1))
+            # no wrap-around: the strip that rolled in from the far edge is bare paper
+            if dy > 0: layer[:dy] = 0
+            elif dy < 0: layer[dy:] = 0
+            if dx > 0: layer[:, :dx] = 0
+            elif dx < 0: layer[:, dx:] = 0
         # 5 overprint (multiply)
         ink = _rgb(inks[name]) / 255
         out *= 1 - layer[..., None] * (1 - ink)

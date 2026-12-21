@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What you hear when you stop talking · 当你停止说话时，你会听到什么</title>
+<meta name="claude:search" content="A bilingual English and Chinese reading page for the TED talk What you hear when you stop talking. Each transcript paragraph is shown in English with its Chinese translation, with illustrations of the key ideas. Buttons switch between both languages, English only, or Chinese only. Like a parallel-text study transcript.">
+<style>
+:root {
+  --bg: #fbf8f3; --paper: #ffffff; --ink: #1f2330; --muted: #6b7080; --rule: #e7e2d8;
+  --accent: #257de0; --accent-2: #f47230; --zh: #3b3f4d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+          --accent: #4b97ef; --zh: #c9cbd2; }
+  :root:not([data-theme=light]) figure img { filter: brightness(.92); }
+}
+:root[data-theme=dark] { --bg: #16181d; --paper: #1f2229; --ink: #ecebe7; --muted: #9a9ea9; --rule: #2e323b;
+  --accent: #4b97ef; --zh: #c9cbd2; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 18px/1.7 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+.zh, .zh-ui { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+header { max-width: 860px; margin: 0 auto; padding: 64px 24px 24px; }
+.kicker { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 14px 0 6px; font-weight: 700; }
+h1 + .zh { font-size: clamp(22px, 3.4vw, 30px); color: var(--muted); margin: 0 0 18px; }
+.meta { font: 15px/1.6 system-ui, sans-serif; color: var(--muted); }
+.meta a, .home { color: var(--accent); }
+.home { display: inline-block; margin-bottom: 18px; font: 15px system-ui, sans-serif; text-decoration: none; }
+.toolbar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.toolbar .in { max-width: 860px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 8px; align-items: center;
+  font: 14px system-ui, sans-serif; }
+.toolbar button { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); padding: 6px 14px;
+  border-radius: 999px; cursor: pointer; font: inherit; }
+.toolbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.toolbar .sp { flex: 1; }
+.toolbar .count { color: var(--muted); }
+main { max-width: 860px; margin: 0 auto; padding: 8px 24px 80px; }
+h2 { font-size: 26px; margin: 56px 0 4px; line-height: 1.3; }
+h2 .zh { display: block; font-size: 18px; color: var(--muted); font-weight: 500; }
+.para { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.num { font: 600 12px/2.4 system-ui, sans-serif; color: var(--muted); text-align: right; }
+.para p { margin: 0; }
+.para .zh { margin-top: 10px; font-size: 17px; line-height: 1.9; color: var(--zh); }
+body.only-en .zh:not(h1 + .zh):not(h2 .zh) { display: none; }
+body.only-zh .en { display: none; }
+body.only-zh .para .zh { margin-top: 0; font-size: 18px; }
+body.only-zh h2 .zh { font-size: 26px; color: var(--ink); font-weight: 700; }
+figure { margin: 32px -24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 12px 18px 14px; font: 14px/1.55 system-ui, sans-serif; color: var(--muted); }
+figcaption .zh { display: block; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; font: 13px/1.6 system-ui, sans-serif; color: var(--muted); }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .para { grid-template-columns: 1fr; }
+  .num { text-align: left; line-height: 1.6; }
+  figure { margin: 24px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../../index.html">← All talks · 全部演讲</a><br><div class="kicker">TED · Bilingual transcript · 中英对照</div>
+  <h1 class="en-title">What you hear when you stop talking</h1>
+  <div class="zh">当你停止说话时，你会听到什么</div>
+  <div class="meta">Speaker · 演讲者：John Lloyd（约翰·劳埃德）<br>
+    Source · 来源：<a href="https://www.ted.com/talks/john_lloyd_what_you_hear_when_you_stop_talking">https://www.ted.com/talks/john_lloyd_what_you_hear_when_you_stop_talking</a></div>
+</header>
+<nav class="toolbar" aria-label="Language view">
+  <div class="in zh-ui">
+    <button data-mode="both" aria-pressed="true">EN + 中文</button>
+    <button data-mode="only-en" aria-pressed="false">English</button>
+    <button data-mode="only-zh" aria-pressed="false">中文</button>
+    <span class="sp"></span><span class="count">23 paragraphs · 7 illustrations</span>
+  </div>
+</nav>
+<main>
+<h2><span class="en">Two ears, one tongue</span><span class="zh">两只耳朵，一条舌头</span></h2>
+<div class="para" id="p1"><span class="num">01</span><div><p class="en">The ancient Greek philosopher Epictetus said, "We have two ears and one tongue, so we can listen twice as much as we speak." Good advice, because just as you never learn anything from success, only from making mistakes, you never learn anything by talking, only by listening. So listen to me, and you may learn something.</p><p class="zh">古希腊哲学家爱比克泰德说过：“我们有两只耳朵、一条舌头，所以我们听的应该是说的两倍。”这是个好建议。因为正如你从来不会从成功中学到任何东西，只能从犯错中学习一样，你也从来不会通过说话学到任何东西，只能通过倾听。所以请听我说，你也许能学到点什么。</p></div></div>
+<figure><img src="images/01_two_ears_one_tongue.jpg" alt="Epictetus: two ears and one tongue, so listen twice as much as you speak." loading="lazy"><figcaption><span class="en">Epictetus: two ears and one tongue, so listen twice as much as you speak.</span><span class="zh">爱比克泰德：两只耳朵、一条舌头，所以听的应是说的两倍。</span></figcaption></figure>
+<div class="para" id="p2"><span class="num">02</span><div><p class="en">Whereas I will remain just as ignorant as before.</p><p class="zh">而我呢，还会像以前一样无知。</p></div></div>
+<div class="para" id="p3"><span class="num">03</span><div><p class="en">Like the man who addressed a science conference and afterwards was politely told by an eminent physicist, “Before I came here, I was confused about this subject. Having listened to your lecture, I am still confused, but on a higher level."</p><p class="zh">就像那位在科学会议上发言的人，事后一位著名物理学家礼貌地对他说：“来这里之前，我对这个课题感到困惑。听了你的演讲之后，我依然困惑，不过是在一个更高的层次上。”</p></div></div>
+<h2><span class="en">Counting the senses — and the sounds</span><span class="zh">数一数感官，还有声音</span></h2>
+<div class="para" id="p4"><span class="num">04</span><div><p class="en">Let me take you up there one number at a time. In recent years, various scientists have published the following estimates. Humans have not five, but between 22 and 33 different senses. We may have as many as 34,000 emotions. Our eyes can distinguish up to 10 million colors and our noses one trillion smells.</p><p class="zh">让我一个数字一个数字地带你们“升”到那个层次。近些年来，许多科学家发表了以下估算：人类的感官不是五种，而是有 22 到 33 种。我们的情绪可能多达 34,000 种。我们的眼睛能分辨多达 1000 万种颜色，鼻子能分辨 1 万亿种气味。</p></div></div>
+<div class="para" id="p5"><span class="num">05</span><div><p class="en">Now since those estimates were published, some of them have been queried and revised. But no one, so far as I know, has ever even tried to count how many sounds there are. Why not? Are they too many? Take bells. Handbells. Cowbells. Sleigh bells. Bicycle bells. Temple bells. Wind bells. Doorbells. Ship's bells. Tubular bells. There are 59,329 different church bells in England alone. Or maybe it's just not occurred to anyone because we take sound utterly for granted.</p><p class="zh">这些估算发表之后，其中一些受到了质疑和修正。但据我所知，至今还没有人哪怕尝试过去数一数世界上有多少种声音。为什么没有呢？是因为太多了吗？就拿铃来说吧：手摇铃、牛铃、雪橇铃、自行车铃、寺庙钟、风铃、门铃、船钟、管钟。光是英格兰就有 59,329 口不同的教堂钟。又或许，只是没有人想到这件事，因为我们把声音完全视为理所当然。</p></div></div>
+<figure><img src="images/02_counting_senses.jpg" alt="Scientists have counted senses, emotions, colours and smells — but nobody has counted sounds." loading="lazy"><figcaption><span class="en">Scientists have counted senses, emotions, colours and smells — but nobody has counted sounds.</span><span class="zh">科学家数过感官、情绪、颜色和气味，却没人数过声音。</span></figcaption></figure>
+<h2><span class="en">The frog that lives in Hollywood</span><span class="zh">住在好莱坞的青蛙</span></h2>
+<div class="para" id="p6"><span class="num">06</span><div><p class="en">For example, everyone knows what sound a frog makes, right? Nope. When I gave my first TED Talk in 2005, I put it like this. There are 4,360 known species of frog, and only one of them goes "ribbit."</p><p class="zh">比如说，每个人都知道青蛙是怎么叫的，对吧？错了。2005 年我第一次做 TED 演讲时，是这样说的：已知的青蛙有 4,360 种，而其中只有一种会发出“呱呱”（ribbit）的叫声。</p></div></div>
+<div class="para" id="p7"><span class="num">07</span><div><p class="en">It's called the Pacific tree frog or the chorus frog. And the reason we think all frogs go "ribbit" is because it's the frog that lives in Hollywood.</p><p class="zh">它叫太平洋树蛙，也叫合唱蛙。我们之所以以为所有青蛙都“呱呱”叫，是因为这种青蛙就住在好莱坞。</p></div></div>
+<div class="para" id="p8"><span class="num">08</span><div><p class="en">Anytime since the early 1900s -- anytime filmmakers wanted the sound of a jungle, they stuck a mic out of the window. So there are no Pacific tree frogs in Africa, but there are in "Tarzan and the Leopard Woman," "Road to Zanzibar," "The Lion King" and "The Jungle Book."</p><p class="zh">从 20 世纪初开始，每当电影人需要丛林的声音时，他们就把麦克风伸出窗外。所以，非洲并没有太平洋树蛙，但《泰山与豹女》《桑给巴尔之路》《狮子王》和《森林王子》里都有。</p></div></div>
+<div class="para" id="p9"><span class="num">09</span><div><p class="en">OK. In the 20 or so years since then, we've discovered a lot more frogs. There are now 7,954 known frog species, and the Pacific tree frog, somewhat controversially, because of new DNA evidence, has been divided into three different species. But they still haven't found another frog anywhere else in the world that goes "ribbit."</p><p class="zh">好吧。在那之后的大约 20 年里，我们又发现了许多青蛙。现在已知的青蛙有 7,954 种，而太平洋树蛙因为新的 DNA 证据，被划分成了三个不同的物种，这一点还颇有争议。但人们仍然没有在世界上任何其他地方找到另一种会“呱呱”叫的青蛙。</p></div></div>
+<figure><img src="images/03_ribbit.jpg" alt="Thousands of frog species, yet only the Pacific tree frog of Hollywood goes “ribbit”." loading="lazy"><figcaption><span class="en">Thousands of frog species, yet only the Pacific tree frog of Hollywood goes “ribbit”.</span><span class="zh">青蛙有数千种，只有住在好莱坞的太平洋树蛙会“呱呱”叫。</span></figcaption></figure>
+<div class="para" id="p10"><span class="num">10</span><div><p class="en">You heard it here first.</p><p class="zh">这可是你们在这里第一次听到的。</p></div></div>
+<h2><span class="en">Sound is where the meaning is</span><span class="zh">声音才是意义所在</span></h2>
+<div class="para" id="p11"><span class="num">11</span><div><p class="en">Now I’ve spent most of my working life as a film director and television producer, but I trained in radio, for which I've always been grateful because the sound is where the meaning is. If you're directing a film and you want to know whether the take's any good, ask the sound recordist. They are the only person on the set paying attention to the content. Everyone else is obsessed with their own niche details, all of them visual. A friend who worked on "Full Metal Jacket" told me that the soundman, Edward Tise, was the only person on the crew allowed to ask Stanley Kubrick for another take. The sound department, as those of you who work in the business will know, often irritates the rest of us by doing exactly that. A great take has to be done again because of the sound of a supposed aeroplane in the distance. Now if something goes wrong on a shoot and the acetate is ruined, it's amazing how you can still screen it. But if the sound's no good, you can bin the lot, genuinely. For that reason, when I make television, even though I'm the executive producer, I always sit in the sound department. If they like the show, then I know it's good.</p><p class="zh">我职业生涯的大部分时间都是电影导演和电视制作人，但我是在电台受训出身的，对此我一直心怀感激，因为声音才是意义所在。如果你在导演一部电影，想知道这一条拍得好不好，就去问录音师。他们是片场唯一关注内容本身的人，其他人都沉迷于各自那一块的细节，而且全是视觉上的。一位参与过《全金属外壳》的朋友告诉我，录音师爱德华·泰斯是剧组里唯一被允许要求斯坦利·库布里克再拍一条的人。在这一行工作的人都知道，录音部门常常正是因为这么做而惹恼我们其他人：明明拍得很棒的一条，却因为远处疑似有飞机的声音而不得不重拍。不过，如果拍摄时出了问题、胶片毁了，令人惊讶的是你往往还是能放映出来。但如果声音不行，那整条真的可以直接扔掉了。正因如此，我做电视节目时，尽管我是执行制片人，我总是坐在录音部门。如果他们喜欢这个节目，我就知道它是好的。</p></div></div>
+<figure><img src="images/04_sound_is_meaning.jpg" alt="On a film shoot, ruined picture can often be saved; bad sound means binning the take." loading="lazy"><figcaption><span class="en">On a film shoot, ruined picture can often be saved; bad sound means binning the take.</span><span class="zh">拍电影时，画面坏了往往还能补救；声音不行，整条只能扔掉。</span></figcaption></figure>
+<div class="para" id="p12"><span class="num">12</span><div><p class="en">My sound hero is Thomas Edison, the inventor, as you all know, of the phonograph, but also a dab hand at the one-liner. “What am I interested in? Everything,” he said. “We don’t know a millionth of 1 percent about anything. And if we were to do all the things we are capable of doing, we would literally astonish ourselves." This is truer of Edison than most. He was almost completely deaf and listened with his teeth. There are bite marks all over the wooden casings of his phonographs and on his piano.</p><p class="zh">我心目中的声音英雄是托马斯·爱迪生。大家都知道，他发明了留声机，但他也是说俏皮话的高手。“我对什么感兴趣？一切。”他说，“我们对任何事物的了解都不到百分之一的百万分之一。如果我们去做所有我们能做到的事，我们真的会让自己大吃一惊。”这句话用在爱迪生身上比用在大多数人身上都更贴切。他几乎完全失聪，是用牙齿来“听”的。他的留声机木壳和钢琴上到处都是咬痕。</p></div></div>
+<h2><span class="en">We hear far better than we listen</span><span class="zh">我们听见的能力远胜倾听的能力</span></h2>
+<div class="para" id="p13"><span class="num">13</span><div><p class="en">Now it's odd that we're not very good at listening, because we're exceptionally good at hearing. The human ear can detect a sound that moves the eardrum less than the width of an atom. The tiny amount of power needed to do that would take 100 million years to boil enough water to make a small cup of tea. The range of sounds we can hear from quiet to loud is equivalent to the difference between the thickness of a paperback and a pile of books tall enough to reach the moon. If we could hear quieter sounds than we do, it would drive us crazy because we'd be able to hear air molecules moving. In the meantime, we are so aurally perceptive that 96 percent of us can tell the difference between the sound of hot and cold water being poured. Unbelievable, isn't it? Come and see me afterwards if you don't believe me, I'll show you.</p><p class="zh">奇怪的是，我们并不擅长倾听，因为我们其实极其擅长听见。人耳能察觉到一种声音，它让鼓膜移动的距离还不到一个原子的宽度。做到这一点所需的那一丁点能量，要花 1 亿年才能烧开够泡一小杯茶的水。我们能听到的声音范围，从最轻到最响，相当于一本平装书的厚度与一摞高到月球的书之间的差距。如果我们能听到比现在更轻的声音，我们会被逼疯，因为我们将能听到空气分子的运动。与此同时，我们的听觉如此敏锐，96% 的人都能分辨倒热水和倒冷水的声音。难以置信，对吧？如果你不信，结束后来找我，我演示给你看。</p></div></div>
+<figure><img src="images/05_how_well_we_hear.jpg" alt="Our ears are astonishingly sensitive — from less than an atom&#x27;s width to a range as tall as the moon." loading="lazy"><figcaption><span class="en">Our ears are astonishingly sensitive — from less than an atom's width to a range as tall as the moon.</span><span class="zh">人耳灵敏得惊人：小于一个原子的位移，跨度高达月球的音量范围。</span></figcaption></figure>
+<h2><span class="en">Quite interesting facts about sound</span><span class="zh">关于声音的趣闻</span></h2>
+<div class="para" id="p14"><span class="num">14</span><div><p class="en">Here are a few more quite interesting facts about sound. The UK Control of Noise at Work Regulations 2006 make no distinction between the sound of a factory and an opera house. The sound of the hooves on a BBC-televised horse race is actually a recording of a slowed-down buffalo stampede. You can hear rhubarb growing in the dark. A Japanese company has devised a noise-masking fork to counteract the sound of people slurping their noodles.</p><p class="zh">下面再说几个关于声音的相当有趣的事实。英国 2006 年颁布的《工作场所噪音控制条例》对工厂的声音和歌剧院的声音不作区分。BBC 电视转播赛马时你听到的马蹄声，其实是一段放慢了的野牛奔腾的录音。你能听到大黄（rhubarb）在黑暗中生长的声音。一家日本公司设计了一种能掩盖噪音的叉子，用来抵消人们吸溜面条的声音。</p></div></div>
+<div class="para" id="p15"><span class="num">15</span><div><p class="en">Japanese rail stations have deterred loitering and vandalism by emitting high-frequency ultrasonic sound that is inaudible to anyone over the age of 25.</p><p class="zh">日本的火车站通过播放高频超声波来阻止闲逛和破坏行为，而 25 岁以上的人都听不到这种声音。</p></div></div>
+<div class="para" id="p16"><span class="num">16</span><div><p class="en">Noise-reduction equipment on Chinese trains means they make no more noise than a dishwasher. Eighty-six percent of the 71,750 complaints about noise received by London's Heathrow Airport in 2025 were made by just 10 people.</p><p class="zh">中国火车上的降噪设备让列车发出的噪音不比洗碗机大。2025 年伦敦希思罗机场收到的 71,750 起噪音投诉中，有 86% 来自仅仅 10 个人。</p></div></div>
+<div class="para" id="p17"><span class="num">17</span><div><p class="en">The rest of them have probably gone deaf, I don't know.</p><p class="zh">其他人大概都已经聋了吧，我也不知道。</p></div></div>
+<h2><span class="en">People who really know how to listen</span><span class="zh">真正懂得倾听的人</span></h2>
+<div class="para" id="p18"><span class="num">18</span><div><p class="en">One class of people who really know how to listen are Foley artists. These are the people who overdub the sound effects on movies, and here are just two examples of their extraordinary creativity. The velociraptors' barks in "Jurassic Park" are actually the sound of mating tortoises.</p><p class="zh">有一类人真正懂得如何倾听，那就是拟音师（Foley artist）。他们是为电影后期配上音效的人。这里举两个例子，看看他们非凡的创造力。《侏罗纪公园》里迅猛龙的吠叫声，其实是乌龟交配的声音。</p></div></div>
+<div class="para" id="p19"><span class="num">19</span><div><p class="en">The sound of the Balrog in “[The] Lord of the Rings,” was made by dragging a breeze block along a wooden floor. And talking of grating sounds, the late Republican Senator Jesse Helms once said of his invasive heart valve surgery: "It's no piece of cake, but it sure beats listening to Ted Kennedy on the Senate floor."</p><p class="zh">《指环王》里炎魔（Balrog）的声音，是把一块煤渣砖拖过木地板制造出来的。说到刺耳的声音，已故的共和党参议员杰西·赫尔姆斯谈起自己做过的心脏瓣膜手术时曾说：“那可不是小菜一碟，但肯定比在参议院里听特德·肯尼迪发言强多了。”</p></div></div>
+<figure><img src="images/06_foley.jpg" alt="Foley tricks: what you hear on screen is not what made the sound." loading="lazy"><figcaption><span class="en">Foley tricks: what you hear on screen is not what made the sound.</span><span class="zh">拟音的秘密：银幕上听到的，并不是真正发出声音的东西。</span></figcaption></figure>
+<div class="para" id="p20"><span class="num">20</span><div><p class="en">And at the other end of the political spectrum, according to the Russian-born British political theorist Sir Isaiah Berlin, Lenin listened so intently he exhausted the speaker.</p><p class="zh">而在政治光谱的另一端，据出生于俄国的英国政治理论家以赛亚·伯林爵士说，列宁听人说话时如此专注，以至于把说话的人都听累了。</p></div></div>
+<div class="para" id="p21"><span class="num">21</span><div><p class="en">Great image, isn't it?</p><p class="zh">这画面很妙，不是吗？</p></div></div>
+<h2><span class="en">The power of silence</span><span class="zh">沉默的力量</span></h2>
+<div class="para" id="p22"><span class="num">22</span><div><p class="en">If you have nothing to say, say nothing. Unlike your mouth, your ears will never get you into trouble, and silence can be truly compelling. I commend the words of Thomas Hardy: "A man's silence is wonderful to listen to." Or this, often attributed to the 20th-century French playwright Marcel Achard: "Women like silent men. They think they are listening."</p><p class="zh">如果你没什么可说的，那就什么都别说。和嘴巴不同，耳朵永远不会给你惹麻烦，而沉默可以真正打动人心。我推荐托马斯·哈代的这句话：“一个男人的沉默，听起来妙不可言。”还有这句，常被认为出自 20 世纪法国剧作家马塞尔·阿沙尔：“女人喜欢沉默的男人。她们以为他们在听。”</p></div></div>
+<figure><img src="images/07_silence.jpg" alt="If you have nothing to say, say nothing: ears never get you into trouble." loading="lazy"><figcaption><span class="en">If you have nothing to say, say nothing: ears never get you into trouble.</span><span class="zh">没什么可说，就什么都别说：耳朵永远不会给你惹麻烦。</span></figcaption></figure>
+<div class="para" id="p23"><span class="num">23</span><div><p class="en">Thank you.</p><p class="zh">谢谢。</p></div></div>
+</main>
+<footer>
+  English transcript © TED, retrieved from ted.com. 中文译文由 Claude 根据 TED 英文原稿逐段翻译，非 TED 官方译本。
+  Illustrations generated with Python (matplotlib) for study purposes.
+</footer>
+<script>
+document.querySelectorAll('.toolbar button').forEach(b => b.addEventListener('click', () => {
+  document.body.classList.remove('only-en', 'only-zh');
+  if (b.dataset.mode !== 'both') document.body.classList.add(b.dataset.mode);
+  document.querySelectorAll('.toolbar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+</script>
+</body>
+</html>

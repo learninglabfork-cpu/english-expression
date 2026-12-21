@@ -50,8 +50,8 @@ def find_key(obj, key):
     return None
 
 
-def from_page(slug: str) -> dict:
-    url = f"https://www.ted.com/talks/{slug}/transcript?language=en"
+def from_page(slug: str, lang: str = "en") -> dict:
+    url = f"https://www.ted.com/talks/{slug}/transcript?language={lang}"
     html = requests.get(url, headers=UA, timeout=30).text
     soup = BeautifulSoup(html, "html.parser")
     tag = soup.find("script", id="__NEXT_DATA__")
@@ -60,6 +60,8 @@ def from_page(slug: str) -> dict:
     if isinstance(td, str):  # sometimes double-encoded
         td = json.loads(td)
     tr = td.get("translation") or find_key(data, "translation") or {}
+    got = ((tr.get("language") or {}).get("internalLanguageCode")) or lang
+    translator = (tr.get("translator") or {}).get("name") if isinstance(tr.get("translator"), dict) else None
     video = find_key(data, "videoData") or {}
     if isinstance(video, str):
         video = json.loads(video)
@@ -67,6 +69,8 @@ def from_page(slug: str) -> dict:
         "title": video.get("title") or (soup.title.string if soup.title else slug),
         "speaker": video.get("presenterDisplayName", ""),
         "url": f"https://www.ted.com/talks/{slug}",
+        "language": got,
+        "translator": translator,
         "paragraphs": paragraphs_from_transcript(tr),
     }
 

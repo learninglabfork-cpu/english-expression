@@ -1,0 +1,16 @@
+{"sections": {
+  "0": ["A golden age of medicine, a crisis for wildlife", "医学的黄金时代，野生动物的危机"],
+  "4": ["Bellatrix and sea turtle cancer", "贝拉特丽克丝与海龟癌症"],
+  "6": ["Pandemics in the wild", "野外的大流行病"],
+  "9": ["Saving Pebbles the Gila monster", "拯救希拉毒蜥佩布尔斯"],
+  "15": ["Chemists as first responders", "化学家：对抗灭绝的第一响应者"],
+  "17": ["Refuse to accept both", "拒绝接受两者并存"]},
+ "figures": {
+  "0": ["01_conservation_chemistry.jpg", "Conservation chemistry: aim the tools of modern medicine at endangered animals.", "保护化学：把现代医学的工具对准濒危动物。"],
+  "3": ["02_faster_medicine.jpg", "Medicine has sped up three times: genomics, robotics, and now AI.", "新药研发已三次提速：基因组学、机器人技术，如今是 AI。"],
+  "5": ["03_turtle_target.jpg", "From a sick turtle to a drug target: a tumour protein, folded by AI, matched with molecules.", "从病龟到药物靶点：肿瘤蛋白经 AI 折叠，再匹配分子。"],
+  "6": ["04_wildlife_threats.jpg", "Two outbreaks the talk names: avian flu in elephant seals and the chytrid fungus in frogs.", "演讲提到的两场疫情：象海豹中的禽流感和蛙类中的壶菌病。"],
+  "9": ["05_gila_paradox.jpg", "The Gila monster gave us a billion-dollar drug, yet had no medicine of its own.", "希拉毒蜥为人类带来了数十亿美元的药物，自己却无药可医。"],
+  "13": ["06_pebbles_rescue.jpg", "How Pebbles was saved: poop sample, AI literature search, paromomycin, recovery.", "佩布尔斯获救的过程：粪便样本、AI 检索文献、巴龙霉素、康复。"],
+  "16": ["07_lab_projects.jpg", "Projects in the lab today: raptors, hemlock trees, and the Panamanian golden frog.", "实验室当前的项目：猛禽、铁杉和巴拿马金蛙。"],
+  "17": ["08_refuse_both.jpg", "A golden era of medicine and a mass extinction: conservation chemistry refuses to accept both.", "医学的黄金时代与大灭绝并存：保护化学拒绝接受这一现实。"]}}

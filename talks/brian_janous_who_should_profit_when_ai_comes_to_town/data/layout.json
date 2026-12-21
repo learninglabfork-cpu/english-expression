@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "0": ["A rural county that wants a data center", "一个想要数据中心的农村县"],
+    "3": ["From Microsoft's energy team to modern landmen", "从微软能源团队到“现代土地掮客”"],
+    "8": ["The facts behind the headlines", "新闻标题背后的事实"],
+    "10": ["Why communities feel something is being taken", "为什么社区觉得有东西被拿走"],
+    "13": ["A digital community trust", "数字社区信托"],
+    "15": ["It has been done before", "这件事以前就做过"],
+    "18": ["Stewards and shareholders", "守护者与股东"]
+  },
+  "figures": {
+    "2": ["01_community_trust.jpg", "The proposal: every data center funds a community trust, run by the community.", "提议：每座数据中心都出资设立一个由社区管理的信托。"],
+    "8": ["02_facts.jpg", "Three facts: closed-loop cooling, a bigger grid denominator, and Loudoun County's taxes.", "三个事实：闭环冷却、电网成本的更大分母，以及劳登县的税收。"],
+    "9": ["03_monroe_choice.jpg", "Why Monroe County prefers a data center to a warehouse or a factory.", "门罗县为何宁要数据中心，而不要物流中心或工厂。"],
+    "11": ["04_company_town.jpg", "The company-town story: capital left, and then labor followed.", "企业城镇的故事：资本先离开，劳动力随后跟着走了。"],
+    "14": ["05_trust_flow.jpg", "How a trust works: funding tied to megawatts, spent on local priorities.", "信托如何运作：资金与兆瓦数挂钩，用于本地优先事项。"],
+    "15": ["06_renewables.jpg", "The renewable-energy precedent: from a few buyers to table stakes.", "可再生能源的先例：从寥寥几家买家到行业基本门槛。"],
+    "17": ["07_alaska_fund.jpg", "Jay Hammond's idea: from a fish tax to the $90 billion Alaska Permanent Fund.", "杰伊·哈蒙德的想法：从“鱼税”到 900 亿美元的阿拉斯加永久基金。"],
+    "18": ["08_stewards.jpg", "Communities are not a means to capital — they are stewards and shareholders.", "社区不是资本积累的手段——它们是守护者，也是股东。"]
+  }
+}

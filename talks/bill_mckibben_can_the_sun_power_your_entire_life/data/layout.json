@@ -1,0 +1,18 @@
+{"sections": {
+  "0": ["Does anybody own the sun?", "有人拥有太阳吗？"],
+  "16": ["What if the sun powered everything?", "如果一切都由太阳供能会怎样？"],
+  "32": ["When the sun isn't shining", "没有太阳的时候"],
+  "47": ["Why stop burning oil, gas and coal?", "为什么要停止燃烧石油、天然气和煤炭？"],
+  "64": ["So why aren't we solar already?", "那为什么我们还没全面用上太阳能？"],
+  "79": ["Powering the whole world", "为整个世界供能"]
+ },
+ "figures": {
+  "15": ["01_sun_powered_life.jpg", "One roof of panels can run the house, the car, the bike and the iPad.", "一屋顶的太阳能板，就能为房子、汽车、自行车和 iPad 供电。"],
+  "21": ["02_one_percent.jpg", "Using just 1% of the sunlight reaching Earth would cover everything humans have dreamed of.", "只要用上照到地球的阳光的 1%，就足以满足人类梦想过的一切。"],
+  "31": ["03_how_panel_works.jpg", "Photons hit silicon — the stuff of beach sand — and become electricity.", "光子照到硅（也就是沙滩上的沙子）上，变成电。"],
+  "45": ["04_store_sunshine.jpg", "Batteries soak up midday sun and give it back at night: California, Australia, Pakistan.", "电池在中午吸收阳光，夜里再释放出来：加州、澳大利亚、巴基斯坦。"],
+  "47": ["05_fire_timeline.jpg", "700,000 years of burning wood, then coal, oil and gas — and now the switch to sunlight.", "70 万年来人类先烧木头，后烧煤、石油和天然气——如今转向阳光。"],
+  "62": ["06_tenth_degree.jpg", "Each extra tenth of a degree pushes 100 million people into a dangerous climate zone.", "每多升温十分之一度，就有 1 亿人被推入危险的气候区。"],
+  "63": ["07_hormuz.jpg", "Oil must pass chokepoints and wars; sunlight comes 93 million miles with no Strait of Hormuz.", "石油要经过咽喉要道和战争；阳光走 9300 万英里，不经过霍尔木兹海峡。"],
+  "74": ["08_buy_once.jpg", "Fuel is bought again and again; a panel is bought once and the sun delivers free.", "燃料要一买再买；太阳能板只买一次，太阳免费送来能源。"]
+ }}

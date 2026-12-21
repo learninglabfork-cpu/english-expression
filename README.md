@@ -2,27 +2,32 @@
 
 Bilingual (English + 中文) study pages built from TED talk transcripts.
 
-## Can AI show us how language works? — Jennifer Hu
+## Latest 30 TED talks
 
-Open `site/index.html` in a browser. Toggle **EN + 中文 / English / 中文** at the top.
-
-Rebuild everything with Python:
+Open `site/index.html` in a browser: one card per talk, with filters (All / Bilingual / Coming soon) and search. Each ready card opens `site/talks/<slug>/index.html`, a bilingual page with **EN + 中文 / English / 中文** toggles and 7–8 Risograph illustrations. Talks that TED has not published a transcript for yet are shown as "coming soon" cards linking to ted.com.
 
 ```bash
-pip install requests beautifulsoup4 matplotlib
-python scripts/fetch_transcript.py https://www.ted.com/talks/jennifer_hu_can_ai_show_us_how_language_works_nov_2026 data/transcript_en.json
-python scripts/make_images.py site/images
-python scripts/build_page.py data site
+pip install requests beautifulsoup4 matplotlib numpy pillow
+python scripts/fetch_latest.py            # data/latest_talks.json -> talks/<slug>/data/transcript_en.json
+# per talk: write talks/<slug>/data/transcript_zh.json and layout.json, then
+python talks/<slug>/scripts/make_images.py site/talks/<slug>/images
+python scripts/build_page.py talks/<slug>/data site/talks/<slug> ../../index.html
+python scripts/build_index.py             # main card page + placeholder covers
 ```
 
 | File | What it does |
 |---|---|
-| `scripts/fetch_transcript.py` | Downloads the English transcript from ted.com (Next.js page data, GraphQL fallback) |
-| `data/transcript_zh.json` | Paragraph-aligned Chinese translation (written by Claude; not an official TED translation) |
-| `scripts/make_images.py` | Draws 8 illustrations of the talk's ideas with matplotlib |
+| `data/latest_talks.json` | The 30 newest talks (from TED's GraphQL API) |
+| `scripts/fetch_latest.py` | Downloads each talk's English transcript (and TED's official zh-cn one, if any) |
+| `scripts/fetch_transcript.py` | Downloads one transcript from ted.com (Next.js page data, GraphQL fallback) |
+| `talks/<slug>/data/transcript_zh.json` | Paragraph-aligned Chinese (TED's official translation where one exists, otherwise written by Claude) |
+| `talks/<slug>/data/layout.json` | Section headings and where each illustration goes |
+| `talks/<slug>/scripts/make_images.py` | Draws the talk's illustrations with matplotlib + `scripts/riso_kit.py` |
 | `scripts/riso.py` | Prints each illustration in Risograph style: spot-colour inks, halftone dots, grain, misregistration, overprint |
-| `data/layout.json` | Section headings and where each illustration goes |
-| `scripts/build_page.py` | Merges EN + ZH + layout + images into `site/index.html` |
+| `scripts/build_page.py` | Merges EN + ZH + layout + images into one talk page |
+| `scripts/build_index.py` | Builds the main card page `site/index.html` |
+
+Talks are © TED (CC BY-NC-ND 4.0). These pages are for private study only.
 
 ## Skill: `ted-bilingual-page`
 
