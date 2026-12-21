@@ -27,6 +27,10 @@ python scripts/build_index.py             # main card page + placeholder covers
 | `scripts/build_page.py` | Merges EN + ZH + layout + images into one talk page |
 | `scripts/build_index.py` | Builds the main card page `site/index.html` |
 
+### Publish on GitHub Pages
+
+`.github/workflows/pages.yml` deploys `site/` to GitHub Pages on every push to `main` that changes `site/` (or run it by hand from the Actions tab). One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**. The site then lives at `https://<owner>.github.io/<repo>/`. All links are relative, so it works under that sub-path.
+
 Talks are © TED (CC BY-NC-ND 4.0). These pages are for private study only.
 
 ## Skill: `ted-bilingual-page`
