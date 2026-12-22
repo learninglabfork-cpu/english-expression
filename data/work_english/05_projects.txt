@@ -1,0 +1,230 @@
+## Projects & deadlines | 项目与截止日期
+# Kicking off a project | 项目启动
+> At a kick-off meeting, agree the goals, scope, roles and timeline. | 在启动会上，明确目标、范围、分工和时间表。
+- The aim of this kick-off is to make sure we're all on the same page from day one. | 这次启动会的目的是确保大家从第一天起就达成共识。
+* on the same page | idiom | having the same understanding or goal | 达成共识；想法一致
++ Let's check we're all on the same page before the client call. | 客户通话前确认一下我们的想法一致。
++ The two departments are rarely on the same page. | 这两个部门很少意见一致。
+- Our key deliverable is a new booking app, ready for testing by September. | 我们的主要交付成果是一款新的预订应用，九月前可供测试。
+* deliverable | noun | a product or result that must be provided | 交付成果；交付物
++ The deliverables are listed in the contract. | 合同列明了交付成果。
++ Each phase has clear deliverables. | 每个阶段都有明确的交付物。
+- I've drawn up a rough timeline with the main milestones. | 我起草了一个大致时间表，列出了主要里程碑。
+* milestone | noun | an important stage in a project | 里程碑；重要节点
++ Reaching 1,000 customers was a major milestone. | 达到一千名客户是一个重要里程碑。
++ We'll review progress at each milestone. | 我们会在每个节点回顾进展。
+- Let's agree who's accountable for each workstream. | 我们来确定每个工作流由谁负责。
+* accountable | adjective | responsible for something and expected to explain it | 负有责任的
++ Managers are accountable for their team's results. | 经理对团队业绩负责。
++ Who will be held accountable for the delay? | 谁将为延误负责？
+- Are there any dependencies we need to be aware of? | 有没有我们需要注意的依赖关系？
+* dependency | noun | something that must happen before something else can | 依赖关系；前置条件
++ The launch has a dependency on the IT upgrade. | 发布取决于 IT 升级。
++ We mapped out all the project dependencies. | 我们梳理了项目所有的依赖关系。
+
+# Giving a status update | 汇报项目进展
+> Be brief: what's done, what's next, and any blockers. | 简明扼要：已完成什么，下一步是什么，以及有何阻碍。
+- We're broadly on track, although testing is running slightly behind. | 我们总体按计划推进，不过测试略有滞后。
+* on track | idiom | making progress as planned | 按计划进行
++ The project is on track to finish in May. | 项目有望五月完成。
++ We need to get sales back on track. | 我们需要让销售重回正轨。
+- Since our last update, we've completed the first phase of user research. | 自上次汇报以来，我们完成了第一阶段的用户调研。
+* phase | noun | a stage in a process | 阶段
++ The second phase starts next month. | 第二阶段下个月开始。
++ It's just a phase — it'll pass. | 这只是一个阶段——会过去的。
+- The main blocker at the moment is waiting for sign-off from legal. | 目前主要的障碍是等待法务部批准。
+* blocker | noun | something that stops progress | 阻碍；障碍
++ Are there any blockers I can help remove? | 有什么障碍需要我帮忙解决吗？
++ Lack of data is our biggest blocker. | 缺乏数据是我们最大的障碍。
+- Next week, we'll be focusing on integrating the payment system. | 下周我们将专注于集成支付系统。
+* integrate | verb | to combine things so they work together | 整合；集成
++ The new software integrates with Outlook. | 新软件可与 Outlook 集成。
++ We need to integrate the two teams. | 我们需要整合两个团队。
+- Overall, I'd describe the status as amber rather than red. | 总的来说，我会把状态评为黄色而非红色。
+* amber | adjective / noun | (in RAG status) some risk, needs attention | （红黄绿状态中的）黄色、需关注
++ Two projects are currently rated amber. | 目前有两个项目被评为黄色。
++ The budget has moved from green to amber. | 预算状态从绿色变成了黄色。
+
+# Flagging a risk | 提示风险
+> Raise risks early, explain the impact and suggest a way to mitigate them. | 尽早提出风险，说明影响，并提出缓解措施。
+- I'd like to flag a potential risk with the supplier timeline. | 我想提示一下供应商时间表的潜在风险。
+* flag | verb | to draw attention to something | 提示；标记
++ Please flag any errors you find. | 发现任何错误请标出来。
++ The system flagged the payment as suspicious. | 系统将这笔付款标为可疑。
+- If the parts arrive late, it could have a knock-on effect on the launch date. | 如果零件到得晚，可能会连带影响发布日期。
+* knock-on effect | noun (UK) | an indirect result of something | 连锁反应；连带影响
++ The strike had a knock-on effect on deliveries. | 罢工对送货产生了连锁影响。
++ Higher fuel prices have a knock-on effect on food costs. | 燃油价格上涨连带推高食品成本。
+- To mitigate this, we could source a backup supplier. | 为降低风险，我们可以找一家备用供应商。
+* mitigate | verb | to make something less harmful or serious | 减轻；缓解
++ We took steps to mitigate the damage. | 我们采取措施减少损失。
++ Training can mitigate the risk of accidents. | 培训可以降低事故风险。
+- It's probably low likelihood but high impact. | 这可能是低概率、高影响的风险。
+* likelihood | noun | the chance that something will happen | 可能性
++ There's a strong likelihood of rain. | 很可能下雨。
++ In all likelihood, the meeting will be cancelled. | 会议十有八九会取消。
+- I've added it to the risk register so we can keep an eye on it. | 我已把它加入风险登记表，方便我们持续关注。
+* keep an eye on | idiom | to watch something carefully | 留意；密切关注
++ Can you keep an eye on my bag? | 你能帮我看一下包吗？
++ We'll keep an eye on costs. | 我们会密切关注成本。
+
+# Asking for a deadline extension | 申请延长截止日期
+> Ask early, explain why, and propose a realistic new date. | 尽早提出，说明原因，并提出现实可行的新日期。
+- I'm writing to ask whether there's any flexibility on Friday's deadline. | 我想问一下周五的截止日期能否稍微灵活一些。
+* flexibility | noun | the ability to change or be changed easily | 灵活性；弹性
++ The job offers a lot of flexibility. | 这份工作很灵活。
++ Is there any flexibility on the price? | 价格还有商量的余地吗？
+- Due to unforeseen issues with the data, I need a little more time. | 由于数据出现了意外问题，我需要多一点时间。
+* unforeseen | adjective | not expected or predicted | 未预见到的；意外的
++ The delay was due to unforeseen circumstances. | 延误是由于不可预见的情况。
++ We've set aside money for unforeseen costs. | 我们预留了资金应对意外开支。
+- Would Tuesday be a feasible alternative? | 周二是否可以作为替代时间？
+* feasible | adjective | possible and practical | 可行的
++ Is it feasible to finish by Monday? | 周一前完成可行吗？
++ The plan is technically feasible. | 该计划在技术上是可行的。
+- I'd rather deliver something of the right quality than rush it. | 我宁愿交出质量合格的东西，也不愿仓促完成。
+* rush | verb | to do something too quickly | 匆忙完成；赶
++ Don't rush your decision. | 别仓促做决定。
++ The report was rushed and full of mistakes. | 报告赶工完成，错误百出。
+- I can send over what I have so far, so you can see where I'm up to. | 我可以把目前完成的部分发给您，让您看看我的进度。
+* where someone is up to | phrase (UK) | how far someone has progressed | 进行到哪一步
++ Let me know where you're up to with the report. | 告诉我你的报告写到哪儿了。
++ I've lost track of where I was up to. | 我忘了自己进行到哪儿了。
+
+# Delegating tasks | 分配任务
+> Explain the task, the reason, the deadline, and the level of support available. | 说明任务内容、原因、截止时间以及能提供的支持。
+- Would you be able to take the lead on the client presentation? | 你能牵头负责客户演示吗？
+* take the lead | phrase | to be in charge of something | 牵头；带头
++ She took the lead on the negotiations. | 她牵头负责谈判。
++ Who'll take the lead in the workshop? | 研讨会由谁主导？
+- I think this would be a good development opportunity for you. | 我觉得这对你来说是个很好的成长机会。
+* development | noun | the process of growing or improving skills | 发展；成长
++ We invest heavily in staff development. | 我们在员工发展方面投入很大。
++ Career development is important to me. | 职业发展对我很重要。
+- I'll leave the approach up to you, but let's check in on Wednesday. | 方法由你决定，我们周三碰一下进展。
+* up to someone | phrase | someone's decision | 由某人决定
++ It's up to you where we eat. | 去哪吃由你决定。
++ The final choice is up to the client. | 最终选择权在客户。
+- Feel free to come to me if you hit any roadblocks. | 如果遇到任何障碍，随时来找我。
+* roadblock | noun | something that stops progress | 障碍；阻碍
++ Funding is the biggest roadblock. | 资金是最大的障碍。
++ We hit a roadblock with the permits. | 我们在许可证上遇到了阻碍。
+- I'm confident you've got the skills to handle this. | 我相信你有能力处理好这件事。
+* confident | adjective | feeling sure about something | 有信心的；确信的
++ I'm confident we'll meet the target. | 我相信我们会完成目标。
++ She's a very confident speaker. | 她演讲非常自信。
+
+# Saying you're at capacity | 表示工作已饱和
+> When you have too much work, say so early and ask for help prioritising. | 工作太多时，尽早说出来，并请上级帮忙确定优先级。
+- I'm currently at full capacity, so I'd struggle to take this on as well. | 我目前工作已经饱和，再接这个会很吃力。
+* capacity | noun | the amount of work someone can do | 能力；容量；（工作）负荷
++ The factory is working at full capacity. | 工厂正在满负荷运转。
++ Do you have capacity for another client? | 你还能再接一个客户吗？
+- Could you help me prioritise? Which of these is most pressing? | 您能帮我确定优先级吗？哪项最紧迫？
+* pressing | adjective | needing to be dealt with immediately | 紧迫的
++ We have more pressing issues to deal with. | 我们有更紧迫的问题要处理。
++ The most pressing need is clean water. | 最迫切的需求是清洁饮水。
+- If this is urgent, something else may need to be deprioritised. | 如果这项很紧急，那其他事情可能需要往后放。
+* deprioritise | verb | to treat something as less important | 降低优先级
++ We've deprioritised the website redesign. | 我们降低了网站改版的优先级。
++ Low-value tasks should be deprioritised. | 价值低的任务应往后放。
+- I don't want to overcommit and then let you down. | 我不想承诺过多，结果让您失望。
+* overcommit | verb | to agree to do more than you can manage | 承诺过多；揽事过多
++ It's easy to overcommit in a new job. | 在新工作中很容易揽太多事。
++ The company overcommitted on delivery dates. | 公司在交货日期上承诺过多。
+- I could pick it up next week once the audit is out of the way. | 等审计结束后，我下周可以接手。
+* out of the way | phrase | finished, so it is no longer a problem | 完成了；解决了
++ Let's get the paperwork out of the way first. | 我们先把文书工作处理完。
++ Once exams are out of the way, I can relax. | 考完试我就能放松了。
+
+# Admitting a mistake you made | 承认自己的错误
+> Own the mistake quickly, explain the impact, and say how you'll fix it. | 尽快承认错误，说明影响，并说明如何补救。
+- I need to hold my hands up — I sent the wrong version to the client. | 我得承认——我给客户发错了版本。
+* hold your hands up | idiom (UK) | to admit that you made a mistake | 承认错误
++ I hold my hands up; it was my fault. | 我承认，是我的错。
++ He held his hands up and apologised. | 他承认了错误并道歉。
+- I take full responsibility, and I've already contacted them to rectify it. | 我负全部责任，已经联系他们进行纠正。
+* rectify | verb (formal) | to correct something that is wrong | 纠正；改正
++ We'll rectify the error immediately. | 我们会立即纠正这个错误。
++ The problem was rectified within a day. | 问题在一天内得到了纠正。
+- Fortunately, the impact seems to be minimal. | 幸运的是，影响似乎很小。
+* minimal | adjective | very small in amount | 极少的；最小的
++ The damage was minimal. | 损失很小。
++ The job requires minimal training. | 这份工作只需很少的培训。
+- To prevent it happening again, I'll double-check attachments before sending. | 为防止再次发生，我发送前会再次检查附件。
+* double-check | verb | to check something again to be sure | 再次检查；复核
++ Always double-check the figures. | 务必复核数字。
++ I double-checked the booking. | 我再次确认了预订。
+- I wanted you to hear it from me first, rather than from the client. | 我想让您先从我这里得知，而不是从客户那里。
+* rather than | phrase | instead of | 而不是
++ I'd prefer tea rather than coffee. | 我更想喝茶而不是咖啡。
++ We chose to repair it rather than replace it. | 我们选择修理而不是更换。
+
+# Handing over work before leave | 休假前工作交接
+> Before annual leave, leave a clear handover so nothing is missed. | 休年假前，做好清晰的交接，避免遗漏。
+- I've put together a handover document covering all my live projects. | 我整理了一份交接文档，涵盖所有在进行的项目。
+* handover | noun | the process of passing responsibility to someone else | 交接
++ The handover took two days. | 交接花了两天。
++ Please complete a handover before you leave. | 离开前请完成交接。
+- The most time-sensitive item is the tender, which is due on the 14th. | 最紧急的是投标书，14号截止。
+* time-sensitive | adjective | needing to be done within a certain time | 有时效性的；紧急的
++ This offer is time-sensitive. | 这个优惠有时效性。
++ Please treat this as time-sensitive. | 请把这件事当作紧急事项处理。
+- I've copied you in on the relevant email threads. | 我已在相关邮件往来中抄送了你。
+* copy someone in | phrasal verb | to send someone a copy of an email | 抄送某人
++ Please copy me in on your reply. | 回复时请抄送我。
++ I was copied in by mistake. | 我被误抄送了。
+- If anything really can't wait, you can reach me on my mobile. | 如果真有等不了的事，可以打我手机。
+* can't wait | phrase | is too urgent to delay | 等不了；刻不容缓
++ This can't wait until Monday. | 这事等不到周一。
++ It can wait — enjoy your holiday. | 不急——好好享受假期。
+- Thanks so much for holding the fort while I'm away. | 非常感谢你在我不在时坐镇。
+* hold the fort | idiom (UK) | to look after things while someone is away | 坐镇；临时负责
++ Can you hold the fort while I pop out? | 我出去一下，你能帮我看着吗？
++ She held the fort during the manager's absence. | 经理不在时由她坐镇。
+
+# Requesting resources or budget | 申请资源或预算
+> Build a business case: what you need, why, and what the return will be. | 做好商业论证：需要什么、为什么、回报是什么。
+- I'd like to put forward a request for an additional developer for three months. | 我想提出申请，增加一名开发人员，为期三个月。
+* put forward | phrasal verb | to suggest an idea or plan for consideration | 提出（建议）
++ She put forward a proposal to cut costs. | 她提出了削减成本的建议。
++ Several names have been put forward. | 已经有几个人选被提名。
+- Without extra resource, we risk missing the launch window. | 没有额外资源，我们可能错过发布窗口。
+* resource | noun | people, money or materials available to use | 资源（人力、资金等）
++ We don't have the resource to do it in-house. | 我们没有人力在内部完成。
++ Time is our most valuable resource. | 时间是我们最宝贵的资源。
+- I've estimated the cost at around £15,000. | 我估计成本约为一万五千英镑。
+* estimate | verb | to calculate roughly | 估计；估算
++ We estimate the work will take two weeks. | 我们估计这项工作需要两周。
++ The damage is estimated at £1 million. | 损失估计为一百万英镑。
+- We'd expect a return on investment within the first year. | 我们预计第一年内就能获得投资回报。
+* return on investment (ROI) | noun phrase | the profit compared with the money spent | 投资回报率
++ What's the return on investment for this campaign? | 这次活动的投资回报率是多少？
++ Training offers a strong ROI. | 培训的投资回报很高。
+- I've set out the business case in the attached document. | 我在附件中阐述了商业论证。
+* business case | noun | a reasoned argument for starting a project or spending money | 商业论证；可行性理由
++ We need a strong business case to get funding. | 我们需要有力的商业论证才能获得资金。
++ The business case was approved by the board. | 商业论证获得了董事会批准。
+
+# Project wrap-up and lessons learned | 项目收尾与经验总结
+> At the end of a project, reflect on what went well and what to improve. | 项目结束时，回顾哪些做得好、哪些需要改进。
+- Now that we've delivered, it's worth reflecting on what went well. | 既然已经交付，值得回顾一下哪些地方做得好。
+* reflect on | phrasal verb | to think carefully about something | 反思；回顾
++ Take some time to reflect on your achievements. | 花点时间回顾一下自己的成就。
++ We reflected on the lessons of the past year. | 我们回顾了过去一年的教训。
+- In hindsight, we should have involved the customer service team earlier. | 事后看来，我们应该更早让客服团队参与进来。
+* in hindsight | phrase | thinking about it after it has happened | 事后看来
++ In hindsight, it was the wrong decision. | 事后看来，那是个错误的决定。
++ It's easy to be wise in hindsight. | 事后诸葛亮总是容易的。
+- One key lesson learned is to build more contingency into the timeline. | 一个重要的教训是在时间表中预留更多余量。
+* contingency | noun | something planned in case of future problems | 应急；备用（余量）
++ We have a contingency plan for bad weather. | 我们有应对恶劣天气的应急预案。
++ Add 10% contingency to the budget. | 预算中加10%的应急费用。
+- Communication between the teams was a real strength. | 团队间的沟通是一大亮点。
+* strength | noun | a quality or ability that is an advantage | 优势；长处
++ Teamwork is one of our key strengths. | 团队合作是我们的主要优势之一。
++ Play to your strengths. | 发挥你的长处。
+- I'd like to thank everyone for going above and beyond. | 感谢大家付出了超出职责的努力。
+* go above and beyond | idiom | to do more than is expected | 超出预期；付出额外努力
++ The nurses went above and beyond for patients. | 护士们为病人付出了超出职责的努力。
++ She always goes above and beyond. | 她总是超额完成任务。

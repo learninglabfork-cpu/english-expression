@@ -27,6 +27,18 @@ python scripts/build_index.py             # main card page + placeholder covers
 | `scripts/build_page.py` | Merges EN + ZH + layout + images into one talk page |
 | `scripts/build_index.py` | Builds the main card page `site/index.html` |
 
+## Work English · 英国职场英语
+
+`site/work/index.html` (linked from the top bar of the main page) is a bilingual phrasebook of **100 UK workplace scenarios** in 10 categories: starting a job, meetings, emails, calls, projects, feedback & career, diplomacy & negotiation, presentations, clients, and work life & HR. Each scenario has 5 professional expressions in English and Chinese; each expression's key word is explained in English and Chinese with two more example sentences. Browse by category, search everything, switch EN + 中文 / English / 中文, and play any sentence aloud in a British voice (browser speech).
+
+The content lives in plain text files, one per category, in `data/work_english/*.txt` (format described at the top of `scripts/build_work.py`). After editing, rebuild:
+
+```bash
+python scripts/build_work.py
+```
+
+The script refuses to build if a scenario has fewer than 5 samples or a sample has no key word or example.
+
 ### Publish on GitHub Pages
 
 `.github/workflows/pages.yml` deploys `site/` to GitHub Pages on every push to `main` that changes `site/` (or run it by hand from the Actions tab). One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**. The site then lives at `https://<owner>.github.io/<repo>/`. All links are relative, so it works under that sub-path.

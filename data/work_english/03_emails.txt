@@ -1,0 +1,230 @@
+## Emails & writing | 邮件与书面沟通
+# Opening a professional email | 职业邮件开头
+> The first line sets the tone. In the UK, "Hi" is common internally; "Dear" is more formal. | 第一句话定下基调。在英国，内部邮件常用“Hi”，“Dear”更正式。
+- Dear Mr Patel, I hope this email finds you well. | 尊敬的帕特尔先生，希望您一切安好。
+* find someone well | phrase | a polite opening wishing that someone is well | （书面）愿您安好
++ I hope this letter finds you well. | 希望您收到此信时一切安好。
++ I trust this finds you well. | 相信您一切安好。
+- I'm writing with regard to your recent enquiry about our services. | 我写信是关于您最近对我们服务的咨询。
+* with regard to | phrase (formal) | concerning; about | 关于
++ I'm calling with regard to your application. | 我打电话是关于您的申请。
++ With regard to payment, we accept all major cards. | 关于付款，我们接受各大主流银行卡。
+- Further to our conversation this morning, please find the details below. | 继今天上午的通话，详细信息如下。
+* further to | phrase (formal) | following something that happened earlier | 继…之后；关于
++ Further to your email, I've attached the invoice. | 根据您的邮件，我附上了发票。
++ Further to our meeting, here's the summary. | 继我们的会议，这是总结。
+- Thank you for reaching out. I'd be happy to help. | 感谢您的联系。我很乐意帮忙。
+* reach out | phrasal verb | to contact someone | 联系
++ Please reach out if you need anything. | 如有需要请随时联系。
++ Several clients reached out after the article. | 文章发表后好几位客户联系了我们。
+- I was given your details by Emma Clarke, who suggested I get in touch. | 艾玛·克拉克给了我您的联系方式，并建议我与您联系。
+* get in touch | phrase | to contact someone | 联系
++ I'll get in touch once I have more information. | 有更多消息后我会联系您。
++ We got in touch with the supplier directly. | 我们直接联系了供应商。
+
+# Following up on an unanswered email | 跟进未回复的邮件
+> If someone hasn't replied, follow up politely and make it easy for them to respond. | 如果对方未回复，礼貌跟进，并让对方容易回复。
+- I'm just following up on my email from last Tuesday regarding the contract. | 我想跟进一下上周二关于合同的那封邮件。
+* follow up | phrasal verb | to take further action after something | 跟进
++ I'll follow up with a call tomorrow. | 我明天打电话跟进。
++ Did anyone follow up on the complaint? | 有人跟进那起投诉了吗？
+- I appreciate you're busy, but I'd be grateful for an update when you have a moment. | 我知道您很忙，但方便时请告知最新进展，不胜感激。
+* appreciate | verb | to understand a situation; also to be grateful | 理解；感激
++ I appreciate that this is difficult for you. | 我理解这对你来说很难。
++ We really appreciate your help. | 我们非常感谢你的帮助。
+- I wanted to bring this back to the top of your inbox. | 我想把这封邮件重新提醒您一下。
+* inbox | noun | the place where new emails arrive | 收件箱
++ My inbox is overflowing after the holiday. | 假期结束后我的收件箱爆满了。
++ Check your inbox for the confirmation. | 查看收件箱里的确认邮件。
+- Please let me know if there's anything else you need from me to move this forward. | 如需我提供其他资料以推进此事，请告诉我。
+* move forward | phrasal verb | to make progress | 推进；向前发展
++ We need a decision so we can move forward. | 我们需要一个决定才能推进。
++ The project is moving forward nicely. | 项目进展顺利。
+- If someone else is now handling this, could you point me in the right direction? | 如果现在由其他人负责此事，能否告知我该联系谁？
+* point someone in the right direction | idiom | to tell someone where to go or who to ask | 给某人指明方向
++ Could you point me in the right direction for HR? | 你能告诉我人力资源部怎么走吗？
++ A good mentor points you in the right direction. | 好导师会给你指明方向。
+
+# Chasing a colleague for work | 催同事交付工作
+> Chasing is common in UK offices. Stay friendly and specific about the deadline. | 在英国办公室催进度很常见。保持友好，并明确截止时间。
+- Just a gentle reminder that the slides are due tomorrow at 10. | 温馨提醒一下，幻灯片明天十点前要交。
+* gentle reminder | noun phrase | a polite way to remind someone | 温馨提醒
++ This is a gentle reminder to submit your timesheet. | 温馨提醒您提交工时表。
++ A gentle reminder that the office closes early today. | 温馨提醒，今天办公室提前关门。
+- Do you have an ETA on the revised figures? | 修改后的数据大概什么时候能好？
+* ETA | abbreviation | estimated time of arrival; when something will be ready | 预计到达/完成时间
++ What's the ETA on the delivery? | 送货预计什么时候到？
++ The engineer's ETA is 2pm. | 工程师预计下午两点到。
+- No rush, but it would be great to have it by Friday so I can review it. | 不着急，但如果周五前能给我，我就能审阅一下。
+* no rush | phrase | there is no need to hurry | 不着急
++ No rush — whenever you get a chance. | 不急——你有空再弄。
++ There's no rush to reply. | 不用急着回复。
+- I know you've got a lot on, so let me know if I can help in any way. | 我知道你手头事情很多，如果需要帮忙尽管说。
+* have a lot on | phrase (UK, informal) | to be very busy | 很忙；事情很多
++ I've got a lot on this week. | 我这周事情特别多。
++ She has a lot on at the moment. | 她最近很忙。
+- I'm keen to get this over the line before the client meeting. | 我很希望在客户会议前把这件事搞定。
+* get something over the line | idiom | to finish something successfully | 把某事完成；搞定
++ We finally got the deal over the line. | 我们终于把这笔生意谈成了。
++ One more push and we'll get it over the line. | 再加把劲我们就能搞定了。
+
+# Making a request by email | 邮件提出请求
+> Polite requests in British English are often indirect: "Could you…", "Would it be possible…". | 英式英语的礼貌请求常较间接，如“Could you…”“Would it be possible…”。
+- Would it be possible to arrange a call later this week? | 本周晚些时候能否安排一次通话？
+* arrange | verb | to plan or organise something | 安排
++ I've arranged a meeting with the director. | 我已安排与董事见面。
++ Can you arrange transport for the guests? | 你能为客人安排交通吗？
+- I'd be grateful if you could send me the latest version of the report. | 如能将报告的最新版本发给我，我将不胜感激。
+* be grateful | phrase | to feel or show thanks | 感激
++ I'd be grateful for any advice. | 若能得到任何建议，我将不胜感激。
++ We're grateful for your patience. | 感谢您的耐心。
+- Could you possibly confirm the attendees by Wednesday? | 您能在周三前确认与会人员吗？
+* attendee | noun | a person who attends an event | 与会者；出席者
++ All attendees will receive a certificate. | 所有参会者将获得证书。
++ The conference had over 500 attendees. | 会议有五百多名参会者。
+- I wonder if you might be able to spare half an hour to review my draft. | 不知您能否抽出半小时看看我的草稿。
+* spare | verb | to give time or money when it is difficult to do so | 抽出；匀出
++ Can you spare a few minutes? | 你能抽出几分钟吗？
++ We can't spare any more staff. | 我们没有多余的人手了。
+- Any help you can offer would be much appreciated. | 您能提供的任何帮助都将不胜感激。
+* much appreciated | phrase | very welcome; thank you | 非常感谢
++ Your quick reply is much appreciated. | 非常感谢您的及时回复。
++ Any feedback would be much appreciated. | 任何反馈都非常感谢。
+
+# Sending attachments and documents | 发送附件与文档
+> Tell the reader what you've attached and what you need them to do with it. | 告诉读者附件是什么，以及需要他们做什么。
+- Please find attached the signed agreement for your records. | 附件是已签署的协议，供您存档。
+* for your records | phrase | for you to keep as a record | 供您存档
++ I've enclosed a copy for your records. | 附上一份副本供您存档。
++ Please keep this receipt for your records. | 请保留此收据存档。
+- I've attached the draft proposal — any comments would be welcome. | 我附上了提案草稿——欢迎提出意见。
+* draft | noun | an early version of a document | 草稿
++ This is only a first draft. | 这只是初稿。
++ Please send me the final draft by noon. | 请在中午前把定稿发给我。
+- The link to the shared folder is below; please treat the contents as confidential. | 共享文件夹的链接在下方；请对其中内容保密。
+* confidential | adjective | meant to be kept secret | 机密的；保密的
++ All salary information is strictly confidential. | 所有薪资信息都严格保密。
++ This document is confidential and must not be shared. | 本文件属机密，不得外传。
+- I've highlighted the key changes in yellow for ease of reference. | 为方便查阅，我已用黄色标出主要修改。
+* for ease of reference | phrase | to make something easy to find or check | 为方便查阅
++ The sections are numbered for ease of reference. | 为方便查阅，各部分已编号。
++ I've summarised the figures for ease of reference. | 为方便查阅，我已汇总了数据。
+- Apologies — I forgot to attach the file. Here it is. | 抱歉，我忘了附文件。附件在此。
+* attach | verb | to add a file to an email | 附加；附上
++ Don't forget to attach your CV. | 别忘了附上简历。
++ The photos were attached as a zip file. | 照片以压缩包形式附上。
+
+# Apologising for a late reply | 为回复延迟道歉
+> A short, sincere apology is enough. Don't over-explain. | 简短真诚的道歉就够了，不必过度解释。
+- Apologies for the delay in getting back to you. | 抱歉回复晚了。
+* get back to | phrasal verb | to reply to someone later | 回复；回头联系
++ I'll get back to you by the end of the day. | 我今天下班前回复你。
++ Can I get back to you on that? | 这个我回头再答复你可以吗？
+- Sorry for the slow response — it's been a hectic week. | 抱歉回复慢了——这一周太忙了。
+* hectic | adjective | very busy and full of activity | 忙乱的；繁忙的
++ December is always hectic in retail. | 零售业的十二月总是特别忙。
++ I have a hectic schedule tomorrow. | 我明天日程很满。
+- Thank you for your patience while I looked into this. | 感谢您在我调查此事期间的耐心等待。
+* look into | phrasal verb | to investigate or examine something | 调查；研究
++ We're looking into the cause of the problem. | 我们正在调查问题的原因。
++ I'll look into it and let you know. | 我会查一下再告诉你。
+- Your email slipped through the net — sorry about that. | 您的邮件被我漏掉了——非常抱歉。
+* slip through the net | idiom | to be missed or not dealt with by a system | 被遗漏
++ Some applications slipped through the net. | 有些申请被遗漏了。
++ We must make sure no one slips through the net. | 我们必须确保没有人被遗漏。
+- I've now had a chance to review the document and have a few comments. | 我现在已经看过文件，有几点意见。
+* review | verb | to examine something carefully | 审阅；审查
++ The policy is reviewed every year. | 这项政策每年审查一次。
++ Please review the contract before signing. | 签字前请仔细审阅合同。
+
+# Writing an out-of-office message | 写自动回复（不在办公室）
+> Say when you're away, when you'll be back, and who to contact. | 说明何时不在、何时回来以及紧急联系人。
+- Thank you for your email. I'm currently on annual leave and will return on Monday 4th March. | 感谢来信。我目前在休年假，将于三月四日周一返岗。
+* annual leave | noun (UK) | paid holiday from work | 年假
++ I have five days of annual leave left. | 我还剩五天年假。
++ Annual leave must be booked in advance. | 年假必须提前申请。
+- I'll have limited access to email during this time. | 在此期间我查看邮件的机会有限。
+* limited | adjective | not very great in amount | 有限的
++ Places are limited, so book early. | 名额有限，请尽早预订。
++ We have limited time to make a decision. | 我们做决定的时间有限。
+- For urgent matters, please contact my colleague James at the address below. | 如有紧急事务，请通过下方地址联系我的同事詹姆斯。
+* urgent | adjective | needing attention immediately | 紧急的
++ This is urgent — please call me back. | 事情紧急——请回电。
++ There's an urgent need for volunteers. | 急需志愿者。
+- Your email will not be forwarded. | 您的邮件不会被转发。
+* forward | verb | to send an email you received to someone else | 转发
++ Could you forward me the invitation? | 你能把邀请转发给我吗？
++ I've forwarded your query to the right team. | 我已把您的问题转给相关团队。
+- I'll respond as soon as possible on my return. | 回来后我会尽快回复。
+* on my return | phrase | when I come back | 我回来后
++ I'll deal with it on my return. | 我回来后再处理。
++ On her return, she was promoted. | 她回来后就升职了。
+
+# Declining a request by email | 邮件婉拒请求
+> Say no clearly but kindly, give a reason if appropriate, and offer an alternative. | 清楚而友善地拒绝，必要时给出理由，并提供替代方案。
+- Thank you for thinking of me; unfortunately, I won't be able to take this on at the moment. | 谢谢您想到我；很遗憾，我目前无法接手这项工作。
+* unfortunately | adverb | used to say that something is sad or disappointing | 遗憾的是
++ Unfortunately, the item is out of stock. | 很遗憾，该商品缺货。
++ Unfortunately, we can't offer a refund. | 很遗憾，我们无法退款。
+- I'm afraid my schedule is fully booked until the end of the month. | 恐怕我的日程到月底都排满了。
+* I'm afraid | phrase | a polite way of giving bad news | 恐怕；很抱歉
++ I'm afraid the manager isn't available. | 恐怕经理现在没空。
++ I'm afraid we've sold out. | 很抱歉，已经卖完了。
+- Regrettably, we're unable to accommodate your request on this occasion. | 很遗憾，这次我们无法满足您的要求。
+* accommodate | verb | to provide what someone needs or wants | 满足；适应；容纳
++ We'll do our best to accommodate your needs. | 我们会尽力满足您的需求。
++ The hall can accommodate 300 people. | 大厅可容纳三百人。
+- Perhaps Laura in the design team might be better placed to help. | 也许设计团队的劳拉更适合帮您。
+* be better placed | phrase | to be in a better position to do something | 更有条件；更适合
++ The local office is better placed to advise you. | 当地办事处更能给您建议。
++ She's well placed to lead the project. | 她很适合领导这个项目。
+- I hope you understand, and please do keep me in mind for future projects. | 希望您理解，以后有项目也请想着我。
+* keep someone in mind | phrase | to remember someone for a future opportunity | 记得某人
++ We'll keep you in mind for future roles. | 以后有职位我们会考虑您。
++ Keep in mind that the office closes at six. | 记住办公室六点关门。
+
+# Escalating an issue in writing | 书面上报问题
+> When a problem isn't being solved, escalate it to someone more senior — calmly and with facts. | 当问题得不到解决时，冷静地、有理有据地向上级反映。
+- I'd like to escalate an issue that has been ongoing for several weeks. | 我想上报一个已经持续数周的问题。
+* escalate | verb | to pass a problem to someone with more authority | 上报；升级（问题）
++ If it isn't resolved, I'll escalate it to my manager. | 如果解决不了，我会上报给我的经理。
++ The dispute escalated quickly. | 争端迅速升级。
+- Despite several attempts to resolve this, we haven't reached a solution. | 尽管多次尝试解决，我们仍未找到解决方案。
+* resolve | verb | to find a solution to a problem | 解决
++ The issue was resolved within an hour. | 问题在一小时内解决了。
++ We need to resolve this quickly. | 我们需要尽快解决这个问题。
+- I've outlined the timeline of events below for context. | 为便于了解背景，我在下面列出了事件时间线。
+* outline | verb | to describe the main facts about something | 概述；列出要点
++ The manager outlined the new strategy. | 经理概述了新战略。
++ Please outline your main concerns. | 请列出您的主要顾虑。
+- This is now having a significant impact on our ability to meet the deadline. | 这已严重影响我们按期完成的能力。
+* significant | adjective | large or important enough to be noticed | 显著的；重大的
++ There's been a significant increase in sales. | 销售额显著增长。
++ This is a significant decision. | 这是一个重大决定。
+- I'd appreciate your guidance on how best to proceed. | 恳请您指导我们如何最好地推进。
+* proceed | verb | to continue as planned | 继续进行；着手
++ Please proceed to gate 12. | 请前往12号登机口。
++ We can proceed once we have approval. | 获批后我们就可以继续。
+
+# Signing off an email | 邮件结尾与署名
+> Close with a clear next step and an appropriate sign-off. "Kind regards" is the safe UK choice. | 以清晰的下一步和恰当的结束语收尾。“Kind regards”是英国最稳妥的选择。
+- Please don't hesitate to contact me if you have any questions. | 如有任何问题，请随时与我联系。
+* hesitate | verb | to pause before doing something because you are unsure | 犹豫
++ Don't hesitate to ask for help. | 需要帮助尽管开口。
++ She hesitated before answering. | 她犹豫了一下才回答。
+- I look forward to hearing from you. Kind regards, Daniel | 期待您的回复。此致，丹尼尔
+* look forward to | phrasal verb | to feel happy about something that will happen | 期待
++ I look forward to meeting you. | 期待与您见面。
++ We look forward to working with you. | 我们期待与您合作。
+- Many thanks in advance for your help. | 提前感谢您的帮助。
+* in advance | phrase | before something happens | 提前；预先
++ Please book your tickets in advance. | 请提前订票。
++ Thanks in advance for your time. | 提前感谢您抽出时间。
+- Speak soon, and have a lovely weekend. | 回头聊，祝周末愉快。
+* lovely | adjective (UK) | very nice; pleasant | 愉快的；可爱的
++ It was lovely to meet you. | 很高兴认识你。
++ What a lovely idea! | 好主意！
+- Best wishes, and thanks again for your support on this. | 祝好，再次感谢您对此事的支持。
+* support | noun | help and encouragement | 支持；帮助
++ Thanks for all your support this year. | 感谢你今年的所有支持。
++ The project has strong support from management. | 该项目得到管理层的大力支持。

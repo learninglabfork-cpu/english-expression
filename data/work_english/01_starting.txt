@@ -1,0 +1,230 @@
+## Starting a new job | 入职与融入
+# Introducing yourself on your first day | 入职第一天自我介绍
+> You are meeting your new team for the first time. Keep it short, warm and clear about your role. | 第一次见新团队。简短、友好，并说清楚自己的职位。
+- Hi everyone, I'm Lin. I've just joined as a data analyst, so I'll be working closely with the finance team. | 大家好，我是林。我刚加入，担任数据分析师，所以会和财务团队密切合作。
+* closely | adverb | in a way that involves a lot of contact or attention | 密切地；紧密地
++ We work closely with our suppliers to keep costs down. | 我们与供应商密切合作以控制成本。
++ Please follow the instructions closely. | 请严格按照说明操作。
+- Before this, I spent four years in a similar role at a logistics firm in Leeds. | 在此之前，我在利兹一家物流公司做了四年类似的工作。
+* logistics | noun | the organisation of moving goods, people or supplies | 物流；后勤
++ The logistics of the event were handled by an external agency. | 活动的后勤工作由外部机构负责。
++ She has a strong background in logistics. | 她在物流方面有深厚的背景。
+- I'm really looking forward to getting to know you all and getting stuck in. | 我非常期待认识大家，并尽快投入工作。
+* get stuck in | phrase (informal, UK) | to start doing something with enthusiasm | 投入干起来；积极着手
++ There's a lot to do, so let's get stuck in. | 要做的事很多，我们开干吧。
++ New starters are encouraged to get stuck in from day one. | 我们鼓励新员工从第一天就积极投入。
+- I'm still finding my feet, so please bear with me if I ask lots of questions. | 我还在适应阶段，如果我问很多问题，请多包涵。
+* find your feet | idiom | to become familiar with a new situation | 适应新环境；站稳脚跟
++ It took me a couple of months to find my feet in London. | 我花了几个月才适应伦敦的生活。
++ Give her time to find her feet before you judge her. | 在评价她之前，给她点时间适应。
+- If there's anything I can help with, my door is always open — or just drop me a message on Teams. | 如果有什么我能帮忙的，随时欢迎找我——或者直接在 Teams 上给我发消息。
+* drop someone a message | phrase | to send someone a short, informal message | 给某人发个消息
++ Drop me a message when you've arrived. | 你到了给我发个消息。
++ I'll drop the client a message to confirm the time. | 我会给客户发个消息确认时间。
+
+# Your first one-to-one with your line manager | 与直属经理的第一次一对一
+> A one-to-one (1:1) is a regular private meeting with your line manager. Use it to agree expectations. | 一对一是与直属经理的定期私下会谈。用它来明确工作期望。
+- Thanks for making time for this. I'd like to understand what success looks like in my first three months. | 谢谢您抽时间。我想了解在头三个月里，怎样才算做得好。
+* make time for | phrase | to arrange your schedule so you can do something | 抽出时间做
++ However busy you are, make time for your family. | 不管多忙，都要抽时间陪家人。
++ She always makes time for her team. | 她总是为团队抽出时间。
+- Could we agree some priorities so I know where to focus my energy? | 我们能否先定几个优先事项，让我知道该把精力放在哪里？
+* priority | noun | something that is more important than other things and needs attention first | 优先事项；首要任务
++ Customer safety is our top priority. | 客户安全是我们的首要任务。
++ We need to set clear priorities for next quarter. | 我们需要为下个季度设定明确的优先事项。
+- How would you prefer me to keep you updated — a weekly email or a quick catch-up? | 您希望我如何向您汇报进展——每周发邮件，还是简短碰个面？
+* catch-up | noun (UK) | a short informal meeting to share news or progress | 碰头会；简短交流
++ Let's have a quick catch-up after lunch. | 午饭后我们简单碰一下吧。
++ I have a weekly catch-up with my mentor. | 我每周和导师碰一次面。
+- Are there any key stakeholders I should introduce myself to early on? | 有没有我应该尽早去认识的关键利益相关者？
+* stakeholder | noun | a person or group with an interest in a project or business | 利益相关者；相关方
++ We consulted all stakeholders before making the decision. | 做决定前我们咨询了所有相关方。
++ The project affects stakeholders across three departments. | 该项目影响到三个部门的相关人员。
+- I'd really value your honest feedback, especially while I'm getting up to speed. | 我非常希望得到您坦诚的反馈，尤其是在我熟悉业务的这段时间。
+* get up to speed | idiom | to learn the latest information so you can work effectively | 跟上进度；熟悉情况
++ I need a day to get up to speed on the project. | 我需要一天时间熟悉这个项目。
++ Can you bring the new hire up to speed? | 你能带新同事熟悉一下情况吗？
+
+# Asking a colleague for help with systems | 请同事帮忙熟悉系统
+> You need access to software or don't know how an internal tool works. Ask politely and specifically. | 你需要系统权限，或不清楚某个内部工具如何使用。礼貌且具体地提问。
+- Sorry to bother you — have you got a minute to show me how the expenses system works? | 不好意思打扰一下——你有空教我怎么用报销系统吗？
+* bother | verb | to disturb or annoy someone, especially when they are busy | 打扰；麻烦
++ I'm sorry to bother you so late. | 这么晚打扰您，很抱歉。
++ Don't bother him while he's on a call. | 他在通话时别去打扰他。
+- I still don't seem to have access to the shared drive. Do you know who I should speak to? | 我好像还没有共享盘的访问权限。你知道该找谁吗？
+* access | noun | the right or opportunity to use or see something | 访问权限；使用权
++ Only managers have access to salary data. | 只有经理才有权查看薪资数据。
++ Visitors need a pass to gain access to the building. | 访客需要通行证才能进入大楼。
+- Would you mind walking me through the process once? I'll take notes so I don't have to ask again. | 你介意带我走一遍流程吗？我会做笔记，免得再来问你。
+* walk someone through | phrasal verb | to explain something step by step | 一步步讲解
++ The trainer walked us through the new software. | 培训师一步步给我们讲解新软件。
++ Let me walk you through the figures. | 我来给你逐一讲解这些数据。
+- Is there a user guide or an intranet page I could refer to? | 有没有用户手册或者内网页面可以参考？
+* refer to | phrasal verb | to look at something for information | 参考；查阅
++ Please refer to the attached document for details. | 详情请参阅附件。
++ You can refer to the handbook if you're unsure. | 如有不确定，可以查阅手册。
+- That's really helpful, thank you. I owe you a coffee! | 太有帮助了，谢谢你。改天请你喝咖啡！
+* owe | verb | to feel you should do something for someone because of what they did for you | 欠（人情）
++ Thanks for covering for me — I owe you one. | 谢谢你替我顶班——欠你个人情。
++ We owe our success to the whole team. | 我们的成功归功于整个团队。
+
+# Clarifying your role and responsibilities | 明确岗位职责
+> Early on, make sure you understand exactly what you are accountable for. | 入职初期，要确保准确了解自己负责的内容。
+- Just to clarify, will I be responsible for the monthly reports, or is that handled by another team? | 想确认一下，月度报告由我负责，还是由其他团队处理？
+* clarify | verb | to make something clear or easier to understand | 澄清；说明
++ Could you clarify what you mean by "urgent"? | 你能说明一下“紧急”具体指什么吗？
++ The manager clarified the new policy in an email. | 经理在邮件中对新政策做了说明。
+- I want to make sure I'm not stepping on anyone's toes. | 我想确保自己不会越界、冒犯到别人。
+* step on someone's toes | idiom | to upset someone by getting involved in their area of responsibility | 越权；干涉别人的事
++ I didn't want to step on your toes, so I asked first. | 我不想越权，所以先问了你。
++ He kept stepping on the marketing team's toes. | 他总是插手市场部的工作。
+- Who has the final sign-off on budget decisions? | 预算决策最终由谁批准？
+* sign-off | noun | official approval | 最终批准；签字同意
++ We need sign-off from legal before we publish. | 发布前需要法务部批准。
++ The design got sign-off yesterday. | 设计方案昨天获批了。
+- Is this role mainly operational, or will I be expected to contribute to strategy as well? | 这个岗位主要是执行层面的，还是也需要参与战略制定？
+* operational | adjective | relating to the day-to-day running of a business | 运营的；操作层面的
++ We face several operational challenges this year. | 我们今年面临几项运营挑战。
++ The new system will be fully operational by May. | 新系统将于五月全面投入运行。
+- Could you share the job description again so we can go through it together? | 您能再发一下职位描述吗？我们一起过一遍。
+* go through | phrasal verb | to examine or discuss something carefully | 仔细查看；逐项讨论
++ Let's go through the contract line by line. | 我们逐条过一遍合同。
++ I went through my notes before the meeting. | 我在会前看了一遍笔记。
+
+# Small talk in the office kitchen | 茶水间闲聊
+> British small talk is often about the weather, weekends and tea. It builds rapport. | 英国人闲聊常谈天气、周末和茶，这有助于建立融洽关系。
+- Morning! Miserable weather again, isn't it? | 早上好！天气又这么糟糕，是吧？
+* miserable | adjective | very unpleasant (often used for weather in the UK) | 糟糕的；阴冷的
++ It's been a miserable week — rain every day. | 这一周糟透了——天天下雨。
++ Don't look so miserable; it's Friday! | 别愁眉苦脸的，今天是周五！
+- Did you get up to anything nice at the weekend? | 你周末有做什么好玩的事吗？
+* get up to | phrasal verb (informal) | to do something, especially something interesting | 做（某事）；忙些什么
++ What did you get up to over Christmas? | 圣诞节你都干什么了？
++ The kids got up to all sorts of mischief. | 孩子们搞了各种恶作剧。
+- I'm just putting the kettle on — fancy a cuppa? | 我正要烧水——来杯茶吗？
+* fancy | verb (UK, informal) | to want or feel like having something | 想要；想来点
++ Do you fancy grabbing lunch later? | 待会儿想一起吃午饭吗？
++ I don't really fancy going out tonight. | 我今晚不太想出门。
+- How are you finding it so far? Settling in OK? | 目前感觉怎么样？适应得还好吗？
+* settle in | phrasal verb | to become comfortable in a new place or job | 安顿下来；适应
++ It didn't take long for her to settle in. | 她没多久就适应了。
++ We'll give you a week to settle in. | 我们给你一周时间适应。
+- Anyway, I'd better crack on — speak later! | 好了，我得继续干活了——回头聊！
+* crack on | phrasal verb (UK, informal) | to continue working, especially quickly | 继续干；抓紧干
++ We need to crack on if we want to finish by five. | 想五点前做完，就得抓紧。
++ Let's crack on with the next item. | 我们接着进行下一项吧。
+
+# Accepting or declining a team social | 接受或婉拒团队聚会
+> UK teams often go for drinks or lunch. You can accept or decline without causing offence. | 英国团队常一起喝酒或吃饭。你可以接受或婉拒，而不失礼。
+- That sounds lovely — count me in! | 听起来不错——算我一个！
+* count someone in | phrase | to include someone in an activity | 算上某人
++ If you're going to the quiz night, count me in. | 如果你们去参加知识竞赛之夜，算我一个。
++ Count me in for the charity run. | 慈善跑步算我一个。
+- I'd love to, but I've got a prior commitment this evening. Maybe next time? | 我很想去，但今晚已经有约了。下次吧？
+* prior commitment | noun phrase | an arrangement that was made earlier | 事先的安排；已有约定
++ I'm afraid I can't attend due to a prior commitment. | 很遗憾，我已有安排，无法出席。
++ She declined the invitation because of a prior commitment. | 她因为另有安排婉拒了邀请。
+- I don't drink, but I'm happy to come along for a soft drink. | 我不喝酒，不过很乐意去喝点软饮。
+* come along | phrasal verb | to go somewhere with other people | 一起去；跟着来
++ You're welcome to come along to the workshop. | 欢迎你一起来参加研讨会。
++ Why don't you come along with us? | 你为什么不跟我们一起去呢？
+- Thanks for including me — it's a great way to get to know everyone. | 谢谢你们叫上我——这是认识大家的好机会。
+* include | verb | to make someone part of a group or activity | 包括；让…参与
++ Make sure you include the new starters in the invite. | 邀请时一定要包括新同事。
++ The price includes breakfast. | 价格包含早餐。
+- I'll have to give it a miss this time, but have a great evening. | 这次我就不去了，祝你们玩得开心。
+* give something a miss | idiom (UK) | to decide not to do or attend something | 不参加；跳过
++ I think I'll give the gym a miss today. | 我想今天就不去健身房了。
++ We gave the office party a miss this year. | 我们今年没去公司派对。
+
+# Forgetting someone's name | 忘记对方名字时
+> It happens to everyone. Admit it gracefully rather than avoiding the person. | 这谁都会遇到。坦然承认比回避对方要好。
+- I'm so sorry, your name's completely slipped my mind. | 真抱歉，我一下子想不起你的名字了。
+* slip someone's mind | idiom | to be forgotten | 一时忘记
++ I meant to call you, but it slipped my mind. | 我本想给你打电话，但给忘了。
++ The deadline completely slipped my mind. | 我完全忘了截止日期。
+- Remind me of your name again? I'm terrible with names. | 能再告诉我一下你的名字吗？我很不擅长记名字。
+* remind | verb | to make someone remember something | 提醒
++ Please remind me to send the invoice. | 请提醒我发发票。
++ This place reminds me of my hometown. | 这地方让我想起家乡。
+- We met at the induction last week, didn't we? | 我们上周在入职培训上见过，对吧？
+* induction | noun | training and introduction for new employees | 入职培训；岗前培训
++ All new staff must attend a two-day induction. | 所有新员工须参加为期两天的入职培训。
++ The induction pack includes a map of the building. | 入职资料包里有大楼地图。
+- Of course — Priya! Sorry, it's been a long week. | 对了——普丽娅！不好意思，这周太累了。
+* long week | phrase | a tiring week | 漫长而疲惫的一周
++ It's been a long week; I'm ready for the weekend. | 这周好累，我盼着周末了。
++ After such a long week, let's keep the meeting short. | 这周这么累，会议就简短点吧。
+- I'll make a note of it so I don't forget again. | 我记下来，免得再忘。
+* make a note of | phrase | to write something down so you remember it | 记下
++ Make a note of the reference number. | 把参考编号记下来。
++ I made a note of everyone's dietary requirements. | 我记下了每个人的饮食要求。
+
+# Asking about office etiquette | 询问办公室礼仪
+> Every workplace has unwritten rules. Asking shows awareness and respect. | 每个职场都有不成文的规矩。主动询问显示你有意识、懂尊重。
+- Is there a dress code here, or is it fairly relaxed? | 这里有着装要求吗，还是比较随意？
+* dress code | noun | rules about what clothes people should wear | 着装要求
++ The dress code is smart casual. | 着装要求是商务休闲。
++ The restaurant has a strict dress code. | 这家餐厅着装要求很严格。
+- What's the etiquette around booking meeting rooms? | 预订会议室有什么规矩吗？
+* etiquette | noun | the accepted rules of polite behaviour | 礼仪；规矩
++ Email etiquette varies between companies. | 不同公司的邮件礼仪各不相同。
++ It's poor etiquette to take calls in the quiet zone. | 在安静区接电话是不礼貌的。
+- Is it the norm to work from home on Fridays? | 周五在家办公是惯例吗？
+* the norm | noun | what is usual or expected | 常态；惯例
++ Hybrid working is now the norm in many offices. | 混合办公如今在许多公司已成常态。
++ Long hours shouldn't be the norm. | 长时间加班不应成为常态。
+- Do people tend to have lunch at their desks, or do they head out? | 大家一般在工位上吃午饭，还是出去吃？
+* tend to | verb phrase | to usually do something | 往往；倾向于
++ Prices tend to rise in winter. | 冬天价格往往会上涨。
++ I tend to reply to emails first thing in the morning. | 我通常一早先回邮件。
+- I don't want to put my foot in it, so I thought I'd ask. | 我不想说错话做错事，所以想先问问。
+* put your foot in it | idiom (UK) | to say or do something that embarrasses or upsets someone | 说错话；闯祸
++ I really put my foot in it when I mentioned her ex. | 我提到她前任时真是说错话了。
++ Try not to put your foot in it with the client. | 尽量别在客户面前说错话。
+
+# Your probation review | 试用期评估
+> Most UK jobs have a probation period of three to six months, ending with a review meeting. | 英国多数工作有三至六个月的试用期，期末会有评估面谈。
+- I feel I've made good progress, particularly in taking ownership of the supplier accounts. | 我觉得自己进步不少，尤其是在主动负责供应商账户方面。
+* take ownership of | phrase | to accept full responsibility for something | 主动承担；负责到底
++ I want each of you to take ownership of your projects. | 我希望你们每个人都能对自己的项目负责到底。
++ She took ownership of the problem and fixed it. | 她主动承担起这个问题并解决了它。
+- Is there anything you'd like me to do differently going forward? | 今后您希望我在哪些方面做出调整？
+* going forward | phrase | from now on; in the future | 今后；从现在起
++ Going forward, all requests must go through the portal. | 今后所有申请都必须通过门户提交。
++ We'll review the process going forward. | 我们今后会复查这一流程。
+- I'm aware that my report writing still needs some work. | 我意识到自己的报告写作还需要提高。
+* be aware | adjective phrase | to know or realise something | 意识到；知道
++ Are you aware of the new safety rules? | 你知道新的安全规定吗？
++ I'm aware that time is tight. | 我知道时间很紧。
+- I'd welcome the chance to take on more responsibility once I've passed my probation. | 通过试用期后，我很希望有机会承担更多责任。
+* take on | phrasal verb | to accept work or responsibility | 承担；接受
++ I can't take on any more projects right now. | 我目前没法再接更多项目了。
++ The company is taking on new staff. | 公司正在招聘新员工。
+- Thank you for the support — it's made a real difference to how quickly I've settled in. | 感谢您的支持——这让我适应得快多了。
+* make a difference | phrase | to have a positive effect | 产生积极影响；起作用
++ Small changes can make a big difference. | 小小的改变也能带来很大的影响。
++ Volunteers make a real difference to the community. | 志愿者为社区带来了实实在在的改变。
+
+# Introducing two colleagues | 介绍两位同事认识
+> Connecting people is a valuable professional skill. Mention why they should talk. | 帮人牵线是很有价值的职场技能。说明他们为什么应该交流。
+- Tom, have you met Aisha? She's heading up the new product launch. | 汤姆，你见过艾莎吗？她负责新产品的发布。
+* head up | phrasal verb | to lead or be in charge of something | 领导；负责
++ He was asked to head up the sales team. | 他被任命负责销售团队。
++ Who's heading up the investigation? | 谁在负责这次调查？
+- I thought you two should connect, as you're both working on customer retention. | 我觉得你们俩应该聊聊，因为你们都在做客户留存。
+* retention | noun | the act of keeping customers or staff | 留存；保留
++ Staff retention has improved since the pay rise. | 加薪后员工留存率有所提升。
++ Our focus this year is customer retention. | 我们今年的重点是客户留存。
+- Aisha, Tom is our resident expert on Excel — he's a real lifesaver. | 艾莎，汤姆是我们这儿的 Excel 专家——他可是救星。
+* resident | adjective | being a regular, recognised member of a group | 常驻的；内部的（专家等）
++ Ask Mark — he's our resident IT guru. | 问马克吧——他是我们这儿的 IT 大神。
++ The hotel has a resident pianist. | 这家酒店有驻场钢琴师。
+- You might find it useful to compare notes on the client survey. | 你们交流一下客户调研的心得，可能会有帮助。
+* compare notes | idiom | to share information and opinions with someone | 交流看法；对一下想法
++ Let's compare notes after the interviews. | 面试后我们交流一下看法吧。
++ We compared notes on the training course. | 我们交流了对培训课程的看法。
+- I'll leave you to it — I'm sure you'll have plenty to talk about. | 那我就不打扰了——你们肯定有很多话聊。
+* leave someone to it | phrase | to go away so that someone can continue what they are doing | 让某人自己忙；不打扰
++ You seem busy, so I'll leave you to it. | 你好像很忙，我就不打扰了。
++ Once the plan was clear, the manager left us to it. | 计划明确后，经理就放手让我们干了。

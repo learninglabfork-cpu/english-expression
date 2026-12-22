@@ -90,6 +90,10 @@ h1 span{display:block;color:var(--yellow)}
 .stats{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
 .stats b{display:block;font-size:34px;line-height:1;font-weight:800;color:var(--yellow)}
 .stats small{font-size:13px}
+.top{background:var(--ink);color:var(--bg)}
+.top .in{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;gap:4px;flex-wrap:wrap}
+.top a{color:inherit;text-decoration:none;padding:12px 14px;font-size:14px;font-weight:600;border-bottom:3px solid transparent}
+.top a[aria-current=page]{border-bottom-color:var(--yellow)}
 .hero img{width:100%;border-radius:6px;display:block;box-shadow:8px 8px 0 var(--pink)}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 .bar .in{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
@@ -119,6 +123,10 @@ footer{max-width:1240px;margin:0 auto;padding:0 20px 48px;font-size:13px;color:v
 </style>
 </head>
 <body>
+<nav class="top" aria-label="Site"><div class="in">
+  <a href="index.html" aria-current="page">TED 中英对照</a>
+  <a href="work/index.html">Work English · 职场英语</a>
+</div></nav>
 <header><div class="hero">
   <div>
     <h1>Read TED in two languages<span>TED 中英对照精读</span></h1>
