@@ -1,0 +1,230 @@
+## Presentations & reporting | 演示与汇报
+# Opening a presentation | 演示开场
+> Grab attention, introduce yourself and tell the audience what they'll get. | 吸引注意，自我介绍，并告诉听众他们将收获什么。
+- Good afternoon, everyone. Thank you for having me. | 大家下午好。感谢邀请我来。
+* have someone | phrase | to invite or host someone | 邀请；接待
++ Thanks for having us at your event. | 感谢邀请我们参加你们的活动。
++ It's a pleasure to have you here. | 很高兴您能来。
+- For those who don't know me, I'm Raj, and I head up our customer insights team. | 不认识我的朋友，我是拉吉，负责客户洞察团队。
+* insight | noun | a deep understanding of something | 洞察；深刻理解
++ The survey gave us valuable insights. | 调查给了我们宝贵的洞见。
++ She has great insight into people. | 她很懂人心。
+- Over the next twenty minutes, I'm going to take you through our findings. | 在接下来的二十分钟里，我将带大家了解我们的发现。
+* findings | noun | information discovered through research | 调查结果；发现
++ The findings were published last week. | 研究结果上周公布了。
++ Our findings suggest a clear trend. | 我们的发现表明了一个明显趋势。
+- By the end, I hope you'll have a clear picture of where we stand. | 最后，希望大家能清楚了解我们的现状。
+* where we stand | phrase | our current position or situation | 我们的现状、立场
++ Let me explain where we stand on pricing. | 我来说明一下我们在定价上的立场。
++ I'd like to know where I stand. | 我想知道自己目前的处境。
+- Let me kick off with a question: how many of you have used our app this week? | 我先问个问题：本周你们中有多少人用过我们的应用？
+* kick off | phrasal verb (informal) | to start something | 开始；启动
++ Let's kick off with introductions. | 我们先从自我介绍开始。
++ The campaign kicks off in March. | 活动三月启动。
+
+# Signposting the structure | 说明演示结构
+> Signposting tells the audience where you are in your talk. | 路标语告诉听众你讲到了哪里。
+- I've structured my talk around three main themes. | 我的演讲围绕三个主要主题展开。
+* structure | verb | to arrange in an organised way | 构建；安排结构
++ How should I structure my essay? | 我的文章应该如何组织结构？
++ The course is structured in four modules. | 课程分为四个模块。
+- First, I'll give an overview of the market. | 首先，我会概述一下市场情况。
+* overview | noun | a short description of the main facts | 概述；概况
++ Here's a brief overview of the project. | 这是项目的简要概述。
++ The report gives an overview of the industry. | 报告概述了整个行业。
+- That brings me to my next point: pricing. | 这就引出我的下一个要点：定价。
+* bring someone to | phrase | to lead naturally to the next topic | 引出；转到
++ This brings me to the question of cost. | 这就引出了成本问题。
++ Which brings us to today's main topic. | 这就引出了今天的主题。
+- I'll come back to this later, but for now, let's move on. | 这个我稍后再谈，现在我们继续。
+* for now | phrase | for the present time | 暂时；目前
++ That's all for now. | 暂时就这些。
++ Let's leave it there for now. | 我们暂时先到这里。
+- To sum up what we've covered so far… | 总结一下到目前为止讲到的内容……
+* sum up | phrasal verb | to give a short summary | 总结；概括
++ To sum up, it was a great year. | 总之，这是很棒的一年。
++ Can you sum up the report in one sentence? | 你能用一句话概括这份报告吗？
+
+# Describing data and trends | 描述数据与趋势
+> Use precise verbs and adverbs to describe how numbers change. | 用准确的动词和副词描述数字的变化。
+- Sales rose sharply in the first quarter, peaking in March. | 第一季度销售额急剧上升，三月达到峰值。
+* peak | verb | to reach the highest point | 达到顶峰
++ Traffic peaks at around 8am. | 交通在早上八点左右达到高峰。
++ His career peaked in his forties. | 他的事业在四十多岁时达到巅峰。
+- Profits have remained broadly stable over the past two years. | 过去两年利润总体保持稳定。
+* broadly | adverb | in general, without considering details | 大体上；总体上
++ I broadly agree with the plan. | 我大体上同意这个计划。
++ The results were broadly positive. | 结果总体是积极的。
+- There's been a gradual decline in footfall since the summer. | 自夏天以来，客流量逐渐下降。
+* footfall | noun (UK) | the number of people visiting a shop or area | 客流量
++ Footfall on the high street is falling. | 商业街的客流量在下降。
++ The sale boosted footfall by 20%. | 促销使客流量增加了20%。
+- Costs fluctuated considerably, mainly due to energy prices. | 成本波动很大，主要是由于能源价格。
+* fluctuate | verb | to change frequently in level or amount | 波动；起伏
++ The exchange rate fluctuates daily. | 汇率每天都在波动。
++ Her mood fluctuates a lot. | 她的情绪起伏很大。
+- Online orders now account for almost half of total revenue. | 网上订单现在几乎占总收入的一半。
+* account for | phrasal verb | to form a particular amount of something | 占（比例）；解释
++ Young people account for 30% of users. | 年轻人占用户的30%。
++ How do you account for the drop? | 你如何解释这一下降？
+
+# Explaining a chart | 讲解图表
+> Tell people what the chart shows before you explain what it means. | 先告诉大家图表展示了什么，再解释其含义。
+- This bar chart shows monthly revenue broken down by region. | 这个柱状图显示了按地区细分的月度收入。
+* break down | phrasal verb | to separate information into parts | 细分；分解
++ Can you break the costs down for me? | 你能把成本给我细分一下吗？
++ The data is broken down by age. | 数据按年龄细分。
+- The vertical axis represents sales in thousands of pounds. | 纵轴代表以千英镑为单位的销售额。
+* represent | verb | to stand for or be a symbol of something | 代表；表示
++ Each dot represents one customer. | 每个点代表一个客户。
++ She represents the company at events. | 她代表公司出席活动。
+- As you can see, the North West significantly outperforms the other regions. | 正如大家所见，西北地区的表现明显优于其他地区。
+* outperform | verb | to do better than others | 表现优于；跑赢
++ The fund outperformed the market. | 该基金跑赢了大盘。
++ Our team outperformed expectations. | 我们团队的表现超出预期。
+- What's interesting here is the dip in July. | 这里有意思的是七月的下滑。
+* dip | noun | a small, temporary decrease | 小幅下降
++ There was a slight dip in sales. | 销售略有下滑。
++ We saw a dip in temperatures overnight. | 夜间气温略有下降。
+- The dotted line indicates our target for the year. | 虚线表示我们的年度目标。
+* indicate | verb | to show or point to something | 表明；指示
++ The results indicate a strong demand. | 结果表明需求强劲。
++ The red light indicates an error. | 红灯表示出错。
+
+# Handling questions from the audience | 应对观众提问
+> Welcome questions, repeat them for everyone, and keep answers focused. | 欢迎提问，为大家复述问题，回答要聚焦。
+- That's a great question — thanks for asking. | 好问题——谢谢您的提问。
+* great question | phrase | a polite way to welcome a question | 好问题
++ That's a great question; let me think. | 好问题，让我想一想。
++ Great question — I was hoping someone would ask. | 好问题——我正希望有人问。
+- Just to relay that to everyone online, the question was about delivery times. | 为线上的朋友转述一下，刚才的问题是关于交货时间的。
+* relay | verb | to pass a message from one person to another | 转达；传达
++ I'll relay your concerns to the director. | 我会把你的顾虑转达给董事。
++ The news was relayed to staff by email. | 消息通过邮件传达给了员工。
+- If I understand you correctly, you're asking whether this applies to all clients? | 如果我理解得没错，您是在问这是否适用于所有客户？
+* apply to | phrasal verb | to be relevant to or affect someone | 适用于
++ The rules apply to all staff. | 规定适用于全体员工。
++ This discount doesn't apply to sale items. | 折扣不适用于特价商品。
+- I'll take one more question before we finish. | 结束前我再回答一个问题。
+* take a question | phrase | to accept and answer a question | 回答一个问题
++ We have time to take a few questions. | 我们有时间回答几个问题。
++ The minister refused to take questions. | 部长拒绝回答问题。
+- Does that go some way to answering your question? | 这是否在一定程度上回答了您的问题？
+* go some way to | idiom | to partly achieve something | 在一定程度上有助于
++ The pay rise goes some way to fixing the problem. | 加薪在一定程度上缓解了问题。
++ This should go some way to reassuring customers. | 这应该能在一定程度上让客户放心。
+
+# A question you can't answer | 遇到答不上的问题
+> It's fine not to know. Be honest and promise to follow up. | 不知道没关系。诚实回答并承诺会后跟进。
+- I don't have that figure to hand, but I can find out and get back to you. | 我手头没有那个数据，但我可以查一下再答复您。
+* to hand | phrase (UK) | available and easy to reach | 在手边；现成的
++ I don't have the details to hand. | 我手头没有详细信息。
++ Keep a pen to hand during the call. | 通话时手边放支笔。
+- That's slightly outside my area of expertise. | 这稍微超出了我的专业领域。
+* expertise | noun | expert skill or knowledge | 专业知识；专长
++ We need someone with legal expertise. | 我们需要有法律专业知识的人。
++ Her expertise is in data science. | 她的专长是数据科学。
+- Perhaps Jane could shed some light on that? | 也许简能就此解释一下？
+* shed light on | idiom | to help explain something | 阐明；解释
++ The report sheds light on the causes. | 报告阐明了原因。
++ Can anyone shed light on this? | 有谁能解释一下吗？
+- I'd rather not speculate, as I don't want to give you the wrong information. | 我不想妄加猜测，以免给您错误的信息。
+* speculate | verb | to guess without having all the facts | 推测；猜测
++ It's too early to speculate on the cause. | 现在推测原因还为时过早。
++ The press speculated about his resignation. | 媒体对他的辞职进行了猜测。
+- Let me take that away and come back to you by the end of the week. | 这个我会后研究，周末前答复您。
+* take something away | phrase | to consider something after a meeting | 会后研究；带回去考虑
++ I'll take your comments away and think about them. | 我会把你的意见带回去考虑。
++ What's the key thing you'll take away from today? | 你今天最大的收获是什么？
+
+# Concluding a presentation | 结束演示
+> Summarise the key message, give a call to action and thank the audience. | 总结核心信息，提出行动号召，感谢听众。
+- So, to wrap up, the key takeaway is that customers want speed above all. | 最后总结一下，核心要点是客户最看重速度。
+* takeaway | noun | a key point or lesson to remember | 要点；收获
++ What were your main takeaways from the conference? | 你从会议中获得的主要收获是什么？
++ The key takeaway is to start early. | 关键要点是尽早开始。
+- I'd encourage you all to try the new tool and share your feedback. | 我鼓励大家试用新工具并分享反馈。
+* encourage | verb | to give someone support or confidence to do something | 鼓励
++ We encourage staff to cycle to work. | 我们鼓励员工骑车上班。
++ Her teacher encouraged her to apply. | 她的老师鼓励她申请。
+- I'll leave you with one final thought. | 最后给大家留一个思考。
+* leave someone with | phrase | to give a final idea for someone to remember | 留给某人（想法）
++ Let me leave you with this quote. | 我用这句名言作结。
++ The film leaves you with a lot to think about. | 这部电影让人回味无穷。
+- Thank you for your attention. I'm happy to take any questions. | 感谢大家的聆听。欢迎提问。
+* attention | noun | the act of listening, looking or thinking carefully | 注意；关注
++ Can I have your attention, please? | 请大家注意一下。
++ The issue needs urgent attention. | 这个问题需要紧急处理。
+- The slides will be circulated after the session. | 会后将分发幻灯片。
+* circulate | verb | to send something to a group of people | 分发；传阅
++ Please circulate the agenda by Monday. | 请在周一前分发议程。
++ The memo was circulated to all staff. | 备忘录已发给全体员工。
+
+# Pitching an idea to senior management | 向高层提案
+> Senior leaders want the problem, the solution, the cost and the benefit — quickly. | 高层领导想迅速了解问题、方案、成本和收益。
+- I'll keep this brief, as I know your time is precious. | 我会简短些，因为我知道您的时间很宝贵。
+* precious | adjective | valuable and not to be wasted | 宝贵的
++ Time is precious. | 时间宝贵。
++ These photos are precious to me. | 这些照片对我来说很珍贵。
+- In a nutshell, we're losing customers at the checkout stage. | 简单来说，我们在结账环节流失了客户。
+* in a nutshell | idiom | in a few words | 简而言之
++ In a nutshell, we need more money. | 简而言之，我们需要更多资金。
++ That's the plan in a nutshell. | 简单说，这就是计划。
+- Our proposal is to simplify the process to just two steps. | 我们的提案是将流程简化为两步。
+* proposal | noun | a formal suggestion or plan | 提案；建议
++ The board approved the proposal. | 董事会批准了这项提案。
++ We submitted a proposal for funding. | 我们提交了资金申请提案。
+- The investment required is modest compared with the potential gains. | 与潜在收益相比，所需投资不大。
+* modest | adjective | not large in size or amount | 适度的；不大的
++ We expect modest growth this year. | 我们预计今年增长平稳。
++ The flat is modest but comfortable. | 公寓不大但舒适。
+- I'm seeking your approval to run a three-month trial. | 我希望获得您的批准，进行为期三个月的试验。
+* seek | verb (formal) | to try to get something | 寻求；争取
++ We are seeking volunteers. | 我们正在招募志愿者。
++ You should seek legal advice. | 你应该寻求法律意见。
+
+# Writing an executive summary | 撰写执行摘要
+> An executive summary gives busy readers the main points on one page. | 执行摘要在一页之内为忙碌的读者提供要点。
+- This report examines the feasibility of opening a second office in Bristol. | 本报告探讨在布里斯托尔开设第二个办公室的可行性。
+* feasibility | noun | how possible or practical something is | 可行性
++ We carried out a feasibility study. | 我们进行了可行性研究。
++ They questioned the feasibility of the plan. | 他们质疑该计划的可行性。
+- The key findings are summarised below. | 主要发现概括如下。
+* summarise | verb (UK spelling) | to give the main points of something | 总结；概括
++ Could you summarise the article? | 你能概括一下这篇文章吗？
++ The results are summarised in Table 2. | 结果汇总于表2。
+- On balance, the benefits outweigh the risks. | 总体而言，利大于弊。
+* outweigh | verb | to be greater or more important than something | 超过；比…更重要
++ The advantages far outweigh the disadvantages. | 好处远远大于坏处。
++ The benefits outweigh the costs. | 收益超过成本。
+- We therefore recommend proceeding to the next stage. | 因此，我们建议进入下一阶段。
+* recommend | verb | to suggest that something is good or should be done | 建议；推荐
++ I'd recommend booking early. | 我建议提前预订。
++ Can you recommend a good accountant? | 你能推荐一位好会计吗？
+- Further details are set out in the appendix. | 更多细节详见附录。
+* set out | phrasal verb | to present information in an organised way | 阐述；列出
++ The rules are set out in the handbook. | 规则在手册中有详细说明。
++ She set out her reasons clearly. | 她清楚地阐述了理由。
+
+# Presenting quarterly results | 汇报季度业绩
+> Highlight headline numbers, explain the drivers and look ahead. | 突出关键数字，解释驱动因素，并展望未来。
+- I'm pleased to report that revenue grew by 8% year on year. | 我很高兴地报告，收入同比增长8%。
+* year on year | phrase (UK) | compared with the same period last year | 同比
++ Profits are up 5% year on year. | 利润同比增长5%。
++ Year-on-year growth has slowed. | 同比增长放缓了。
+- The main driver was strong demand in our subscription business. | 主要驱动因素是订阅业务需求强劲。
+* driver | noun | a factor that causes something to happen | 驱动因素
++ Price is the main driver of customer choice. | 价格是顾客选择的主要驱动因素。
++ What are the key drivers of growth? | 增长的关键驱动因素是什么？
+- Margins came under pressure due to rising costs. | 由于成本上升，利润率承受压力。
+* margin | noun | the difference between cost and selling price | 利润率；差额
++ Our margins are very thin. | 我们的利润率很低。
++ They won by a narrow margin. | 他们以微弱优势获胜。
+- We remain on course to hit our full-year target. | 我们仍有望实现全年目标。
+* on course | phrase | likely to achieve something | 有望；正朝着…前进
++ We're on course for a record year. | 我们有望迎来创纪录的一年。
++ The plane is back on course. | 飞机已回到正确航线。
+- Looking ahead, we expect the market to remain challenging. | 展望未来，我们预计市场仍将充满挑战。
+* challenging | adjective | difficult in a way that tests your ability | 有挑战性的；困难的
++ It's been a challenging year for retail. | 对零售业来说这是充满挑战的一年。
++ I enjoy challenging work. | 我喜欢有挑战性的工作。

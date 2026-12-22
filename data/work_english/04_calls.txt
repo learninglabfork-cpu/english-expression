@@ -1,0 +1,230 @@
+## Calls & video meetings | 电话与视频会议
+# Starting a video call | 开始视频会议
+> Teams and Zoom calls are part of daily UK work. Start with a quick check that everyone can hear. | Teams 和 Zoom 会议是英国日常工作的一部分。开头先确认大家都能听清。
+- Hi all, can everyone hear me OK? Give me a thumbs up if so. | 大家好，都能听清我说话吗？能的话请点个赞。
+* thumbs up | noun | a sign of approval or agreement | 竖大拇指；表示认可
++ The boss gave the plan a thumbs up. | 老板认可了这个计划。
++ Just send a thumbs up when you've read it. | 看完后回个赞就行。
+- We'll give it another minute or two for people to join. | 我们再等一两分钟让大家加入。
+* give it a minute | phrase | to wait a short time | 稍等片刻
++ Give it a minute — the page is loading. | 稍等一下——页面正在加载。
++ Let's give it five minutes before we start. | 我们等五分钟再开始。
+- I can see a few people are still in the waiting room — I'll let them in now. | 我看到还有几个人在等候室——我现在让他们进来。
+* let someone in | phrasal verb | to allow someone to enter | 让某人进来
++ Could you let the delivery driver in? | 你能给送货司机开门吗？
++ The host let us in a few minutes late. | 主持人晚了几分钟才让我们进入。
+- Before we begin, a quick reminder that this session is being recorded. | 开始之前提醒一下，本次会议正在录制。
+* session | noun | a period of time used for a particular activity | 一场（会议、培训等）
++ The training session lasts two hours. | 培训课程持续两小时。
++ There'll be a Q&A session at the end. | 最后会有问答环节。
+- Let's do a quick round of introductions, as we've got a couple of new faces. | 我们有几位新面孔，大家快速轮流自我介绍一下。
+* a round of | phrase | one each in turn for every person in a group | 一轮
++ Let's have a round of applause for the speakers. | 让我们为演讲者鼓掌。
++ We did a round of interviews last week. | 我们上周进行了一轮面试。
+
+# Dealing with technical problems | 处理技术问题
+> Tech issues are normal. Name the problem calmly and suggest a fix. | 技术问题很常见。冷静说明问题，并提出解决办法。
+- Sorry, you're breaking up a bit — could you say that again? | 抱歉，你那边声音断断续续的——能再说一遍吗？
+* break up | phrasal verb | (of sound on a call) to become unclear and interrupted | （信号）断断续续
++ The line keeps breaking up. | 信号一直断断续续的。
++ You're breaking up; I'll call you back. | 你那边声音不清楚，我给你回拨。
+- I think you're on mute. | 我想你开着静音。
+* on mute | phrase | with your microphone switched off | 处于静音状态
++ Please stay on mute unless you're speaking. | 不发言时请保持静音。
++ I spoke for a whole minute on mute! | 我开着静音讲了整整一分钟！
+- My connection's a bit unstable, so I'll turn my camera off to save bandwidth. | 我的网络有点不稳定，所以我关掉摄像头以节省带宽。
+* bandwidth | noun | the amount of data an internet connection can carry; informally, capacity to do work | 带宽；（口语）精力、余力
++ Video calls use a lot of bandwidth. | 视频通话很占带宽。
++ I don't have the bandwidth for another project. | 我没有精力再做一个项目了。
+- You've frozen — I'll drop off and rejoin. | 你的画面卡住了——我退出再重新加入。
+* drop off | phrasal verb | to leave a call; to disconnect | 掉线；退出
++ Sorry, I dropped off the call for a minute. | 抱歉，我刚掉线了一会儿。
++ I need to drop off at half past. | 我半点要退出会议。
+- If the link doesn't work, I'll send you a dial-in number instead. | 如果链接无效，我会发给你一个电话拨入号码。
+* dial-in | noun / adjective | a phone number used to join a call | 电话拨入（号码）
++ The dial-in details are in the invitation. | 拨入信息在邀请里。
++ Use the dial-in if your Wi-Fi is weak. | 如果你的无线网弱，就用电话拨入。
+
+# Answering the phone professionally | 专业地接听电话
+> Give your name and company, and offer help. | 报上姓名和公司名，并主动提供帮助。
+- Good morning, Hartley Associates, Emily speaking. How can I help? | 早上好，哈特利咨询公司，我是艾米丽。有什么可以帮您？
+* speaking | phrase | used on the phone to say who you are | （电话中）我就是；我是
++ "Can I speak to Ian?" "Speaking." | “我能找伊恩吗？”“我就是。”
++ Customer services, Raj speaking. | 客服部，我是拉吉。
+- May I ask who's calling, please? | 请问您是哪位？
+* who's calling | phrase | a polite way to ask a caller's name | 请问您是哪位
++ Can I ask who's calling? | 请问哪位？
++ Could you tell me who's calling, please? | 能告诉我您是谁吗？
+- Bear with me one moment while I bring up your account. | 请稍等，我调出您的账户信息。
+* bear with me | phrase | please be patient for a short time | 请稍等；请耐心一点
++ Bear with me while I check. | 请稍等，我查一下。
++ Thanks for bearing with us during the move. | 感谢您在搬迁期间的耐心。
+- I'll just put you on hold for a moment. | 我先让您稍等一下。
+* put someone on hold | phrase | to make a caller wait on the line | 让对方在线等候
++ I was put on hold for twenty minutes. | 我被挂在线上等了二十分钟。
++ Sorry to keep you on hold. | 抱歉让您久等了。
+- I'll transfer you to the accounts department. | 我给您转到财务部。
+* transfer | verb | to move a call to another person | 转接（电话）
++ Please hold while I transfer your call. | 请稍候，我为您转接。
++ I've been transferred three times already! | 我已经被转接三次了！
+
+# Taking a message | 记录留言
+> When the person isn't available, take a clear message with name, number and reason. | 对方不在时，记录清楚留言人姓名、电话和事由。
+- I'm afraid she's in a meeting at the moment. Can I take a message? | 恐怕她现在在开会。需要我帮您留言吗？
+* take a message | phrase | to write down information for someone who is not there | 记下留言
++ Could you take a message for Mr Jones? | 你能帮琼斯先生记个留言吗？
++ I took a message from the bank. | 我记下了银行的留言。
+- Could you spell your surname for me, please? | 请问您的姓怎么拼？
+* surname | noun (UK) | family name | 姓
++ Please write your surname in capitals. | 请用大写字母写姓。
++ She kept her surname after marriage. | 她婚后保留了自己的姓。
+- And what's the best number to reach you on? | 打哪个号码最容易联系到您？
+* reach | verb | to contact someone by phone or email | 联系上
++ I couldn't reach him all day. | 我一整天都联系不上他。
++ You can reach me on my mobile. | 你可以打我手机找我。
+- Let me just read that back to you to make sure I've got it right. | 我复述一遍，确保没记错。
+* read back | phrasal verb | to repeat information aloud to check it | 复述；回读确认
++ Can you read back the order number? | 你能复述一下订单号吗？
++ The operator read the address back to me. | 接线员把地址复述给我听。
+- I'll make sure she gets the message as soon as she's free. | 她一有空我就确保她收到留言。
+* make sure | phrase | to check or ensure that something happens | 确保
++ Make sure you lock the door. | 务必锁门。
++ I'll make sure the report is ready. | 我会确保报告准备好。
+
+# Asking someone to repeat or slow down | 请对方重复或放慢语速
+> Accents across the UK vary widely. It's perfectly fine to ask people to repeat themselves. | 英国各地口音差别很大。请别人重复完全没问题。
+- Sorry, I didn't quite catch that. Could you repeat it? | 抱歉，我没听清。您能再说一遍吗？
+* catch | verb | to hear or understand something | 听清；听懂
++ I didn't catch your name. | 我没听清您的名字。
++ Did you catch what he said? | 你听清他说什么了吗？
+- Would you mind speaking a little more slowly? The line isn't great. | 您介意说慢一点吗？信号不太好。
+* line | noun | a telephone connection | （电话）线路
++ The line went dead. | 电话断了。
++ It's a bad line — I'll call you back. | 线路不好——我回拨给你。
+- Could you spell that out for me? | 您能拼一下吗？
+* spell out | phrasal verb | to say the letters of a word; to explain something clearly | 拼出；详细说明
++ Could you spell out the email address? | 能拼一下邮箱地址吗？
++ The contract spells out our responsibilities. | 合同明确列出了我们的责任。
+- Just to check I've understood correctly — you need the files by Monday? | 确认一下我理解得对不对——您周一前需要这些文件？
+* correctly | adverb | in a way that is right or accurate | 正确地
++ Make sure the form is filled in correctly. | 确保表格填写正确。
++ If I remember correctly, it starts at nine. | 如果我没记错，九点开始。
+- I'm sorry, I'm not familiar with that term. What does it mean? | 抱歉，我不熟悉这个术语。是什么意思？
+* familiar with | phrase | knowing something well | 熟悉
++ Are you familiar with Excel macros? | 你熟悉 Excel 宏吗？
++ I'm not familiar with this area of London. | 我不熟悉伦敦这一带。
+
+# Leaving a voicemail | 留语音信息
+> Keep it under 30 seconds: who you are, why you called, and how to reach you. | 控制在30秒内：你是谁，为什么打电话，以及如何联系你。
+- Hi Mark, it's Sophie from Brightwave. I'm calling about the invoice you sent last week. | 嗨，马克，我是 Brightwave 的索菲。我打电话是关于你上周发来的发票。
+* invoice | noun | a document asking for payment | 发票；账单
++ Please pay the invoice within 30 days. | 请在30天内支付账单。
++ I'll send you an invoice for the work. | 我会把这项工作的账单发给你。
+- There seems to be a discrepancy in the total, so I wanted to check with you. | 总额似乎有出入，所以想跟你核对一下。
+* discrepancy | noun | a difference between things that should be the same | 差异；不一致
++ There's a discrepancy between the two reports. | 两份报告之间存在差异。
++ The auditors found several discrepancies. | 审计人员发现了几处不符。
+- Could you give me a call back when you get a chance? | 你方便的时候能给我回个电话吗？
+* call back | phrasal verb | to return a phone call | 回电话
++ I'll call you back in five minutes. | 我五分钟后给你回电话。
++ She never called back. | 她一直没回电话。
+- I'm on 07700 900123, or I'm around in the office until five. | 我的号码是 07700 900123，或者五点前我都在办公室。
+* be around | phrase | to be present or available | 在；有空
++ Will you be around this afternoon? | 你今天下午在吗？
++ I'm not around next week. | 我下周不在。
+- No worries if not — I'll drop you an email as well. | 不方便也没关系——我也会给你发封邮件。
+* no worries | phrase (informal) | it's not a problem | 没关系；不用担心
++ "Sorry I'm late." "No worries." | “抱歉我迟到了。”“没关系。”
++ No worries, I'll sort it out. | 别担心，我来处理。
+
+# Hybrid meeting etiquette | 混合会议礼仪
+> In hybrid meetings some people are in the room and some are remote. Include everyone. | 混合会议中有人在会议室，有人远程参会。要照顾到每个人。
+- Let's make sure we bring in the people who are dialling in remotely. | 我们要确保远程参会的人也能参与进来。
+* bring in | phrasal verb | to include someone in a discussion | 让…参与进来
++ Let me bring in Helen, who's joining from Glasgow. | 我请从格拉斯哥参会的海伦说两句。
++ We brought in an expert to advise us. | 我们请了一位专家来给建议。
+- Could those in the room try to project their voices for the people online? | 会议室里的同事能否大声一点，让线上的人听清？
+* project | verb | to speak loudly and clearly so you can be heard far away | 放大（声音）；使声音传远
++ Actors learn to project their voices. | 演员要学会让声音传得远。
++ Please project — the back row can't hear. | 请大声点——后排听不见。
+- Feel free to use the chat function if you'd rather not unmute. | 如果不想取消静音，可以用聊天功能。
+* would rather | phrase | to prefer | 宁愿；更愿意
++ I'd rather work from home today. | 我今天更想在家办公。
++ Would you rather meet on Monday? | 你更想周一见面吗？
+- I can see a hand up from Kwame online — go ahead. | 我看到线上的夸梅举手了——请讲。
+* go ahead | phrasal verb | used to invite someone to speak or begin | 请讲；请开始
++ Go ahead, I'm listening. | 请讲，我在听。
++ We got the go-ahead from the board. | 我们得到了董事会的批准。
+- To keep things fair, let's alternate between the room and online. | 为公平起见，我们在会议室和线上之间轮流发言。
+* alternate | verb | to take turns; to change between two things | 交替；轮流
++ We alternate between office and home working. | 我们轮流在办公室和家里办公。
++ The chair alternates every year. | 主席每年轮换。
+
+# Sharing your screen and walking through a document | 共享屏幕讲解文档
+> Guide people through what they're seeing on screen. | 引导大家看清屏幕上的内容。
+- I'll share my screen — can everyone see the spreadsheet? | 我共享一下屏幕——大家能看到这个表格吗？
+* spreadsheet | noun | a document of rows and columns for numbers | 电子表格
++ I've put the figures in a spreadsheet. | 我已把数据放进表格。
++ She's a spreadsheet wizard. | 她是表格高手。
+- If you look at column D, you'll see the forecast for next quarter. | 看 D 列，你们就能看到下季度的预测。
+* forecast | noun | a prediction of what will happen | 预测
++ The sales forecast looks positive. | 销售预测看起来乐观。
++ The weather forecast says rain. | 天气预报说有雨。
+- Let me zoom in so it's easier to read. | 我放大一下，方便大家看。
+* zoom in | phrasal verb | to make an image on screen larger | 放大
++ Zoom in on the chart, please. | 请把图表放大。
++ The camera zoomed in on her face. | 镜头推近了她的脸。
+- I'll scroll down to the summary at the bottom. | 我往下滚动到底部的总结。
+* scroll | verb | to move text up or down on a screen | 滚动（屏幕）
++ Scroll down to see more results. | 往下滚动查看更多结果。
++ I spent an hour scrolling through emails. | 我花了一个小时翻邮件。
+- Shout if you'd like me to go back to anything. | 如果想让我回到前面某部分，尽管说。
+* shout | verb (UK, informal) | to tell someone or let them know | 吱一声；告诉我
++ Shout if you need a hand. | 需要帮忙就吱一声。
++ Give me a shout when you're ready. | 你准备好了叫我一声。
+
+# Ending a call | 结束通话
+> End calls politely and confirm what happens next. | 礼貌地结束通话，并确认下一步。
+- I'm going to have to jump off, as I've got another call at three. | 我得先下线了，三点还有一个电话会。
+* jump off | phrasal verb (informal) | to leave a call | （从会议中）退出
++ Sorry, I need to jump off early. | 抱歉，我得提前退出。
++ Feel free to jump off if you're not needed. | 如果不需要你，可以先退出。
+- Thanks for your time today — it's been really insightful. | 谢谢您今天抽出时间——收获良多。
+* insightful | adjective | showing a deep understanding | 富有洞见的
++ She wrote an insightful report. | 她写了一份富有洞见的报告。
++ Thanks for your insightful comments. | 感谢您深刻的评论。
+- I'll pop a summary in the chat after the call. | 通话结束后我会在聊天里发个总结。
+* pop | verb (UK, informal) | to put something somewhere quickly | 放；（随手）发
++ I'll pop the document in your inbox. | 我把文件发你邮箱。
++ Pop your coat on the chair. | 把外套搭椅子上吧。
+- Lovely to chat — take care. | 聊得很开心——保重。
+* take care | phrase | a friendly way to say goodbye | 保重
++ Take care, and see you next week. | 保重，下周见。
++ Take care on the roads. | 路上小心。
+- Let's touch base again next Thursday to see how things are going. | 我们下周四再碰一下，看看进展如何。
+* touch base | idiom | to make contact briefly to share news | 碰个头；联系一下
++ I'll touch base with you after the meeting. | 会后我再跟你联系。
++ We touch base every Monday morning. | 我们每周一上午碰一次。
+
+# Managing a group call with many people | 主持多人电话会议
+> On a large call, manage turn-taking so people don't talk over each other. | 在大型电话会议中，安排发言顺序，避免大家抢话。
+- Let's go round the virtual table, starting with the London office. | 我们在线上依次发言，从伦敦办公室开始。
+* virtual | adjective | happening online rather than in person | 虚拟的；线上的
++ We hold virtual meetings every week. | 我们每周开线上会议。
++ The conference will be entirely virtual. | 这次会议将全部在线上举行。
+- I think we're talking over each other — Raj, you go first. | 我们好像在抢话——拉吉，你先说。
+* talk over | phrasal verb | to speak at the same time as someone | 抢话；打断
++ Please don't talk over the speaker. | 请不要打断发言人。
++ We talked over the plan at lunch. | 我们午饭时讨论了计划。
+- Could everyone state their name before speaking, for the benefit of the minutes? | 为方便记录纪要，请大家发言前先报姓名，好吗？
+* for the benefit of | phrase | in order to help someone | 为了…的方便/利益
++ I'll repeat that for the benefit of latecomers. | 为了迟到的人，我再重复一遍。
++ The fund was set up for the benefit of local families. | 设立该基金是为了帮助当地家庭。
+- We've only got ten minutes left, so let's prioritise the key decisions. | 我们只剩十分钟了，先处理关键决定吧。
+* prioritise | verb | to decide which things are most important and deal with them first | 优先处理
++ You need to prioritise your workload. | 你需要合理安排工作的优先顺序。
++ The government prioritised healthcare spending. | 政府优先考虑医疗支出。
+- I'll follow up individually with anyone we didn't get to. | 没轮到发言的人，我会会后单独跟进。
+* individually | adverb | separately, one at a time | 单独地；逐个地
++ Each case is assessed individually. | 每个案例都单独评估。
++ I'll speak to them individually. | 我会分别和他们谈。
