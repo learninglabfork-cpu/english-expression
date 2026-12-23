@@ -158,6 +158,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 20px 48px;font-size:13px;color:v
 <nav class="top" aria-label="Site"><div class="in">
   <a href="../index.html">TED 中英对照</a>
   <a href="index.html" aria-current="page">Work English · 职场英语</a>
+  <a href="../news/index.html">Hot Topics · 时事热点</a>
 </div></nav>
 <header><div class="hero">
   <h1>Professional English for UK work<span>英国职场英语 · 100 个场景</span></h1>

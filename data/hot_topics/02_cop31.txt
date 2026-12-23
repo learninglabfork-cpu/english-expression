@@ -1,0 +1,35 @@
+## COP31 in Antalya ends without its headline deal | 安塔利亚 COP31 气候大会未能达成核心协议
+@ Nov 2026 | Climate & environment | 气候与环境
+> The UN climate summit in Antalya, Türkiye (9–22 November 2026), co-hosted with Australia, ran almost 50 hours over time — the longest COP so far — but the overall "Antalya Pact" cover decision was not adopted. | 联合国气候大会在土耳其安塔利亚举行（2026 年 11 月 9 日至 22 日），由土耳其与澳大利亚共同主办。会议超时近 50 小时，成为历届最长的 COP，但总体性的“安塔利亚协定”决定未获通过。
+= The cover decision fell after the European Union and five other countries objected; disputes over phasing out fossil fuels and climate finance blocked consensus. | 由于欧盟和另外五个国家反对，总体决定未能通过；在逐步淘汰化石燃料和气候资金问题上的分歧阻碍了共识。 | Down To Earth | https://www.downtoearth.org.in/amp/story/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen
+= Negotiators did agree decisions on a just transition and adaptation, plus procedural steps on finance and carbon markets, and a push to speed up electrification. | 谈判方仍就公正转型和适应达成决定，在资金和碳市场方面取得程序性进展，并推动加快电气化。 | UNFCCC | https://unfccc.int/ar/node/665908
+= Drafts on the Mitigation Work Programme, response measures and guidance to the Global Environment Facility were rejected. | 关于减缓工作方案、应对措施以及对全球环境基金指导意见的草案均被否决。 | Earth Negotiations Bulletin (IISD) | https://enb.iisd.org/antalya-un-climate-change-conference-cop31-22Nov2026
+? The UN climate body | 联合国气候机构
+. The UNFCCC describes "progress that advances implementation of the Paris Agreement", pointing to the just-transition and adaptation decisions as real steps. | 《联合国气候变化框架公约》秘书处称会议取得了“推进《巴黎协定》落实的进展”，并将公正转型和适应方面的决定视为实际进步。 | UNFCCC | https://unfccc.int/ar/node/665908
+? The EU and civil society | 欧盟与民间社会
+. Without clear language on moving away from fossil fuels, they argue, the summit fell short of the science; IISD called for the process to "rebuild trust". | 他们认为，没有关于摆脱化石燃料的明确措辞，大会的成果达不到科学的要求；国际可持续发展研究院呼吁这一进程“重建信任”。 | IISD statement | https://www.iisd.org/articles/statement/cop31-ends-without-antalya-pact-time-rebuild-trust
+? Geopolitics analysts | 地缘政治分析人士
+. CIDOB sees the failure as a sign of the growing weight of geopolitics: when 190+ countries must agree unanimously, rivalry and national interest make bold texts harder. | 西班牙智库 CIDOB 认为，这一失败显示地缘政治的分量日益加重：当 190 多个国家必须一致同意时，竞争和国家利益让大胆的文本更难达成。 | CIDOB | https://www.cidob.org/publicaciones/cop31-failure-antalya-pact-and-increasing-weight-geopolitics-climate-diplomacy
+! A failed cover text is not the same as a failed energy transition. Investment in solar, batteries and electric vehicles is now driven largely by cost, not by COP wording. The sceptical reading is that the consensus model is reaching its limits; the hopeful reading is that action is moving to coalitions of willing countries, cities and companies. | 总体文本未通过，并不等于能源转型失败。如今对太阳能、电池和电动车的投资主要由成本驱动，而非 COP 的措辞。悲观的解读是：协商一致的模式已接近极限；乐观的解读是：行动正转向意愿国家、城市和企业组成的联盟。
+! Vulnerable countries have the most to lose: loss-and-damage finance did not get a distinct place in the text, and the next global stocktake stage closes at COP33 in 2028. | 最脆弱的国家损失最大：损失与损害资金未在文本中获得单独的位置，而下一阶段的全球盘点要到 2028 年 COP33 才结束。
+~ emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean | The investor's case that clean energy wins on returns, with or without a global deal. | 投资者的观点：无论有没有全球协议，清洁能源都能赢在回报上。
+~ tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more | Why falling costs have not yet turned into fast enough deployment. | 为什么成本下降尚未转化为足够快的部署。
+- The talks dragged on for two extra days before the hosts conceded there was no deal. | 谈判又拖了两天，东道主才承认无法达成协议。
+* drag on | phrasal verb | to continue for longer than expected or wanted | 拖延；拖拖拉拉地进行
++ The meeting dragged on until nine o'clock. | 会议一直拖到九点。
++ The legal case could drag on for years. | 这起诉讼可能拖上好几年。
+- Several delegations said the final text fell short of what the science requires. | 多个代表团表示，最终文本达不到科学的要求。
+* fall short of | phrase | to fail to reach a standard or expectation | 未达到；不及
++ Sales fell short of our targets this quarter. | 本季度销售额未达到目标。
++ The report falls short of expectations. | 这份报告未达预期。
+- The summit exposed deep divisions over climate finance. | 这次峰会暴露出在气候资金问题上的深刻分歧。
+* division | noun | a disagreement between people or groups | 分歧；不和
++ There are divisions within the party over tax. | 党内在税收问题上存在分歧。
++ The vote revealed a clear division between cities and rural areas. | 投票显示出城乡之间明显的分歧。
+- Critics described the outcome as largely procedural rather than substantive. | 批评者称这一结果大多是程序性的，而非实质性的。
+* substantive | adjective | dealing with real, important matters | 实质性的；重要的
++ We need substantive talks, not photo opportunities. | 我们需要实质性谈判，而不是作秀。
++ No substantive changes were made to the plan. | 计划没有做出实质性修改。
+Q Should big climate decisions still need every country to agree? What are the alternatives? | 重大气候决定是否仍需所有国家一致同意？有什么替代方案？
+Q Does a failed summit matter if clean energy is already the cheapest option? | 如果清洁能源已经是最便宜的选择，峰会失败还重要吗？
+Q How should rich and poor countries share the cost of climate change? | 富国和穷国应如何分担气候变化的成本？

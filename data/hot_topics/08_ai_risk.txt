@@ -1,0 +1,34 @@
+## Steering wheel or brakes? The AI-regulation debate | 方向盘还是刹车？AI 监管之争
+@ Apr–Oct 2026 | AI & technology | AI 与科技
+> Two of the three "godfathers of AI" now stand on opposite sides. Geoffrey Hinton warns that governments may have only a year to impose safety rules; Yann LeCun says extinction fears are overblown and new regulation is not needed. | 三位“AI 教父”中的两位如今站在了对立面。杰弗里·辛顿警告，各国政府可能只剩一年时间来出台安全规则；杨立昆则认为对人类灭绝的担忧被夸大了，不需要新的监管。
+= In Geneva in April 2026, Hinton compared unregulated AI to "speeding with no steering wheel" and said regulation should steer AI, not stop it. | 2026 年 4 月在日内瓦，辛顿把不受监管的 AI 比作“没有方向盘的超速行驶”，并表示监管应当为 AI 掌舵，而不是叫停它。 | The Star (Malaysia), AFP report | https://www.thestar.com.my/tech/tech-news/2026/04/22/ai-godfather-hinton-unregulated-ai-like-speeding-with-no-steering-wheel
+= At a US Senate briefing in September 2026, Hinton said Congress might have only one year left to act, and compared AI oversight to drug regulation. | 2026 年 9 月在美国参议院的一次简报会上，辛顿表示国会可能只剩一年时间采取行动，并把 AI 监管比作药品监管。 | Fortune | https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/
+= LeCun said in October 2026 that he has "zero concerns" about human extinction and that AI does not require new regulation. | 杨立昆在 2026 年 10 月表示，他对人类灭绝“毫无担忧”，并认为 AI 不需要新的监管。 | Fortune | https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/
+? Safety-first researchers | 安全优先的研究者
+. Hinton estimates a 10–20% chance that AI could wipe out humanity and wants governments to force companies to run "lots of safety experiments". | 辛顿估计 AI 有 10%–20% 的可能消灭人类，并希望政府强制企业进行“大量安全实验”。 | Fortune; Web Summit summary | https://about.websummit.com/summary-service/geoffrey-hinton-godfather-of-ai
+? Sceptics of "doom" | “末日论”的怀疑者
+. LeCun calls doomsday warnings "the worst marketing campaign you can possibly imagine" and argues the real danger is making big decisions on exaggerated claims. | 杨立昆称末日警告是“你能想象到的最糟糕的营销活动”，并认为真正的危险是基于夸大的说法做出重大决策。 | Axios (May 2026) | https://www.axios.com/2026/05/04/ai-godfather-survival-guide-hype-doom
+? Open-source and competition advocates | 开源与竞争的倡导者
+. Proposals for leading labs to slow down together could concentrate power in a few companies and restrict open-source models — safety rules can also be market rules. | 让领先实验室共同放慢步伐的提议，可能把权力集中到少数公司手中并限制开源模型——安全规则也可能成为市场规则。 | Insurance Business, on reactions to the proposal | https://www.insurancebusinessmag.com/uk/news/breaking-news/godfather-of-ai-joins-calls-to-slow-artificial-intelligence-589568.aspx
+! The two sides agree more than headlines suggest: both want AI to benefit people, and both distrust hype. They differ on how likely the worst case is and on who should hold the steering wheel — governments, companies or open communities. A useful test for any rule is whether it reduces real risks without locking in today's market leaders. | 双方的共识比新闻标题所显示的要多：都希望 AI 造福人类，都不信任炒作。分歧在于最坏情况发生的可能性有多大，以及该由谁掌握方向盘——政府、企业还是开放社区。检验任何规则的一个有用标准是：它能否在降低真实风险的同时，不把今天的市场领先者固化下来。
+~ geoffrey_hinton_the_godfather_of_ai_on_the_risks_that_worry_him_most | Hinton explains the risks that worry him most. | 辛顿阐述他最担心的风险。
+~ vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai | A different angle: building decentralised, defensive technology rather than relying only on regulators. | 另一个视角：构建去中心化、防御性的技术，而不只依赖监管者。
+- Hinton argues that regulation should act as a steering wheel rather than a brake. | 辛顿认为，监管应当像方向盘而不是刹车。
+* rather than | phrase | instead of | 而不是
++ I'd rather walk than take the bus. | 我宁愿走路也不坐公交。
++ We should fix the cause rather than the symptoms. | 我们应该治本而不是治标。
+- LeCun dismisses fears of extinction as overblown. | 杨立昆认为对灭绝的担忧被夸大了，不予理会。
+* overblown | adjective | made to seem bigger or more serious than it really is | 夸大的；言过其实的
++ Fears of a recession may be overblown. | 对经济衰退的担忧可能被夸大了。
++ The media coverage was overblown. | 媒体的报道言过其实。
+- Critics say some safety proposals could entrench the biggest companies. | 批评者称，一些安全提议可能会巩固最大公司的地位。
+* entrench | verb | to establish something so firmly that it is hard to change | 使根深蒂固；巩固
++ The law entrenched the rights of tenants. | 这部法律巩固了租户的权利。
++ Old habits become entrenched over time. | 旧习惯会随着时间根深蒂固。
+- There is a fine line between sensible caution and scaremongering. | 合理的谨慎与危言耸听之间只有一线之隔。
+* scaremongering | noun | spreading stories that make people unnecessarily afraid | 危言耸听；散布恐慌
++ The minister accused the press of scaremongering. | 部长指责媒体危言耸听。
++ This isn't scaremongering — it's based on evidence. | 这不是危言耸听——是有证据的。
+Q Which view do you find more convincing, Hinton's or LeCun's? Why? | 你觉得辛顿和杨立昆谁的观点更有说服力？为什么？
+Q Should powerful AI be regulated like medicines, cars or something else? | 强大的 AI 应该像药品、汽车还是其他东西那样被监管？
+Q Can safety rules be designed so that they don't favour big companies? | 能否设计出不偏袒大公司的安全规则？

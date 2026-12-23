@@ -1,0 +1,34 @@
+## Two years after the dams fell: salmon return to the Klamath | 拆坝两年后：鲑鱼重返克拉马斯河
+@ 2026 | Climate & environment | 气候与环境
+> In 2024 four hydroelectric dams were removed from the Klamath River on the California–Oregon border — the largest dam removal in history. Salmon have come back faster than many scientists expected, but drought, heat and two remaining dams still threaten recovery. | 2024 年，位于加州与俄勒冈州交界处的克拉马斯河拆除了四座水电站大坝——这是史上规模最大的拆坝工程。鲑鱼回归的速度超出许多科学家的预期，但干旱、高温和仍存在的两座大坝依然威胁着生态恢复。
+= More than 20,000 Chinook salmon have migrated up the river since removal, many past the former dam sites into historic spawning grounds. | 拆坝以来，已有超过 2 万条奇努克鲑溯河而上，其中许多越过原坝址，进入历史产卵地。 | Inside Climate News (Aug 2026) | https://insideclimatenews.org/news/27082026/salmon-return-to-klamath-river-after-dam-removals/
+= In March 2026 the Klamath Tribes documented the first naturally hatched Chinook in the Upper Klamath basin in more than a century. | 2026 年 3 月，克拉马斯部落记录到一个多世纪以来上游流域首批自然孵化的奇努克鲑。 | KLCC (NPR member station) | https://www.klcc.org/environment/2026-03-25/chinook-salmon-are-hatching-in-upper-klamath-for-first-time-in-a-century
+= The 2025 fall-run return was about 51,400 adults, around 180% of the forecast, helping California reopen a cautious commercial salmon season in 2026. | 2025 年秋季洄游约 5.14 万条成鱼，约为预测值的 180%，帮助加州在 2026 年谨慎地重新开放商业捕捞季。 | California Ocean Protection Council | https://opc.ca.gov/2026/04/californias-salmon-season-returns/
+= State biologists report less of the parasite Ceratonova shasta and fewer harmful algal blooms than before removal. | 州政府生物学家报告称，与拆坝前相比，寄生虫 Ceratonova shasta 减少，有害藻华也更少。 | California Department of Fish and Wildlife | https://wildlife.ca.gov/News/Archive/salmon-everywhere-one-year-after-klamath-dam-removal
+? Tribes and conservationists | 原住民部落与环保人士
+. The river's revival shows that removing obsolete dams can restore fisheries, culture and food security for tribes such as the Yurok and Karuk — and the model can be repeated elsewhere. | 河流的复苏表明，拆除过时的大坝能为尤罗克族、卡鲁克族等部落恢复渔业、文化和食物保障——这一模式可以在其他地方复制。 | Humboldt magazine (Cal Poly Humboldt) | https://now.humboldt.edu/magazine/fall2026/klamath-river-restoration.html
+? Cautious scientists | 谨慎的科学家
+. Early numbers are encouraging, but 2026 brought low snowpack, drought and warmer water; it is unclear how well fish pass the remaining Keno and Link River dams. | 早期数据令人鼓舞，但 2026 年出现积雪偏少、干旱和水温上升；鱼类能否顺利通过仍存在的基诺坝和林克河坝尚不清楚。 | Inside Climate News | https://insideclimatenews.org/news/27082026/salmon-return-to-klamath-river-after-dam-removals/
+? Farmers and water users | 农民与用水户
+. The basin's water is shared with irrigated farms upstream; in dry years, keeping more water in the river for fish means less for agriculture, so allotments remain a source of conflict. | 流域的水与上游灌溉农场共用；在干旱年份，为鱼类留更多河水就意味着农业用水更少，因此用水分配仍是冲突的根源。 | Inside Climate News | https://insideclimatenews.org/news/27082026/salmon-return-to-klamath-river-after-dam-removals/
+! The Klamath is a rare piece of good environmental news, and it came from decades of negotiation, not a quick fix. It also shows that removing the dams was only the first step: water sharing in a drying climate is the harder, ongoing test. | 克拉马斯河是难得的环境好消息，而它来自数十年的谈判，而非速成之举。它还表明，拆坝只是第一步：在日益干旱的气候中分配用水，才是更艰难、持续的考验。
+~ amy_bowers_cordalis_amy_bowers_cordalis_on_a_dying_river_s_remarkable_revival | Yurok lawyer Amy Bowers Cordalis tells the story of the river's revival from the inside. | 尤罗克族律师艾米·鲍尔斯·科达利斯从亲历者角度讲述河流复苏的故事。
+- The salmon have bounced back faster than anyone dared to hope. | 鲑鱼的恢复速度超出了任何人的预期。
+* bounce back | phrasal verb | to recover quickly after a difficult period | 迅速恢复；反弹
++ The economy bounced back after the pandemic. | 疫情之后经济迅速反弹。
++ She bounced back from the injury. | 她从伤病中迅速恢复。
+- Fish are now reaching habitat they had been cut off from for a century. | 鱼类如今能到达被阻隔了一个世纪的栖息地。
+* cut off from | phrase | separated from a place or people | 与…隔绝
++ The village was cut off from the outside world by snow. | 大雪使村庄与外界隔绝。
++ He felt cut off from his friends. | 他觉得与朋友们疏远了。
+- The project was the culmination of decades of campaigning by local tribes. | 这个项目是当地部落数十年抗争的最终成果。
+* culmination | noun | the final result of a long process | 顶点；最终成果
++ The award was the culmination of her career. | 这个奖项是她职业生涯的巅峰。
++ The treaty was the culmination of years of talks. | 这项条约是多年谈判的最终成果。
+- Water allocation remains a thorny issue in dry years. | 在干旱年份，水资源分配仍是一个棘手的问题。
+* thorny | adjective | difficult to deal with and causing disagreement | 棘手的；麻烦的
++ Pay is always a thorny subject. | 薪酬总是个棘手的话题。
++ They avoided the thorny question of funding. | 他们回避了资金这个棘手问题。
+Q Should old dams be removed even if they still produce some clean electricity? | 即使旧大坝仍能产生一些清洁电力，也应该拆除吗？
+Q Who should decide how a river's water is shared? | 应该由谁决定一条河的水如何分配？
+Q Is there a river or natural place near you that could be restored? | 你身边有没有可以修复的河流或自然场所？

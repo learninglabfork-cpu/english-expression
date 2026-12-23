@@ -39,6 +39,27 @@ python scripts/build_work.py
 
 The script refuses to build if a scenario has fewer than 5 samples or a sample has no key word or example.
 
+## Hot Topics · 时事热点
+
+`site/news/index.html` (in the top bar of every page) has bilingual briefings on **10 current news stories** from late 2026, each tied to the TED talks on this site: AI data centres and power bills, COP31 in Antalya, record battery storage, AI and graduate jobs, AI-powered cyberattacks, AI shopping agents, polygenic embryo screening, the Hinton–LeCun regulation debate, salmon returning to the Klamath, and direct air capture.
+
+Each briefing has, in English and Chinese:
+
+- **Key facts**, each with a numbered citation naming its source, with a link where one exists (a source without a link is still named and marked "no direct link")
+- **Different perspectives**: at least three sides, each with its own sourced argument
+- **Analysis & commentary**: balanced editorial notes, labelled as opinion
+- **Related TED talks**: links to the bilingual pages (or ted.com for talks not yet translated)
+- **Talk about it in English**: 4 expressions with key words explained in both languages, plus examples and a ▶ Listen button
+- **Discuss**: questions for class or self-study, and a full source list
+
+The sources were found by web search on 22 Dec 2026 (`UPDATED` in `scripts/build_news.py`). One plain-text file per topic lives in `data/hot_topics/*.txt` (the format is described at the top of `scripts/build_news.py`). After editing, rebuild:
+
+```bash
+python scripts/build_news.py
+```
+
+The script refuses to build if a topic has fewer than 3 sourced facts or 3 perspectives, lacks an analysis or a related talk, or has an expression without a key word and example.
+
 ### Publish on GitHub Pages
 
 `.github/workflows/pages.yml` deploys `site/` to GitHub Pages on every push to `main` that changes `site/` (or run it by hand from the Actions tab). One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**. The site then lives at `https://<owner>.github.io/<repo>/`. All links are relative, so it works under that sub-path.

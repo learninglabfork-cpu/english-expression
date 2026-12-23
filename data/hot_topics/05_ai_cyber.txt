@@ -1,0 +1,33 @@
+## Cyberattacks at machine speed | 机器速度的网络攻击
+@ Dec 2026 | AI & technology | AI 与科技
+> In December 2026 attacks hit unemployment-benefit systems in at least 17 US states, and the FBI urged organisations to adopt automated defences against AI-powered campaigns. Experts still disagree on how autonomous these attacks really are. | 2026 年 12 月，美国至少 17 个州的失业救济系统遭到攻击，美国联邦调查局（FBI）敦促各机构采用自动化防御来应对 AI 驱动的攻击活动。对于这些攻击究竟有多“自主”，专家们仍有分歧。
+= Attacks on unemployment systems in at least 17 states forced seven of them to shut their online portals. | 针对至少 17 个州失业系统的攻击迫使其中 7 个州关闭了在线门户。 | Nautilus | https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/
+= GreyNoise tracked more than 3 million attacks between 11 September and 10 December 2026 that may be attributable to AI. | 安全公司 GreyNoise 在 2026 年 9 月 11 日至 12 月 10 日期间追踪到 300 多万次可能与 AI 相关的攻击。 | Nautilus, citing GreyNoise | https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/
+= The FBI warned that since at least October 2026 threat actors have run AI-powered campaigns against critical-infrastructure sectors worldwide. | FBI 警告称，至少自 2026 年 10 月起，威胁行为者已在全球范围内针对关键基础设施领域发动 AI 驱动的攻击活动。 | BleepingComputer | https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+? Security agencies | 安全机构
+. Attacks now move faster than human teams can respond, so defenders must automate too — patching, detection and response at machine speed. | 如今攻击的速度已超过人工团队的反应速度，因此防御方也必须自动化——以机器速度打补丁、检测和响应。 | BleepingComputer (FBI advisory) | https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+? Sceptical researchers | 持怀疑态度的研究者
+. AI is a powerful helper for criminals, but fully autonomous end-to-end attacks had not been confirmed in the wild as of early 2026; hype can distract from basic security hygiene. | AI 是犯罪分子的得力助手，但截至 2026 年初，完全自主、端到端的攻击尚未在现实中得到证实；炒作可能让人忽视基本的安全防护。 | The Register, citing the International AI Safety Report | https://www.theregister.com/2026/02/03/autonomous_cyberattacks_not_real_yet/
+? AI-safety researchers | AI 安全研究者
+. A 2025 case reported by Anthropic involved AI agents automating an estimated 80–90% of the tactical work against about 30 targets; countermeasures designed for autonomous agents are still at an early stage. | Anthropic 报告的 2025 年案例中，AI 智能体自动完成了针对约 30 个目标、估计 80–90% 的战术操作；专门针对自主智能体的防御措施仍处于早期阶段。 | arXiv paper 2603.11528 (citing Anthropic's 2025 report) | https://arxiv.org/pdf/2603.11528
+! The debate over "full autonomy" matters less than the direction of travel: each step of an attack is getting cheaper and faster. For ordinary organisations the best defences are still unglamorous — updates, multi-factor login, backups — now paired with automated monitoring. | 关于“完全自主”的争论，不如发展方向重要：攻击的每一步都在变得更便宜、更快速。对普通机构来说，最好的防御仍然朴实无华——及时更新、多因素登录、备份——如今再配上自动化监控。
+~ mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it | Mikko Hyppönen asks whether AI, having broken cybersecurity, can also fix it. | 米科·海波宁追问：AI 打破了网络安全，它能否也修复网络安全？
+- Seven states had to take their benefit portals offline after the breach. | 数据泄露发生后，七个州不得不让其救济门户下线。
+* take something offline | phrase | to disconnect a system from the internet or stop it working | 使下线；停止运行
++ The bank took its app offline for maintenance. | 银行把应用下线进行维护。
++ We had to take the server offline overnight. | 我们不得不连夜让服务器下线。
+- It is notoriously hard to attribute an attack to a particular group. | 众所周知，很难把一次攻击归因于某个特定团伙。
+* attribute to | verb phrase | to say that something was caused or done by someone | 归因于；认为是…所为
++ The fire was attributed to faulty wiring. | 火灾被认为是线路故障所致。
++ The quote is often attributed to Churchill. | 这句话常被认为出自丘吉尔。
+- Defenders are racing to keep pace with automated threats. | 防御者正竭力跟上自动化威胁的步伐。
+* keep pace with | phrase | to move or develop at the same speed as something | 跟上；与…同步
++ Wages have not kept pace with inflation. | 工资没有跟上通胀。
++ Schools struggle to keep pace with technology. | 学校难以跟上技术的发展。
+- Experts warn against overstating what current AI can do on its own. | 专家警告不要夸大当前 AI 独立完成任务的能力。
+* overstate | verb | to say something is bigger or more important than it really is | 夸大；言过其实
++ It's hard to overstate the importance of sleep. | 睡眠的重要性怎么强调都不为过。
++ The report overstates the risks. | 这份报告夸大了风险。
+Q Should AI companies be responsible when their tools are used in attacks? | 当 AI 公司的工具被用于攻击时，它们应该承担责任吗？
+Q What simple steps do you take to protect your own accounts? | 你会采取哪些简单的措施保护自己的账户？
+Q Is it safe to let AI defend systems without a human in the loop? | 让 AI 在没有人类参与的情况下防御系统，安全吗？
