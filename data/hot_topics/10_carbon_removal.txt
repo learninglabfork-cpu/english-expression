@@ -1,0 +1,35 @@
+## Can we suck carbon out of the sky? Direct air capture stalls | 能把碳从空气中吸走吗？直接空气捕集陷入停滞
+@ 2026 | Climate & environment | 气候与环境
+> Machines that pull CO₂ straight out of the air were meant to be scaled up by US government "hubs". In 2025–26 federal support was cut or paused, and the industry is searching for new money — while critics question whether the technology is worth it at all. | 直接从空气中抽取二氧化碳的机器，原本要依靠美国政府支持的“中心”来扩大规模。2025 至 2026 年间，联邦支持被削减或暂停，行业正在寻找新的资金——而批评者则质疑这项技术究竟是否值得。
+= The administration cancelled awards for nearly half of 21 federally supported carbon-removal projects in 2025. | 2025 年，美国政府取消了 21 个联邦支持的碳移除项目中近一半的资助。 | Trellis | https://trellis.net/article/carbon-removal-industry-setbacks-federal-support-uncertain/
+= Paused Department of Energy prizes and grants have raised doubts about funding for early-stage DAC companies (August 2026). | 美国能源部暂停的奖项和拨款，使早期直接空气捕集公司的资金前景存疑（2026 年 8 月）。 | Carbon Pulse | https://carbon-pulse.com/539152/
+= Former officials say the two flagship DAC "megaprojects" appear to be in limbo while audits drag on. | 前官员表示，两个旗舰级直接空气捕集“超大项目”在审计拖延期间似乎陷入停滞。 | E&E News | https://www.eenews.net/articles/carbon-removal-hubs-languish-as-doe-audits-drag-on/
+= Capture costs are estimated at $600–1,000 per tonne of CO₂, and the largest plants remove only thousands of tonnes a year. | 据估计，捕集成本为每吨二氧化碳 600–1000 美元，而最大的工厂每年也只能移除数千吨。 | Mongabay | https://news.mongabay.com/2024/12/direct-air-capture-climate-solution-faces-harsh-criticism-steep-challenges/
+? Carbon-removal advocates | 碳移除倡导者
+. The UN climate science panel says some carbon removal will be needed to reach net zero; the job of DAC is to clean up legacy emissions, and costs only fall if plants get built now. | 联合国气候科学机构指出，要实现净零排放需要一定规模的碳移除；直接空气捕集的任务是清理历史排放，而且只有现在就建厂，成本才会下降。 | Carbon180; IPCC AR6 Working Group III | https://carbon180.org/blog/doe-rescinds-dac-hubs-funding/
+? Climate critics | 气候批评者
+. DAC is an expensive distraction from cutting emissions, and it can give fossil-fuel companies an excuse to keep producing — a moral hazard. | 直接空气捕集是一种昂贵的干扰，分散了减排的注意力，还可能给化石燃料公司继续生产的借口——这是一种道德风险。 | MIT Climate Portal; Oxford Environmental Change Institute | https://climate.mit.edu/posts/carbon-removal-hype-becoming-dangerous-distraction
+? Fiscal conservatives | 财政保守派
+. Taxpayers should not fund unproven technology at such high cost per tonne; if it works, private buyers and markets should pay for it. | 纳税人不应以每吨如此高昂的成本资助未经证实的技术；如果它有效，就应由私人买家和市场来买单。 | Latitude Media, on whether DAC can survive without DOE | https://www.latitudemedia.com/news/can-domestic-dac-survive-without-the-help-of-doe
+! A useful rule of thumb from scientists: cut first, remove what is left. Seen that way, carbon removal is neither a miracle nor a scam — it is a small, costly tool for the last emissions that are hardest to eliminate. The policy question is how much to invest now, before it is cheap. | 科学家提供了一个实用原则：先减排，再移除剩下的。照此看来，碳移除既不是奇迹，也不是骗局——它是一种用于消除最难去除的最后那部分排放的小规模、高成本工具。政策问题在于：在它变便宜之前，现在该投入多少。
+~ kate_biberdorf_can_we_just_suck_the_bad_stuff_out_of_the_air | Chemist Kate Biberdorf on whether we can simply pull pollution out of the air. | 化学家凯特·比伯多夫探讨我们能否直接把污染从空气中抽走。
+~ ludmila_rattis_how_the_planet_runs_on_poop_yes_poop | A natural angle: how ecosystems store carbon and keep the planet running. | 自然的角度：生态系统如何储存碳并维持地球运转。
+- The flagship projects have been left in limbo by the funding freeze. | 由于资金冻结，旗舰项目陷入了悬而未决的状态。
+* in limbo | idiom | in an uncertain situation, waiting for a decision | 悬而未决；处于不确定状态
++ My visa application is still in limbo. | 我的签证申请仍悬而未决。
++ The project has been in limbo for months. | 这个项目已经搁置好几个月了。
+- Critics argue the technology is a costly distraction from cutting emissions. | 批评者认为，这项技术是一种代价高昂的干扰，分散了减排的精力。
+* distraction | noun | something that takes attention away from what matters | 分散注意力的事物；干扰
++ Phones are a big distraction in class. | 手机在课堂上是很大的干扰。
++ The scandal is a distraction from the real issues. | 这桩丑闻转移了人们对真正问题的注意力。
+- Supporters say costs will only come down if we scale up now. | 支持者说，只有现在扩大规模，成本才会下降。
+* scale up | phrasal verb | to increase the size or amount of something | 扩大规模
++ The company plans to scale up production next year. | 公司计划明年扩大生产。
++ We need to scale up testing quickly. | 我们需要迅速扩大检测规模。
+- Some worry that it creates a moral hazard for polluters. | 有人担心它会给污染者带来道德风险。
+* moral hazard | noun phrase | when people take more risks because they are protected from the costs | 道德风险
++ Bailing out banks can create moral hazard. | 救助银行可能产生道德风险。
++ Insurance can create a moral hazard if it is too generous. | 保险若过于宽松，可能引发道德风险。
+Q Should public money support carbon removal now, or only once it is cheaper? | 公共资金应该现在就支持碳移除，还是等它便宜了再说？
+Q Is planting trees a better bet than machines? What are the limits of each? | 植树是否比机器更靠谱？各自的局限是什么？
+Q Can a technology be useful and a distraction at the same time? | 一项技术能否同时既有用又分散注意力？

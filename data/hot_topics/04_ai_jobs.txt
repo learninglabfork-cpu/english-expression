@@ -1,0 +1,35 @@
+## Is AI taking graduates' first jobs? | AI 正在抢走毕业生的第一份工作吗？
+@ 2026 | AI & technology | AI 与科技
+> Surveys say young people are anxious and many employers are shifting entry-level budgets to AI. But labour-market data so far shows no broad "jobs apocalypse". Both pictures matter for anyone starting a career. | 调查显示年轻人普遍焦虑，许多雇主正把入门级岗位的预算转向 AI。但迄今为止的劳动力市场数据并未显示出大范围的“就业末日”。对刚开始职业生涯的人来说，这两幅图景都很重要。
+= 89% of recent and upcoming graduates worry AI could replace entry-level roles, up from 64% in 2025. | 89% 的应届和即将毕业的学生担心 AI 会取代入门级岗位，高于 2025 年的 64%。 | Monster, 2026 Graduate AI Readiness Report | https://www.monster.com/career-advice/research/graduate-ai-readiness
+= One-third of employers in GMAC's recruiter survey say they are replacing some entry-level jobs with AI. | 在 GMAC 的招聘方调查中，三分之一的雇主表示正在用 AI 取代部分入门级岗位。 | Fortune, on GMAC Corporate Recruiters Survey | https://fortune.com/2026/06/26/gen-z-entry-level-jobs-replaced-by-ai-new-gmac-recruiters-survey-tech-manufacturing-jobs-most-at-risk/
+= More than one-third of entry-level jobs now require AI skills, nearly triple the share reported in autumn 2025. | 超过三分之一的入门级岗位如今要求 AI 技能，几乎是 2025 年秋季的三倍。 | NACE Job Outlook 2026 | https://naceweb.org/job-market/trends-and-predictions/demand-for-ai-skills-in-entry-level-jobs-nearly-triples-since-fall-2025
+= Yale's Budget Lab finds "no meaningful impact of AI on the labor market" so far in US data (latest update March 2026). | 耶鲁预算实验室发现，迄今美国数据中“AI 对劳动力市场没有实质性影响”（最近更新于 2026 年 3 月）。 | Yale Budget Lab | https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market
+? Worried graduates and some recruiters | 焦虑的毕业生与部分招聘方
+. Routine junior tasks — summarising, drafting, basic coding — are exactly what AI does well, so the bottom rung of the career ladder may shrink and "experience creep" raises the bar for first jobs. | 初级的常规工作——总结、起草、基础编程——恰恰是 AI 擅长的，因此职业阶梯的最底层可能缩小，而“经验要求攀升”抬高了第一份工作的门槛。 | Fortune | https://fortune.com/2026/04/03/experience-creep-jobs-ai-entry-level/
+? Economists looking at the data | 关注数据的经济学家
+. Hiring is weak, but mostly because the wider economy slowed; changes in which jobs exist are not faster than in past tech shifts. Some layoffs blamed on AI may be "AI-washing". | 招聘疲软，但主要是因为整体经济放缓；岗位结构的变化并不比以往技术变革时更快。一些归咎于 AI 的裁员可能是“AI 洗白”。 | Brookings; Fortune on Yale Budget Lab | https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/
+? Employers planning ahead | 着眼未来的雇主
+. Most UK employers in one survey expect entry-level hiring to stay the same (53%) or rise (27%) over three years — but they want recruits who can use AI. | 一项调查中，多数英国雇主预计未来三年入门级招聘将保持不变（53%）或增加（27%）——但他们希望新人会用 AI。 | Times Higher Education | https://www.timeshighereducation.com/node/742437
+! Surveys measure feelings and plans; employment data measures what has already happened. The gap between them is a warning, not proof. The practical lesson for graduates is the same either way: show what you can do *with* AI, and build skills that are hard to automate — judgement, relationships, hands-on work. | 调查衡量的是感受和计划；就业数据衡量的是已经发生的事。两者之间的差距是一个警示，而不是证据。无论如何，对毕业生的实际启示都一样：展示你能“借助” AI 做什么，并培养难以被自动化的技能——判断力、人际关系和动手能力。
+~ tonya_hicks_the_skilled_workers_that_the_economy_is_overlooking | Skilled trades as a career path that AI cannot easily replace. | 技术工种：AI 难以轻易取代的职业道路。
+~ stephen_oommen_how_to_build_a_reputation_that_gets_you_job_referrals | How reputation and referrals help you get hired in a tight market. | 在竞争激烈的市场中，口碑和内推如何帮你找到工作。
+- Many graduates fear that the bottom rung of the career ladder is disappearing. | 许多毕业生担心职业阶梯的最底层正在消失。
+* rung | noun | one step of a ladder; a level in an organisation | （梯子的）横档；阶层
++ She started on the lowest rung of the company. | 她从公司最底层干起。
++ Each promotion takes you up another rung. | 每次晋升都让你再上一个台阶。
+- Some firms may be using AI as a convenient excuse for cutbacks. | 一些公司可能把 AI 当作裁员的便利借口。
+* cutback | noun | a reduction in spending, staff or production | 削减；缩减
++ The hospital faces staff cutbacks. | 这家医院面临裁员。
++ Budget cutbacks hit public libraries hard. | 预算削减重创了公共图书馆。
+- The data has not yet borne out the most alarming predictions. | 数据尚未证实那些最令人担忧的预测。
+* bear out | phrasal verb | to show that something is true | 证实；支持
++ The results bear out our theory. | 结果证实了我们的理论。
++ Her story was borne out by witnesses. | 证人证实了她的说法。
+- Employers increasingly expect new hires to be fluent in AI tools from day one. | 雇主越来越期望新员工从第一天起就熟练使用 AI 工具。
+* fluent in | phrase | able to use a language or skill easily and well | 精通；熟练掌握
++ He is fluent in three languages. | 他能流利地说三种语言。
++ Designers need to be fluent in the latest software. | 设计师需要熟练使用最新软件。
+Q Which parts of your own work or study could AI do today? Which could it not? | 你自己的工作或学习中，哪些部分 AI 现在就能做？哪些不能？
+Q If AI does junior tasks, how will young people gain experience? | 如果 AI 承担了初级工作，年轻人如何积累经验？
+Q Should companies have to report when they replace jobs with AI? | 企业用 AI 取代岗位时，是否应该被要求公开报告？

@@ -1,0 +1,34 @@
+## Designer babies? The polygenic embryo-screening debate | “定制婴儿”？多基因胚胎筛查之争
+@ 2026 | Science & society | 科学与社会
+> Start-ups in the US now offer IVF patients scores that estimate each embryo's risk of common diseases — and, in some cases, traits. Supporters call it informed choice; many geneticists say the science is not ready, and some countries ban it. | 美国的初创公司如今为试管婴儿患者提供评分，估算每个胚胎患常见疾病的风险——有些甚至涉及性状。支持者称之为知情选择；许多遗传学家则认为科学尚不成熟，一些国家已明令禁止。
+= Polygenic embryo screening has been commercially available in the US since 2019; newer firms such as Herasight have entered, and Nucleus Genomics has advertised in New York. | 多基因胚胎筛查自 2019 年起已在美国商业化；Herasight 等新公司相继入场，Nucleus Genomics 还在纽约投放了广告。 | NPR (May 2026) | https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening
+= The American College of Medical Genetics and Genomics says polygenic embryo screening is not yet suitable for clinical use. | 美国医学遗传学与基因组学学会表示，多基因胚胎筛查尚不适合临床使用。 | NPR (May 2026) | https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening
+= The UK does not currently permit polygenic scores for embryo selection; Germany and Italy allow embryo testing only to prevent serious genetic disease. | 英国目前不允许用多基因评分挑选胚胎；德国和意大利只允许为预防严重遗传病而进行胚胎检测。 | Ishii, Frontiers in Reproductive Health (Feb 2026) | https://eprints.lib.hokudai.ac.jp/repo/huscap/all/98918/frph-8-1771127.pdf
+= In a US survey, 72% approved of the screening in general, yet 92% had at least slight concern it could create false expectations about the child. | 一项美国调查中，72% 的人总体上赞成这种筛查，但 92% 的人至少有些担心它会对孩子产生不切实际的期望。 | Harvard Medical School, on a JAMA Network Open study (2024) | https://hms.harvard.edu/news/study-reveals-public-opinion-polygenic-embryo-screening-ivf
+? Supporters and providers | 支持者与服务商
+. Parents already going through IVF must choose an embryo anyway; more information about disease risk lets them make a better-informed choice, and it is their decision to make. | 正在做试管婴儿的父母反正都要挑选胚胎；更多关于疾病风险的信息能让他们做出更知情的选择，而且这是他们自己的决定。 | NPR | https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening
+? Geneticists and doctors | 遗传学家与医生
+. Polygenic scores predict only small differences, work less well for people of non-European ancestry, and should be used only inside rigorous clinical trials. | 多基因评分只能预测很小的差异，对非欧洲血统人群的准确度更低，应仅在严格的临床试验中使用。 | Nature commentary | https://www.nature.com/articles/d41586-022-00787-z
+? Ethicists and regulators | 伦理学家与监管者
+. Selecting embryos for traits risks a slide towards eugenics and deeper inequality, since only the wealthy can pay; a precautionary rule may be wiser. | 按性状挑选胚胎可能滑向优生学并加深不平等，因为只有富人负担得起；采取预防性规则可能更明智。 | Ishii, Frontiers in Reproductive Health | https://eprints.lib.hokudai.ac.jp/repo/huscap/all/98918/frph-8-1771127.pdf
+! It helps to separate three questions: does it work (the science is weak but improving), is it fair (cost and ancestry bias are real problems), and who decides (parents, doctors or the state). Countries have reached different answers, and the gap between US practice and UK law will keep the debate alive. | 把问题拆成三个会更清晰：它有效吗（科学依据薄弱但在改进），它公平吗（费用和血统偏差是真实存在的问题），由谁决定（父母、医生还是国家）。各国给出了不同答案，而美国的实践与英国法律之间的差距将让这场辩论持续下去。
+~ noor_siddiqui_embryo_screening_is_advancing_fast_where_s_the_line | Noor Siddiqui, who runs an embryo-screening company, makes the case and asks where the line should be. | 经营一家胚胎筛查公司的努尔·西迪基阐述其主张，并追问界限应该划在哪里。
+- Critics warn that the technology could be a slippery slope towards selecting babies for intelligence. | 批评者警告，这项技术可能逐步滑向按智力挑选婴儿。
+* slippery slope | idiom | a small step that may lead to worse and worse results | 滑坡效应；危险的开端
++ Some see the new law as a slippery slope. | 有人认为这项新法律是危险的开端。
++ Skipping one class can be a slippery slope. | 逃一次课可能就会一发不可收拾。
+- Doctors say the tests are not yet reliable enough to justify the cost. | 医生表示，这些检测还不够可靠，不值得花这笔钱。
+* justify | verb | to show that something is reasonable or necessary | 证明…合理；为…辩护
++ Nothing can justify such rudeness. | 这种无礼行为毫无道理可言。
++ The results justify the investment. | 结果证明这笔投资是值得的。
+- The UK takes a more cautious stance than the US. | 英国的立场比美国更谨慎。
+* stance | noun | a publicly stated opinion or attitude | 立场；态度
++ The minister changed her stance on immigration. | 部长改变了她在移民问题上的立场。
++ What's the company's stance on remote work? | 公司对远程办公持什么态度？
+- The science is advancing faster than the rules that govern it. | 科学的发展速度超过了监管它的规则。
+* govern | verb | to control or regulate how something is done | 管理；规范
++ Strict rules govern the use of personal data. | 个人数据的使用受到严格规定的约束。
++ The laws that govern trade are complex. | 规范贸易的法律很复杂。
+Q Where would you draw the line: serious disease, common disease risk, or traits? | 你会把界限划在哪里：严重疾病、常见病风险，还是性状？
+Q Should a country ban a medical service that is legal next door? | 一个国家是否应该禁止邻国合法的医疗服务？
+Q If only rich families can afford it, is that a reason to ban it or to fund it? | 如果只有富裕家庭负担得起，这是禁止它的理由，还是公费资助的理由？

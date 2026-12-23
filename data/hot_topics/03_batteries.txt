@@ -1,0 +1,35 @@
+## Batteries break records — but not on every roof | 储能电池屡破纪录——但并非家家受益
+@ Sep–Dec 2026 | Climate & environment | 气候与环境
+> Grid-scale batteries are being installed faster than ever in the US and Australia, storing cheap solar power for the evening peak. At the same time, US home battery sales are falling after a federal tax credit expired. | 美国和澳大利亚的电网级电池安装速度创历史新高，把便宜的太阳能电力储存到晚间用电高峰时使用。与此同时，由于一项联邦税收抵免到期，美国家用电池销量正在下滑。
+= The US installed a record 20.2 GWh of energy storage in Q2 2026, taking the first-half total to 30.8 GWh, up 23% year on year. | 美国 2026 年第二季度新增储能装机创纪录地达到 20.2 吉瓦时，上半年累计 30.8 吉瓦时，同比增长 23%。 | SEIA & Benchmark Mineral Intelligence | https://seia.org/news/largest-quarter-on-record-for-energy-storage/
+= Analysts expect about 71 GWh of US installations in 2026, roughly 20% above 2025. | 分析机构预计美国 2026 年储能装机约 71 吉瓦时，比 2025 年高约 20%。 | Electrek, citing Benchmark | https://electrek.co/2026/08/31/the-us-added-a-record-20-2-gwh-of-battery-storage-in-just-3-months/
+= US home battery installations are projected to drop about 16% in 2026, mainly because a federal tax credit for households expired at the end of 2025. | 美国家用电池安装量预计在 2026 年下降约 16%，主要原因是面向家庭的联邦税收抵免于 2025 年底到期。 | MIT Technology Review | https://www.technologyreview.com/2026/09/09/1143680/batteries-us-record/
+= In Australia, households installed 153 batteries for every 100 rooftop solar systems in the first half of 2026. | 在澳大利亚，2026 年上半年家庭每安装 100 套屋顶太阳能，就安装 153 台电池。 | pv magazine | https://www.pv-magazine.com/2026/09/29/rooftop-solar-home-battery-installs-hit-record-highs/
+? The clean-energy industry | 清洁能源行业
+. Storage lets solar power cover the evening peak, which the industry says puts downward pressure on electricity bills and makes the grid more reliable in heatwaves. | 储能让太阳能电力能够覆盖晚间高峰，行业认为这会给电费带来下行压力，并让电网在热浪期间更可靠。 | SEIA | https://seia.org/news/largest-quarter-on-record-for-energy-storage/
+? Households and policy critics | 家庭用户与政策批评者
+. The boom is mostly utility-scale. Without subsidies, many families cannot afford home batteries, so the benefits of the transition are uneven — Australia's support schemes show how policy changes uptake. | 这波热潮主要集中在公用事业规模。没有补贴，许多家庭负担不起家用电池，因此转型的好处分配并不均衡——澳大利亚的支持计划显示了政策如何改变普及率。 | MIT Technology Review; pv magazine | https://www.technologyreview.com/2026/09/09/1143680/batteries-us-record/
+? Cautious analysts | 审慎的分析人士
+. Claims that storage lowers bills come mainly from industry groups; independent cost studies are needed, and supply chains still depend heavily on imported battery cells. | “储能降低电费”的说法主要来自行业团体；还需要独立的成本研究，而且供应链仍高度依赖进口电芯。 | Editorial note based on the sources above | -
+! Two things are true at once: batteries have become a mainstream grid tool, and the way they are subsidised decides who gets them. Grid batteries help everyone a little; home batteries help their owners a lot. Policy has to choose which to encourage. | 两件事同时成立：电池已成为主流的电网工具，而补贴方式决定了谁能用上它。电网电池让每个人都受益一点；家用电池则让拥有者受益很多。政策必须选择鼓励哪一种。
+~ bill_mckibben_can_the_sun_power_your_entire_life | Bill McKibben on how sun plus storage can run daily life. | 比尔·麦吉本谈太阳能加储能如何支撑日常生活。
+~ barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about | A former Texas regulator on the clean-energy boom in an oil state. | 一位前得州监管者谈石油大州的清洁能源热潮。
+- Batteries now soak up surplus solar power in the afternoon and release it after sunset. | 如今电池在下午吸收多余的太阳能电力，并在日落后释放。
+* soak up | phrasal verb | to absorb or take in a large amount of something | 吸收；大量吸纳
++ The sponge soaked up the water. | 海绵把水吸干了。
++ The new stadium will soak up most of the budget. | 新体育场将耗去大部分预算。
+- Demand for home batteries has slumped since the tax credit ended. | 自税收抵免结束后，家用电池的需求大幅下滑。
+* slump | verb | to fall suddenly and by a large amount | 暴跌；骤降
++ House prices slumped after the crisis. | 危机之后房价暴跌。
++ Profits slumped by 40%. | 利润骤降 40%。
+- The growth has been driven by utility-scale projects rather than households. | 增长主要由公用事业规模的项目而非家庭推动。
+* utility-scale | adjective | large enough to supply a power network, not a single building | 公用事业规模的；电网级的
++ A utility-scale solar farm can power a small city. | 一座电网级太阳能电站能为一座小城市供电。
++ Utility-scale batteries respond to demand in milliseconds. | 电网级电池能在毫秒内响应需求。
+- Without subsidies, the upfront cost puts batteries out of reach for many families. | 没有补贴，前期成本让许多家庭买不起电池。
+* out of reach | phrase | too expensive or difficult to get | 遥不可及；负担不起
++ Home ownership is out of reach for many young people. | 对许多年轻人来说，买房遥不可及。
++ Keep medicines out of reach of children. | 请将药品放在儿童接触不到的地方。
+Q Should governments subsidise home batteries, grid batteries, or neither? | 政府应该补贴家用电池、电网电池，还是都不补贴？
+Q Would you install solar and a battery at home if the payback took ten years? | 如果回本需要十年，你会在家里安装太阳能和电池吗？
+Q Who should own the energy system — big utilities or millions of households? | 能源系统应该由谁拥有——大型电力公司，还是千百万个家庭？

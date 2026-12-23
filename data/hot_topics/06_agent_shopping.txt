@@ -1,0 +1,34 @@
+## The first "agentic" holiday shopping season | 首个“智能体”节日购物季
+@ Nov–Dec 2026 | AI & technology | AI 与科技
+> This Christmas season is the first in which AI agents not only suggest gifts but also check out on shoppers' behalf. Retailers and platforms are racing in — but most consumers are not yet ready to let a bot spend their money unsupervised. | 今年圣诞购物季是 AI 智能体首次不仅推荐礼物、还代消费者下单结账的季节。零售商和平台争相入场——但大多数消费者还没准备好让机器人在无人监督的情况下花自己的钱。
+= 65% of shoppers say they will use AI for at least one shopping task this season. | 65% 的消费者表示本季至少会用 AI 完成一项购物任务。 | Shopify 2026 Global Holiday Retail Report | https://shopify.com/news/agentic-holiday-2026
+= Adobe forecast a record $275.1 billion in US online holiday spending, with AI-referred traffic to retailers up 130% year on year. | Adobe 预测美国节日网购支出将创纪录地达到 2751 亿美元，来自 AI 的零售网站流量同比增长 130%。 | eMarketer, citing Adobe | https://www.emarketer.com/content/ai-shopping-changes-holiday-path-purchase
+= Salesforce predicts 20% of holiday e-commerce traffic will come from AI chat agents; physical stores still account for most sales. | Salesforce 预测 20% 的节日电商流量将来自 AI 聊天智能体；但大部分销售额仍来自实体店。 | Salesforce | https://www.salesforce.com/retail/peak-holiday/
+= Only 16% of consumers trust AI agents to complete purchases (Deloitte); Walmart lets customers cap an agent's spending, and Amazon blocked Meta's shopping agent from its site. | 只有 16% 的消费者信任 AI 智能体完成购买（德勤）；沃尔玛允许顾客为智能体设置消费上限，亚马逊则禁止 Meta 的购物智能体访问其网站。 | Modern Retail / Digiday | https://www.modernretail.co/technology/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/
+? Platforms and retailers | 平台与零售商
+. Agents save time, compare prices instantly and convert better: shoppers arriving from AI tools converted about 90% better in September, according to Adobe. | 智能体节省时间、即时比价，转化率更高：据 Adobe 数据，9 月从 AI 工具进入的购物者转化率高出约 90%。 | Modern Retail, citing Adobe | https://www.modernretail.co/technology/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/
+? Consumers and privacy advocates | 消费者与隐私倡导者
+. Handing a bot your card raises questions about mistakes, refunds and data. Only a third of consumers would let an agent buy without reviewing first. | 把银行卡交给机器人，会带来出错、退款和数据方面的问题。只有三分之一的消费者愿意让智能体不经审核就直接购买。 | Modern Retail, citing Okta | https://www.modernretail.co/technology/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/
+? Sceptics of the forecasts | 对预测持怀疑态度者
+. Many headline numbers come from companies that sell agentic-commerce tools, so they should be read as directional, not definitive. | 许多标题数字来自销售智能体电商工具的公司，因此只应视为趋势参考，而非定论。 | Editorial note based on the sources above | -
+! The real contest is about who controls the "front door" of shopping. If an AI agent picks the product, brands lose direct contact with customers, and platforms gain power — which is why Amazon is blocking rival agents. For shoppers, spending caps and a final "confirm" step look like the sensible middle ground. | 真正的竞争在于谁掌控购物的“前门”。如果由 AI 智能体挑选商品，品牌就会失去与顾客的直接联系，而平台则会获得更大权力——这正是亚马逊屏蔽竞争对手智能体的原因。对消费者来说，消费上限和最后一步“确认”似乎是合理的折中方案。
+~ tom_gruber_how_ai_agents_could_change_online_shopping | Siri co-creator Tom Gruber on how AI agents could change online shopping. | Siri 联合创始人汤姆·格鲁伯谈 AI 智能体将如何改变网购。
+- Shoppers are increasingly happy to delegate the boring parts of shopping to AI. | 消费者越来越乐意把购物中枯燥的环节交给 AI。
+* delegate | verb | to give a task or responsibility to someone else | 委托；授权
++ A good manager knows how to delegate. | 好的经理懂得授权。
++ I delegated the research to my assistant. | 我把调研工作交给了助理。
+- Many people still want the final say before money leaves their account. | 许多人仍希望在钱从账户里转出之前拥有最终决定权。
+* have the final say | idiom | to be the person who makes the final decision | 拥有最终决定权
++ The client has the final say on the design. | 设计由客户最终拍板。
++ Who has the final say in your family? | 你们家谁说了算？
+- Retailers are scrambling to make their sites readable by AI agents. | 零售商正争相让自己的网站能被 AI 智能体读取。
+* scramble | verb | to hurry to do something, often in competition with others | 争先恐后；仓促行动
++ Firms are scrambling to hire AI engineers. | 各公司争相招聘 AI 工程师。
++ We scrambled to finish before the deadline. | 我们赶在截止日期前匆忙完成。
+- The figures should be taken with a pinch of salt, as they come from vendors. | 这些数字来自供应商，应持保留态度。
+* take with a pinch of salt | idiom (UK) | to not completely believe something | 半信半疑；有保留地看待
++ Take online reviews with a pinch of salt. | 网上评论要有保留地看。
++ His promises should be taken with a pinch of salt. | 他的承诺别全信。
+Q Would you let an AI agent buy a gift for you? What limits would you set? | 你会让 AI 智能体替你买礼物吗？你会设置什么限制？
+Q If an agent makes a mistake, who should pay — you, the shop or the AI company? | 如果智能体出错，应该由谁负责——你、商店还是 AI 公司？
+Q Should big platforms be allowed to block other companies' agents? | 大平台是否应该被允许屏蔽其他公司的智能体？

@@ -1,0 +1,36 @@
+## Who pays for AI's power? The data-centre backlash | AI 的电费谁来付？美国数据中心遭遇反弹
+@ Dec 2026 | AI & technology | AI 与科技
+> Across the US, residents are packing town halls to oppose new AI data centres, worried that the huge power demand will push up household electricity bills. The issue has become a political flashpoint ahead of the midterms. | 在美国各地，居民挤满市镇会议反对新建 AI 数据中心，担心其巨大的用电需求会推高家庭电费。在中期选举前，这一问题已成为政治焦点。
+= A Consumer Reports survey (November) found 78% of Americans worry data centres will drive up energy bills; Gallup found about 70% would object to one being built in their community. | 《消费者报告》11 月的调查显示，78% 的美国人担心数据中心会推高电费；盖洛普调查发现约 70% 的人反对在本社区建设数据中心。 | Quartz, reporting Consumer Reports and Gallup polls | https://qz.com/ai-data-center-backlash-electricity-costs-public-opinion-051926
+= Data Center Watch counted at least 75 projects worth about $130 billion blocked or delayed in the first quarter of 2026. | 据 Data Center Watch 统计，2026 年第一季度至少有 75 个、总值约 1300 亿美元的项目被叫停或推迟。 | Data Center Watch, via KATU / Sinclair Fact Check Team | https://katu.com/news/nation-world/ai-data-centers-spark-local-backlash-across-the-us-artificial-intelligence-electricity-utilities-noise-land-use-tax-incentives
+= Several states are considering moratoriums on new data centres, rules to protect ordinary ratepayers, and cuts to data-centre tax breaks. | 多个州正在考虑暂停新建数据中心、出台保护普通电力用户的规定，以及削减数据中心的税收优惠。 | Spectrum News | https://spectrumlocalnews.com/us/snplus/news/2026/02/13/as-electricity-costs-rise--everyone-wants-data-centers-to-pick-up-their-tab--but-how-
+= President Trump said data centres "must pay their own way"; Microsoft, Anthropic, OpenAI and Meta have pledged to absorb more of their own electricity and grid costs. | 特朗普总统表示数据中心“必须自己买单”；微软、Anthropic、OpenAI 和 Meta 已承诺自行承担更多电力和电网成本。 | Spectrum News | https://spectrumlocalnews.com/us/snplus/news/2026/02/13/as-electricity-costs-rise--everyone-wants-data-centers-to-pick-up-their-tab--but-how-
+? Residents and consumer advocates | 居民与消费者权益组织
+. Households should not subsidise the grid upgrades that tech giants need. Local people also bear the noise, land use and water demand, while many of the jobs are temporary construction work. | 家庭不应为科技巨头所需的电网升级买单。噪音、占地和用水压力也由当地人承担，而许多工作岗位只是临时的建筑工作。 | AP, via WJLA | https://wjla.com/news/nation-world/data-center-backlash-driven-over-concerns-about-increases-to-electricity-bills-artificial-intelligence-politics-midterms-affordability
+? Industry and the federal government | 行业与联邦政府
+. US Energy Secretary Chris Wright argues that data centres do not inflate bills, and companies say they will pay for the infrastructure they use. Supporters add that data centres bring tax revenue and keep the US ahead in AI. | 美国能源部长克里斯·赖特认为数据中心不会推高电费；企业表示会为所用基础设施付费。支持者还指出，数据中心带来税收，并帮助美国保持 AI 领先。 | AP, via WJLA | https://wjla.com/news/nation-world/data-center-backlash-driven-over-concerns-about-increases-to-electricity-bills-artificial-intelligence-politics-midterms-affordability
+? Energy-market analysts | 能源市场分析人士
+. Some analysts argue rising prices owe more to electricity-market design and policy choices than to AI alone — so blaming data centres may miss the real fix. | 一些分析人士认为，电价上涨更多源于电力市场设计和政策选择，而不仅仅是 AI——因此把矛头只指向数据中心，可能找错了解决办法。 | SemiAnalysis report (as cited in US press coverage) | -
+! The core question is not whether data centres are "good" or "bad", but who carries the cost and the risk. If a utility builds new power lines for one large customer, the fairest model may be for that customer to sign long contracts and pay for them up front — which is what the companies' pledges promise. Whether those pledges are written into regulation, rather than left as voluntary promises, is what residents will watch. | 核心问题不在于数据中心是“好”还是“坏”，而在于成本和风险由谁承担。如果电力公司为一个大客户修建新线路，最公平的做法或许是让该客户签订长期合同并提前付费——这正是企业承诺的内容。居民会关注的是，这些承诺能否写进监管规定，而不只是停留在自愿层面。
+! There is also a trade-off between speed and consent. Fast approvals help the AI race; slower, more open local processes build trust. Both sides have a point, and the outcome will probably differ state by state. | 这里还存在速度与民意之间的权衡。快速审批有利于 AI 竞赛；更慢、更透明的地方程序则有助于建立信任。双方都有道理，结果很可能因州而异。
+~ brian_janous_who_should_profit_when_ai_comes_to_town | Brian Janous asks exactly this question: who should benefit when an AI data centre arrives in a town. | Brian Janous 恰好探讨了这个问题：当 AI 数据中心进驻一个小镇时，谁应该从中获益。
+~ tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more | Background on why cheap clean power still struggles to reach the grid quickly. | 背景：为什么便宜的清洁电力仍难以快速并网。
+- Residents fear that ordinary households will end up footing the bill for the new power lines. | 居民担心最终要由普通家庭为新电网线路买单。
+* foot the bill | idiom | to pay for something, often unwillingly | 买单；承担费用
++ Taxpayers will foot the bill for the repairs. | 维修费用将由纳税人承担。
++ Who's going to foot the bill for the party? | 这次聚会谁来买单？
+- The proposal has become a flashpoint in the local elections. | 这项提案已成为地方选举中的焦点。
+* flashpoint | noun | a place, issue or moment where trouble or anger suddenly appears | 争议焦点；导火索
++ Housing costs have become a political flashpoint. | 住房成本已成为政治争议焦点。
++ The border town is a flashpoint for tension. | 这个边境小镇是紧张局势的爆发点。
+- Several states are weighing a moratorium on new projects until the impact is clearer. | 多个州正在考虑暂停新项目，直到影响更加明朗。
+* moratorium | noun | an official temporary stop on an activity | 暂停；禁令
++ The council imposed a moratorium on new building permits. | 市议会暂停发放新的建筑许可。
++ Campaigners want a moratorium on deep-sea mining. | 活动人士希望暂停深海采矿。
+- Tech firms have pledged to shoulder more of the grid costs themselves. | 科技公司承诺自行承担更多电网成本。
+* shoulder | verb | to accept a difficult responsibility or cost | 承担；肩负
++ Small firms often shoulder the heaviest regulatory burden. | 小企业往往承担最重的监管负担。
++ She shouldered the blame for the delay. | 她为延误承担了责任。
+Q Should a company that needs huge amounts of power pay more per unit than a household? Why? | 需要大量电力的企业是否应该比家庭支付更高的单位电价？为什么？
+Q Would you welcome a data centre in your town if it brought tax money but no permanent jobs? | 如果一个数据中心能带来税收但几乎没有长期岗位，你会欢迎它建在你的城镇吗？
+Q Are voluntary pledges from companies enough, or should they be law? | 企业的自愿承诺够吗，还是应该写入法律？
